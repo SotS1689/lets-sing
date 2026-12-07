@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync
 import { createRequire } from "node:module";
 import { createHash } from "node:crypto";
 import { syllableDictionary, fillVerses } from "./underlay.mjs";
+import { oneFermataPerStaff } from "./fermatas.mjs";
 
 const ABCJS = createRequire(import.meta.url)("abcjs");
 
@@ -104,7 +105,7 @@ export function readMidi(bytes) {
 /** Only what the player shows: the notes and the verses set under them. Titles,
  *  credits and the verses printed as plain text are already on the page;
  *  abcm2ps-only directives (PostScript, custom decorations) abcjs can't use. */
-export function screenAbc(abc) {
+export function screenAbc(abc, fermatas = true) {
     // The tune header ends at its first K: line. Some files carry notes about the
     // hymn or PostScript drawing code too, so only lines known to be music get in:
     // the fields that shape the music, %%staves / %%score (which voices share a
@@ -121,11 +122,11 @@ export function screenAbc(abc) {
             kept.push(line);
         }
     }
-    return kept
+    const screened = kept
         .join("\n")
         .replace(/![se]intro!|!\(\)!/g, "") // OpenHymnal's own marks: the intro, a bracketed note
-        .replace(/!ferm!/g, "!fermata!") // abcm2ps's short name
         .replace(/\.(?=[-(])/g, ""); // abcm2ps's dotted ties and slurs (sung in some verses only): drawn plain
+    return fermatas ? oneFermataPerStaff(screened) : screened.replace(/!ferm!/g, "!fermata!");
 }
 
 /** A sung notehead (not a rest, bar line or chord symbol). src/score.js has a copy
