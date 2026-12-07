@@ -36,6 +36,15 @@ MIDI files, then build.
   lists keep the tune a hymn was added with and count it once whichever tune it
   is; links to `#/hymn/<id>` (Family Worship's too) open that tune. To add a tune,
   add an entry with exactly the same title. The picker isn't shown in embed mode.
+- **Versions of one tune.** The same tune as printed in another hymnal (notes,
+  rhythm or harmony a little different) is another entry with the same title and
+  the same tune name, plus `"version": 2` (3, ...); `Missing Hymns/add_version.py`
+  makes one from a four-part MIDI file. prepare-content gives those copies
+  `versions` (their ids, v. 1 first). The page then has one button per tune and a
+  "Version" row (v. 1, v. 2) for a tune that has versions; the version picked is
+  remembered per tune (`tuneChoices` key `v<v. 1's id>`), so a church's version
+  comes back when the singer returns to that tune. Each version is still a tune of
+  the hymn (`tunes`), so favorites, lists, search and links all work as above.
 - `src/sync.js`, `src/firebase.js` — optional Google sign-in (on the Learn page)
   that keeps Learn scores and lesson progress in step across devices, through
   Firebase's free plan (project `lets-sing-b6277`). Firebase loads only for

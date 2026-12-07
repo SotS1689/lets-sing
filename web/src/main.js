@@ -136,8 +136,28 @@ function chosenTune(h) {
     const id = tuneChoices[tuneKey(h)]?.id;
     return tunesOf(h).includes(id) ? id : tuneKey(h);
 }
+// One tune can also come in versions: the same tune as printed in different hymnals
+// (`versions`: their ids, v. 1 first). The version picked last is remembered per
+// tune, under "v<v. 1's id>" in `tuneChoices`, so going back to a tune brings back
+// its version too.
+const versionsOf = (h) => h.versions ?? [h.id];
+const versionKey = (h) => `v${versionsOf(h)[0]}`;
+/** The id of the version of `h`'s tune the singer last picked, or v. 1. */
+function chosenVersion(h) {
+    const id = tuneChoices[versionKey(h)]?.id;
+    return versionsOf(h).includes(id) ? id : versionsOf(h)[0];
+}
+/** Each tune of `h` once (its v. 1's id), oldest first. */
+const distinctTunes = (h, byId) => tunesOf(h).filter((id) => !byId.get(id) || versionsOf(byId.get(id))[0] === id);
+/** Where a version comes from, for its button: "As printed in ..." from its credits. */
+function versionSource(h) {
+    const from = h.credits.match(/as printed in ([^\n]+?)\.?$/im)?.[1];
+    return from ? `As printed in ${from}` : versionsOf(h)[0] === h.id ? "The first version in this app" : "Another version";
+}
 function chooseTune(h, id) {
-    tuneChoices = { ...tuneChoices, [tuneKey(h)]: { id, at: Date.now() } };
+    // (`h` is the tune or version picked, so its versions are the ones to remember)
+    const versions = h.versions?.includes(id) ? { [versionKey(h)]: { id, at: Date.now() } } : {};
+    tuneChoices = { ...tuneChoices, [tuneKey(h)]: { id, at: Date.now() }, ...versions };
     store.set("tuneChoices", tuneChoices);
     tunesChanged(tuneChoices);
     track("tune_pick");
@@ -426,6 +446,11 @@ async function showList(mode = "all", listId = null) {
     const ids = () => (own ? own.hymns : favorites);
     // How many hymns a list holds (a hymn there in two of its tunes counts once)
     const howMany = (ids) => hymnsFor(ids, byId).length || "";
+    // "2 tunes", "2 versions" under a hymn sung to more than one
+    const tuneCount = (h) => {
+        const n = distinctTunes(h, byId).length;
+        return [n > 1 && `${n} tunes`, h.versions && `${h.versions.length} versions`].filter(Boolean).join(" · ");
+    };
 
     app.innerHTML = `
         <div class="search">
@@ -507,7 +532,7 @@ async function showList(mode = "all", listId = null) {
             const pick = (same) => {
                 const named = same.filter(tuneNamed);
                 const from = named.length ? named : same;
-                return from.find((h) => h.id === chosenTune(h)) ?? from[0];
+                return from.find((h) => h.id === chosenTune(h)) ?? from.find((h) => h.id === chosenVersion(h)) ?? from[0];
             };
             shown = shown.filter((h) => found.get(tuneKey(h))[0] === h).map((h) => pick(found.get(tuneKey(h))));
         }
@@ -535,7 +560,7 @@ async function showList(mode = "all", listId = null) {
                 const line = lineFor(h);
                 return `<li><a href="#/hymn/${h.id}">
                     <span class="title">${esc(h.title)}</span>
-                    <span class="sub">${esc([h.tune, h.composer, h.tunes && `${h.tunes.length} tunes`].filter(Boolean).join(" · "))}</span>
+                    <span class="sub">${esc([h.tune, h.composer, tuneCount(h)].filter(Boolean).join(" · "))}</span>
                     ${line ? `<span class="lyric-line">“${esc(line.text)}”<span class="lyric-verse"> · verse ${line.verse}</span></span>` : ""}
                 </a>${own && !fixed ? `<button type="button" class="star-btn" data-remove="${h.id}"
                     aria-label="${esc(`Remove ${h.title} from ${own.name}`)}" title="Remove from this list">
@@ -1074,7 +1099,8 @@ async function showPaste(listId = null) {
     const find = () => {
         stopListening();
         pastedText = textEl.value;
-        const all = matchList(pastedText, hymns);
+        // (each tune once: the singer's version of it)
+        const all = matchList(pastedText, hymns.filter((h) => h.id === chosenVersion(h)));
         if (!all.length) {
             results.innerHTML = `<p class="hint">Nothing to look for yet &mdash; paste some hymn titles above.</p>`;
             return;
@@ -1532,6 +1558,10 @@ async function showHymn(id) {
     }
     pageTitle.textContent = hymn.title;
     document.title = `${hymn.title} · Let's Sing`;
+    // Its tunes, each once (the versions of a tune share one button: the one sung
+    // here, or else the version last picked of it)
+    const tunes = distinctTunes(hymn, byId).map((id) => byId.get(id)).filter(Boolean);
+    const tuneTarget = (t) => (versionsOf(t).includes(hymn.id) ? hymn.id : chosenVersion(t));
 
     app.innerHTML = `
         <section class="hymn-head">
@@ -1540,11 +1570,16 @@ async function showHymn(id) {
                 ${starButton(hymn)}
                 ${listButton(hymn)}
             </div>
-            ${hymn.tunes && !EMBED ? `<div class="tune-pick" role="group" aria-label="Tune">
+            ${tunes.length > 1 && !EMBED ? `<div class="tune-pick" role="group" aria-label="Tune">
                 <span class="tune-pick-label">Tune</span>
-                ${hymn.tunes.map((id) => byId.get(id)).filter(Boolean).map((t) => `<button type="button" data-tune="${t.id}"
-                    aria-pressed="${t.id === hymn.id}" title="Sing it to ${esc(t.tune || "this tune")}">${esc(t.tune || `Tune ${t.id}`)}</button>`).join("")}
+                ${tunes.map((t) => `<button type="button" data-tune="${tuneTarget(t)}"
+                    aria-pressed="${versionsOf(t).includes(hymn.id)}" title="Sing it to ${esc(t.tune || "this tune")}">${esc(t.tune || `Tune ${t.id}`)}</button>`).join("")}
             </div>` : hymn.tune ? `<p class="tune">${esc(hymn.tune)}</p>` : ""}
+            ${hymn.versions && !EMBED ? `<div class="tune-pick" role="group" aria-label="Version of ${esc(hymn.tune || "the tune")}">
+                <span class="tune-pick-label">Version</span>
+                ${versionsOf(hymn).map((id) => byId.get(id)).filter(Boolean).map((t, i) => `<button type="button" data-tune="${t.id}"
+                    aria-pressed="${t.id === hymn.id}" title="${esc(versionSource(t))}">v. ${i + 1}</button>`).join("")}
+            </div>` : ""}
             ${hymn.composer ? `<p class="sub">Composer: ${esc(hymn.composer)}</p>` : ""}
         </section>
 
@@ -1629,7 +1664,7 @@ async function showHymn(id) {
     app.querySelectorAll("[data-tune]").forEach((b) =>
         b.addEventListener("click", () => {
             const t = byId.get(+b.dataset.tune);
-            chooseTune(hymn, t.id);
+            chooseTune(t, t.id);
             if (t.id !== hymn.id) location.replace(`#/hymn/${t.id}`);
         })
     );

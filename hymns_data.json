@@ -6312,6 +6312,22 @@
     "credits": "Words: Martin Rinkart, c.1636. Translated Catherine Winkworth, 1856. Music: 'Nun Danket' Johann Crüger, 1647. Setting: \"Evangelical Lutheran Hymn-Book\", 1931. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
   },
   {
+    "id": 576,
+    "title": "Now Thank We All Our God",
+    "tune": "Nun Danket",
+    "composer_arranger": "Crüger, J.",
+    "midi_url": "Now_Thank_We_All_Our_God-Nun_Danket-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Now thank we all our God,\nwith heart and hands and voices,\nWho wondrous things has done,\nin Whom this world rejoices;\nWho from our mothers' arms\nhas blessed us on our way\nWith countless gifts of love,\nand still is ours today.",
+      "2. O may this bounteous God\nthrough all our life be near us,\nWith ever joyful hearts\nand blessed peace to cheer us;\nAnd keep us in His grace,\nand guide us when perplexed;\nAnd free us from all ills,\nin this world and the next!",
+      "3.  Δ All praise and thanks to God\nthe Father now be given;\nThe Son and Him Who reigns\nwith Them in highest Heaven;\nThe one eternal God,\nWhom earth and Heav'n adore;\nFor thus it was, is now,\nand shall be evermore."
+    ],
+    "credits": "Words: Martin Rinkart, c.1636. Translated Catherine Winkworth, 1856. Music: Nun Danket, as printed in the Trinity Hymnal (1990), no. 98.",
+    "version": 2,
+    "meter": "6.7.6.7.6.6.6.6"
+  },
+  {
     "id": 208,
     "title": "Now the Light Has Gone Away",
     "tune": "Müde bin ich, geh zur Ruh",

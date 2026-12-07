@@ -102,6 +102,7 @@ for (const h of hymns) {
 // the hymn once with a choice of tune (src/main.js, "Tunes").
 const titleKey = (title) => title.normalize("NFD").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
 const byTitle = new Map();
+const versionOf = new Map(hymns.filter((h) => h.version).map((h) => [h.id, +h.version]));
 for (const h of slim) {
     const k = titleKey(h.title);
     byTitle.set(k, [...(byTitle.get(k) ?? []), h]);
@@ -110,6 +111,17 @@ for (const same of byTitle.values()) {
     if (same.length < 2) continue;
     const tunes = same.map((h) => h.id).sort((a, b) => a - b);
     same.forEach((h) => (h.tunes = tunes));
+    // One tune as printed in more than one hymnal (the same title and tune name;
+    // "version" in the master, 1 when missing): `versions` holds their ids, v. 1
+    // first, so the app can offer "v. 1", "v. 2" for that tune (src/main.js, "Tunes")
+    const byTune = new Map();
+    for (const h of same) byTune.set(titleKey(h.tune), [...(byTune.get(titleKey(h.tune)) ?? []), h]);
+    for (const vs of byTune.values()) {
+        if (vs.length < 2) continue;
+        const n = (h) => versionOf.get(h.id) ?? 1;
+        const versions = vs.sort((a, b) => n(a) - n(b) || a.id - b.id).map((h) => h.id);
+        vs.forEach((h) => (h.versions = versions));
+    }
 }
 // Leading punctuation (the apostrophe in "'Tis So Sweet") is skipped, as
 // HymnJsonLoader.kt's sortKey does, so those hymns file under T, not first.
@@ -117,5 +129,5 @@ const sortKey = (title) => title.trim().replace(/^[^\p{L}\p{N}]+/u, "");
 slim.sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title), "en", { sensitivity: "base" }));
 writeFileSync(`${OUT}/hymns.json`, JSON.stringify(slim));
 
-console.log(`prepare-content: ${slim.length} hymns (${[...byTitle.values()].filter((s) => s.length > 1).length} with more than one tune), ${readdirSync(`${OUT}/midi`).length} MIDI files, ${Object.keys(scores).length} with sheet music`);
+console.log(`prepare-content: ${slim.length} hymns (${[...byTitle.values()].filter((s) => s.length > 1).length} with more than one tune, ${slim.filter((h) => h.versions?.[0] === h.id).length} with versions), ${readdirSync(`${OUT}/midi`).length} MIDI files, ${Object.keys(scores).length} with sheet music`);
 if (missing.length) console.warn(`  ${missing.length} without a MIDI file:\n  ` + missing.join("\n  "));
