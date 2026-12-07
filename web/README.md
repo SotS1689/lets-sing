@@ -145,8 +145,9 @@ switched on. The design follows the #doreancon hymnal player
   324 MIDI files that had no intro (281) or played only part of that line (43)
   were given one by `node scripts/fix-intros.mjs --fix` (after
   `npm run prepare-content`; run it again after). Without `--fix` it lists what
-  each tune's intro is, so run it for new hymns too. It leaves Come, Thou Almighty
-  King (Trinity) without one: its score opens on the tune's last note. A melody
+  each tune's intro is, so run it for new hymns too. (Come, Thou Almighty King's
+  score had opened on the tune's last note and its MIDI on a harmonized first
+  line; both were put right by hand, then it got the standard intro.) A melody
   that opens alone is matched to the score's last line, so a refrain that repeats
   the verse's notes (Where He Leads Me) still lines up.
 - A score belongs to the tune, so hymns sharing a tune share it. The words under

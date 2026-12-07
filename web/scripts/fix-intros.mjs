@@ -22,11 +22,8 @@ const fix = process.argv.includes("--fix");
 /** Tunes whose intro is right as it is although it looks short:
  *  Dies Irae sings two stanzas each time through (verse 1's last line is
  *  halfway), the Strife Is O'er's verse 1 is its opening Alleluias, and See the
- *  Lord Ascends's verses aren't followed (its MIDI plays the tune differently).
- *  Come, Thou Almighty King (Trinity) has no intro yet: its score opens on the
- *  tune's last note, so the last line can't be taken from it this way. */
+ *  Lord Ascends's verses aren't followed (its MIDI plays the tune differently). */
 const LEAVE = new Set([
-    "Come_Thou_Almighty_King-ITALIAN_HYMN_TRINITY",
     "Day_of_Wrath_O_Day_of_Mourning-Dies_Irae_Dykes",
     "The_Strife_Is_Oer_The_Battle_Done-Victory-Palestrina",
     "See_The_Lord_Ascends_In_Triumph-Rex_Gloriae",
