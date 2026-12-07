@@ -140,6 +140,15 @@ switched on. The design follows the #doreancon hymnal player
 - **Introductions** are the standard Open Hymnal one: the melody alone playing the
   tune's last line, then verse 1. A MIDI file that plays the whole tune first (all
   parts) should be cut down to that; the 21 that did were, on 2026-11-23.
+  "The last line" is the whole last line of verse 1's words (an Amen after it
+  left out; a one-verse piece's intro runs on through its Amen). On 2026-12-07,
+  324 MIDI files that had no intro (281) or played only part of that line (43)
+  were given one by `node scripts/fix-intros.mjs --fix` (after
+  `npm run prepare-content`; run it again after). Without `--fix` it lists what
+  each tune's intro is, so run it for new hymns too. It leaves Come, Thou Almighty
+  King (Trinity) without one: its score opens on the tune's last note. A melody
+  that opens alone is matched to the score's last line, so a refrain that repeats
+  the verse's notes (Where He Leads Me) still lines up.
 - A score belongs to the tune, so hymns sharing a tune share it. The words under
   its notes are shown only when they are that hymn's own verse 1 (a psalm sung to
   a hymn's tune shows the notes alone), and the verse being sung is followed only

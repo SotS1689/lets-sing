@@ -36,7 +36,7 @@ function varLen(value) {
 }
 
 /** { format, division, tracks: [[{ tick, data: Uint8Array (status byte included) }]] }, or null. */
-function parseMidi(buffer) {
+export function parseMidi(buffer) {
     const bytes = new Uint8Array(buffer);
     const text = (i) => String.fromCharCode(...bytes.subarray(i, i + 4));
     const u32 = (i) => ((bytes[i] << 24) | (bytes[i + 1] << 16) | (bytes[i + 2] << 8) | bytes[i + 3]) >>> 0;
@@ -88,7 +88,7 @@ function parseMidi(buffer) {
     return { format, division, tracks };
 }
 
-function writeMidi({ format, division, tracks }) {
+export function writeMidi({ format, division, tracks }) {
     const out = [];
     const push32 = (n) => out.push((n >>> 24) & 255, (n >>> 16) & 255, (n >>> 8) & 255, n & 255);
     out.push(..."MThd".split("").map((c) => c.charCodeAt(0)));
@@ -113,7 +113,7 @@ const isNoteOn = (d) => (d[0] & 0xf0) === 0x90 && d[2] > 0;
 const isNoteOff = (d) => (d[0] & 0xf0) === 0x80 || ((d[0] & 0xf0) === 0x90 && d[2] === 0);
 
 /** Seconds <-> ticks by the file's tempo changes (120 bpm until the first). */
-function tempoMap(midi) {
+export function tempoMap(midi) {
     const changes = midi.tracks.flat()
         .filter((e) => isMeta(e.data, 0x51))
         .map((e) => {

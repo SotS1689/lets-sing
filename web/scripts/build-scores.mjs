@@ -183,15 +183,15 @@ export function sungNotes(heads) {
  * matches a sung note when it is any of that note's pitches. Returns each matched
  * MIDI note with the sung note it is, plus how many MIDI notes found no match.
  */
-export function align(midi, sung, heads) {
+export function align(midi, sung, heads, intro = false) {
     const n = sung.length;
     const fits = (k, pitch) => heads[sung[((k % n) + n) % n][0]].pitches.includes(pitch);
     const matches = [];
     let k = null, unmatched = 0;
     // How many notes in a row from MIDI note i agree with the score from sung note `at`
-    const runFrom = (i, at) => {
+    const runFrom = (i, at, most = n) => {
         let r = 0;
-        while (r < n && i + r < midi.length && fits(at + r, midi[i + r].pitch)) r++;
+        while (r < most && i + r < midi.length && fits(at + r, midi[i + r].pitch)) r++;
         return r;
     };
     for (let i = 0; i < midi.length; i++) {
@@ -202,12 +202,16 @@ export function align(midi, sung, heads) {
         }
         // Lost (or not started): find where the score picks up again. A repeat,
         // a second ending or the intro is a jump, and a short phrase can recur, so
-        // the longest agreeing run wins; ties go to the nearest place ahead.
+        // the longest agreeing run wins; ties go to the nearest place ahead. A melody
+        // that opens alone is the introduction, the tune's last line: there a tie
+        // goes to the latest place (a refrain can repeat a verse's notes exactly).
         let at = -1, best = RESYNC_RUN - 1;
         for (let c = 0; c < n; c++) {
-            const run = runFrom(i, c);
-            const ahead = k === null ? c : (c - (k % n) + n) % n;
-            const bestAhead = k === null ? at : (at - (k % n) + n) % n;
+            // At the very start, follow on further: an introduction (the tune's last
+            // line) and an earlier phrase it repeats only part ways where verse 1 begins
+            const run = runFrom(i, c, k === null ? 3 * n : n);
+            const ahead = k === null ? (intro ? n - c : c) : (c - (k % n) + n) % n;
+            const bestAhead = k === null ? (intro ? n - at : at) : (at - (k % n) + n) % n;
             if (run > best || (run === best && at >= 0 && ahead < bestAhead)) { at = c; best = run; }
         }
         if (at < 0) { unmatched++; continue; }
@@ -246,6 +250,9 @@ export function noteMap(abc, midiBytes, verseCount) {
     if (lines > 4) return { error: `the score has ${lines} lines of music: accompaniment as well as the sung parts` };
     const notes = readMidi(midiBytes);
     const map = { parts: [], verses: [] };
+    // The melody opening alone, the other parts coming in a good while later: an introduction
+    const firstOf = (ch) => Math.min(...notes.filter((x) => x.ch === ch).map((x) => x.start));
+    const introAlone = [1, 2, 3].every((ch) => firstOf(ch) - firstOf(0) > 1);
     for (let ch = 0; ch < 4; ch++) {
         const midi = channelNotes(notes, ch);
         if (!midi.length) continue; // a part this hymn doesn't have
@@ -254,7 +261,7 @@ export function noteMap(abc, midiBytes, verseCount) {
             const heads = voices[key];
             if (!heads) continue;
             const sung = sungNotes(heads);
-            const { matches, unmatched } = align(midi, sung, heads);
+            const { matches, unmatched } = align(midi, sung, heads, ch === 0 && introAlone);
             const share = 1 - unmatched / midi.length;
             if (!chosen || share > chosen.share) chosen = { key, heads, sung, matches, share };
             if (key === USUAL_VOICE[ch] && share >= MIN_MATCHED) break; // its usual place fits
@@ -298,10 +305,14 @@ export function noteMap(abc, midiBytes, verseCount) {
     if (shortLast) map.verses.pop();
     // A first verse that opens on a note the score doesn't open with isn't found:
     // with a verse missing and a whole time through the tune before the first one
-    // found, it starts with the music
-    const before = map.verses[0] - sop[0][1];
+    // found, it starts with the music, or after the introduction: where the melody
+    // first jumps back from late in the tune to early in it
+    const n = Math.max(...sop.map(([h]) => h)) + 1;
+    const intro = sop.findIndex(([h, t], i) => i > 0 && t < map.verses[0] && h < sop[i - 1][0] - n / 2);
+    const start = sop[Math.max(0, intro)][1];
+    const before = map.verses[0] - start;
     if (map.verses.length < verseCount && usual > 0 && before >= 0.6 * usual && before <= 1.6 * usual) {
-        map.verses.unshift(sop[0][1]);
+        map.verses.unshift(start);
     }
     // An introduction that plays the whole tune looks like one verse too many
     if (map.verses.length === verseCount + 1) map.verses.shift();
