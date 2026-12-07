@@ -1,3 +1,5 @@
+OUTDATED: this is the original plan (native Android app, Trinity Hymnal source). Let's Sing is now a web app (PWA) and does not use Trinity Hymnal wording. See README.md and Psalms/README.md.
+
 Let's sing app:
 Goal: android app to help people learn to sing harmonies on hymns
 Features

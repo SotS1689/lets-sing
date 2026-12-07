@@ -71,14 +71,13 @@ from an older score of it that sets words, such as the Open Hymnal's own:
 
 > Only the ongoing intake tool lives here now. The one-off research and MIDI
 > fix-up scripts, their data, and backups were moved (2026-10-21) to
-> `..\..\Let's Sing App - Archive\Missing Hymns\`, same file names.
+> `C:\Users\11tdr\Documents\Programming\Let's Sing App - Archive\Missing Hymns\`,
+> same file names. They are not in git.
 
-Three files, all local — no AI calls needed after today.
+Three files, all local.
 
-- **`hymns_data.json`** — your database (also fixed a stray trailing comma
-  that was making the original file invalid JSON — it's parseable now).
-- **`Hymns_To_Add.xlsx`** — where you type in new hymns. Pre-loaded with the
-  62 titles from `Missing_Hymns.xlsx` in the "To Add" sheet.
+- **`hymns_data.json`** — your database.
+- **`Hymns_To_Add.xlsx`** — where you type in new hymns, in the "To Add" sheet.
 - **`compile_hymns.py`** — run this to merge finished rows into the JSON.
 
 ## Adding hymns
