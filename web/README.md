@@ -64,6 +64,15 @@ MIDI files, then build.
   device) is locked onto every channel. Rebuild with `npm run build-soundfont`.
 - Each part's name button turns it fully on/off (gain 0) without losing its
   slider setting.
+- `src/verses.js` — the Verses buttons on a hymn's page (to memorize some
+  verses, or sing only those a church's hymnal prints). The MIDI is cut down in
+  the browser to the introduction and the times through the tune picked, using
+  the score map's `verses` start times, so the seek bar and length match what is
+  sung; `loadScore`'s `passes` option cuts the note map the same way and keeps
+  each time through on its own verse's words. Offered when the hymn's MIDI plays
+  its verses one per time through (`scoreVerses`), not in embed mode. The pick is
+  remembered per hymn (every tune and version of it) as `s<first tune id>` in
+  `tuneChoices`, so it syncs to the account like the tune pick.
 - `sw-template.js` → `dist/sw.js` — the service worker. Caches the app shell on
   install and each MIDI on first play. The top bar's arrow opens a panel that
   saves (or removes) that hymn on a hymn's page, and every hymn on the main

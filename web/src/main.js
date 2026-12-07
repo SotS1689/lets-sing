@@ -4,6 +4,7 @@
 import * as player from "./player.js";
 import { VOICES, INSTRUMENTS } from "./player.js";
 import churchListsData from "./church-lists.json";
+import { passesFor, cutMidi } from "./verses.js";
 import { loadRuns, addRun, clearRuns, tally, shares, splitBar, onPitchChart, PARTS, MIN_SECONDS } from "./progress.js";
 import { account, syncStatus, onSync, signIn, signOut, sync, favoritesChanged, listsChanged, tunesChanged } from "./sync.js";
 
@@ -161,6 +162,22 @@ function chooseTune(h, id) {
     store.set("tuneChoices", tuneChoices);
     tunesChanged(tuneChoices);
     track("tune_pick");
+}
+// The verses picked to sing (to memorize some, or to sing just those a church's
+// hymnal has) are remembered per hymn, whatever its tune or version, under
+// "s<first tune's id>" in `tuneChoices` (so they reach the account the same way):
+// { verses: [verse numbers], at }, with verses null for all of them.
+const verseKey = (h) => `s${tuneKey(h)}`;
+/** The verse numbers of `h` picked to sing, or null for every verse. */
+function chosenVerses(h) {
+    const picked = tuneChoices[verseKey(h)]?.verses?.filter((v) => v >= 1 && v <= h.verses.length);
+    return picked?.length && picked.length < h.verses.length ? picked : null;
+}
+function chooseVerses(h, verses) {
+    tuneChoices = { ...tuneChoices, [verseKey(h)]: { verses, at: Date.now() } };
+    store.set("tuneChoices", tuneChoices);
+    tunesChanged(tuneChoices);
+    track("verse_pick");
 }
 /** Whether `ids` (favorites, a list) holds hymn `h`, to any of its tunes. */
 const holds = (ids, h) => tunesOf(h).some((id) => ids.includes(id));
@@ -1562,6 +1579,19 @@ async function showHymn(id) {
     // here, or else the version last picked of it)
     const tunes = distinctTunes(hymn, byId).map((id) => byId.get(id)).filter(Boolean);
     const tuneTarget = (t) => (versionsOf(t).includes(hymn.id) ? hymn.id : chosenVersion(t));
+    // Which verses are sung, by time through the tune ("pass": one verse, or two
+    // where the score sets two each time through). Offered when the MIDI plays this
+    // hymn's verses one pass each, so a pass can be cut out (src/verses.js)
+    const perPass = hymn.versesPerPass ?? 1;
+    const passCount = Math.ceil((hymn.verses?.length ?? 0) / perPass);
+    const canPickVerses = !EMBED && !!hymn.score && !!hymn.midi && !!hymn.scoreVerses && passCount > 1;
+    /** The passes picked to sing, or null for all of them. */
+    const pickedPasses = () => {
+        const verses = canPickVerses && chosenVerses(hymn);
+        const passes = verses ? passesFor(verses, perPass, passCount) : [];
+        return passes.length && passes.length < passCount ? passes : null;
+    };
+    const passLabel = (p) => (perPass === 1 ? `${p}` : `${(p - 1) * perPass + 1}–${Math.min(p * perPass, hymn.verses.length)}`);
 
     app.innerHTML = `
         <section class="hymn-head">
@@ -1581,6 +1611,13 @@ async function showHymn(id) {
                     aria-pressed="${t.id === hymn.id}" title="${esc(versionSource(t))}">v. ${i + 1}</button>`).join("")}
             </div>
             <p class="version-source">${esc(versionSource(hymn))}</p>` : ""}
+            ${canPickVerses ? `<div class="tune-pick verse-pick" role="group" aria-label="Verses to sing"
+                    title="Tap a verse to leave it out, or to put it back">
+                <span class="tune-pick-label">Verses</span>
+                <button type="button" data-passes="all">All</button>
+                ${Array.from({ length: passCount }, (_, i) => `<button type="button" data-pass="${i + 1}"
+                    aria-label="${perPass === 1 ? "Verse" : "Verses"} ${passLabel(i + 1)}">${passLabel(i + 1)}</button>`).join("")}
+            </div>` : ""}
             ${hymn.composer ? `<p class="sub">Composer: ${esc(hymn.composer)}</p>` : ""}
         </section>
 
@@ -1920,44 +1957,102 @@ async function showHymn(id) {
     );
     updateSteppers();
 
-    if (hymn.score) {
-        // Loaded only here, so the hymn list doesn't wait for the notation library
-        import("./score.js")
-            .then(({ loadScore }) =>
-                loadScore($("#score"), scoreUrl(hymn), { words: hymn.scoreWords, verses: hymn.scoreVerses, view: scoreView, shapes: shapeNotes, verse1: hymn.verses?.[0] ?? "" })
-            )
-            .then((s) => {
-                if (location.hash !== `#/hymn/${id}`) return;
-                score = s;
-                paintScore();
-                setDownloadState(); // opening a hymn saves its files
-            })
-            .catch(() => app.querySelector(".score")?.remove()); // the player works the same without it
-    }
+    // The verses picked: their buttons, and the others' words dimmed below
+    const paintVersePick = (passes) => {
+        app.querySelectorAll("[data-pass]").forEach((b) => b.setAttribute("aria-pressed", !passes || passes.includes(+b.dataset.pass)));
+        app.querySelector("[data-passes]")?.setAttribute("aria-pressed", !passes);
+        app.querySelectorAll(".lyrics [data-verse]").forEach((p) =>
+            p.classList.toggle("is-skipped", !!passes && !passes.includes(Math.ceil(p.dataset.verse / perPass)))
+        );
+    };
+    paintVersePick(pickedPasses());
+    app.querySelectorAll("[data-pass], [data-passes]").forEach((b) =>
+        b.addEventListener("click", () => {
+            const all = Array.from({ length: passCount }, (_, i) => i + 1);
+            let passes = pickedPasses() ?? all;
+            if (b.dataset.passes) passes = all;
+            else {
+                const p = +b.dataset.pass;
+                passes = passes.includes(p) ? passes.filter((x) => x !== p) : [...passes, p].sort((a, c) => a - c);
+                if (!passes.length) return void toast("Keep at least one verse to sing.");
+            }
+            const verses = passes.length === passCount ? null
+                : hymn.verses.map((_, i) => i + 1).filter((v) => passes.includes(Math.ceil(v / perPass)));
+            if (String(verses) === String(chosenVerses(hymn))) return;
+            chooseVerses(hymn, verses);
+            paintVersePick(pickedPasses());
+            // Played again from the start, with only those verses
+            finishRun();
+            player.stop();
+            started = false;
+            setPlayingUi(false);
+            loadMusic();
+        })
+    );
 
-    if (!hymn.midi) {
-        statusEl.textContent = "No music file for this hymn yet.";
-        return;
-    }
-    try {
-        const loaded = await player.load(midiUrl(hymn));
-        if (!loaded || location.hash !== `#/hymn/${id}`) return; // navigated away while loading
-        VOICES.forEach((_, i) => applyVoice(i));
-        player.setTempo(mix.tempo / 100);
-        player.setTranspose(mix.pitch);
-        seekEl.max = player.duration();
-        durEl.textContent = fmtTime(player.duration());
-        seekEl.disabled = playBtn.disabled = stopBtn.disabled = false;
-        statusEl.textContent = "";
-        setDownloadState();
-    } catch (err) {
-        // fetch() throws a TypeError when the site can't be reached at all, which
-        // happens with Wi-Fi "connected" too (no internet, or the server is down)
-        const unreachable = !navigator.onLine || err instanceof TypeError;
-        statusEl.textContent = unreachable
-            ? "Couldn't reach the site to get this hymn's music, and it hasn't been downloaded for offline use yet."
-            : `Couldn't load the music: ${err.message}`;
-    }
+    let musicLoad = 0;
+    // The sheet music and the MIDI, cut down to the verses picked (both the same way)
+    const loadMusic = async () => {
+        const ticket = ++musicLoad;
+        const current = () => ticket === musicLoad && location.hash === `#/hymn/${id}`;
+        let passes = pickedPasses(), starts = null;
+        // Cut only where the note map's times through the tune match the hymn's verses
+        if (passes) {
+            const map = await fetch(scoreMapUrl(hymn)).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+            if (!current()) return;
+            if (map?.verses?.length === passCount) starts = map.verses;
+            else passes = null;
+        }
+        score = null;
+        seekEl.disabled = playBtn.disabled = stopBtn.disabled = true;
+        seekEl.value = 0;
+        posEl.textContent = fmtTime(0);
+        if (hymn.score) {
+            // A fresh place to draw each time, so an earlier score lets go of it
+            const old = $("#score"), host = old.cloneNode(false);
+            old.replaceWith(host);
+            shownVerse = undefined;
+            // Loaded only here, so the hymn list doesn't wait for the notation library
+            import("./score.js")
+                .then(({ loadScore }) =>
+                    loadScore(host, scoreUrl(hymn), { words: hymn.scoreWords, verses: hymn.scoreVerses, view: scoreView, shapes: shapeNotes, verse1: hymn.verses?.[0] ?? "", passes })
+                )
+                .then((s) => {
+                    if (!current()) return;
+                    score = s;
+                    paintScore();
+                    setDownloadState(); // opening a hymn saves its files
+                })
+                .catch(() => current() && app.querySelector(".score")?.remove()); // the player works the same without it
+        }
+
+        if (!hymn.midi) {
+            statusEl.textContent = "No music file for this hymn yet.";
+            return;
+        }
+        statusEl.textContent = "Loading music…";
+        try {
+            const loaded = await player.load(midiUrl(hymn), passes && ((midi) => cutMidi(midi, starts, passes)));
+            if (!loaded || !current()) return; // navigated away (or picked other verses) while loading
+            VOICES.forEach((_, i) => applyVoice(i));
+            player.setTempo(mix.tempo / 100);
+            player.setTranspose(mix.pitch);
+            seekEl.max = player.duration();
+            durEl.textContent = fmtTime(player.duration());
+            seekEl.disabled = playBtn.disabled = stopBtn.disabled = false;
+            statusEl.textContent = "";
+            setDownloadState();
+        } catch (err) {
+            if (!current()) return;
+            // fetch() throws a TypeError when the site can't be reached at all, which
+            // happens with Wi-Fi "connected" too (no internet, or the server is down)
+            const unreachable = !navigator.onLine || err instanceof TypeError;
+            statusEl.textContent = unreachable
+                ? "Couldn't reach the site to get this hymn's music, and it hasn't been downloaded for offline use yet."
+                : `Couldn't load the music: ${err.message}`;
+        }
+    };
+    await loadMusic();
 }
 
 // ---- Support callout (occasional, dismissible ask for financial support) -------

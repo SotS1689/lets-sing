@@ -53,8 +53,10 @@ let loading = Promise.resolve();
 let latestLoad = 0;
 
 /** Loads a hymn's MIDI file (its URL from midiUrl() in main.js), paused at the start.
- *  Resolves false when another hymn was opened before this one got its turn. */
-export function load(url) {
+ *  Resolves false when another hymn was opened before this one got its turn.
+ *  `change`, when given, may return (or resolve to) another file made from the
+ *  one fetched (fewer verses, src/verses.js); a null answer plays it as it is. */
+export function load(url, change = null) {
     // One at a time: two songs loading at once would answer each other's
     // "loaded" event, and a hymn could show the other one's length.
     const ticket = ++latestLoad;
@@ -63,7 +65,8 @@ export function load(url) {
         await init();
         const res = await fetch(url);
         if (!res.ok) throw new Error(`Couldn't load the music (${res.status})`);
-        const binary = await res.arrayBuffer();
+        let binary = await res.arrayBuffer();
+        if (change) binary = (await change(binary)) ?? binary;
         if (ticket !== latestLoad) return false;
         song = { binary, url };
         await loadSong(0);

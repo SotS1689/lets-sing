@@ -45,14 +45,21 @@ export const learnGrade = (cents) =>
  * out the words under the notes (they're another hymn's), and `verses` false
  * means the MIDI doesn't play this hymn's verses one per time through, so no
  * line of those words is lit as the verse being sung. `shapes` "4" or "7" draws
- * shape notes (src/shapes.js); "off" the usual round ones.
+ * shape notes (src/shapes.js); "off" the usual round ones. `passes`, when
+ * given, lists the times through the tune (1-based) the MIDI was cut down to
+ * (src/verses.js): the score then follows that shorter MIDI, each time through
+ * with its own verse's words, and verseAt() still answers with the original number.
  */
-export async function loadScore(host, url, { words = true, verses = true, view = "page", shapes = "off", verse1 = "" } = {}) {
+export async function loadScore(host, url, { words = true, verses = true, view = "page", shapes = "off", verse1 = "", passes = null } = {}) {
     // `url` may instead be { abc, map } already in hand (a Learn exercise the app wrote)
     let [abc, map] = typeof url === "object" ? [url.abc, url.map] : await Promise.all([
         fetch(url).then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status)))),
         fetch(url.replace(/\.abc(\?|$)/, ".json$1")).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
     ]);
+    const passCount = map.verses.length;
+    // The k-th time through in what's played is the original's passOf(k) (0: the introduction)
+    const passOf = (k) => (k > 0 && passes ? passes[k - 1] ?? k : k);
+    if (passes) map = cutMap(map, passes);
     // Where the lines of words end, read before another hymn's words are taken out
     const phrases = phraseEnds(abc, words ? verse1 : "");
     if (!words) abc = abc.split("\n").filter((line) => !/^w\s*:/.test(line)).join("\n");
@@ -64,7 +71,7 @@ export async function loadScore(host, url, { words = true, verses = true, view =
     const lastVerse = map.verses.length;
     // Words under time through the tune k: that verse's, none for the introduction
     // (or for another hymn's words), verse 1's when the MIDI's verses aren't this hymn's
-    const wordsFor = (k) => (k === 0 || !words ? 0 : followVerses ? k : 1);
+    const wordsFor = (k) => (k === 0 || !words ? 0 : followVerses ? passOf(k) : 1);
     let drawnWidth = 0;
     const draw = () => {
         drawnWidth = host.clientWidth;
@@ -84,7 +91,7 @@ export async function loadScore(host, url, { words = true, verses = true, view =
             Object.assign(state, { heads: drawPage(host, abc, state.shapes, phrases), passes: 1, timeline: null, strip: null, pinWidth: 0 });
         }
     };
-    const painter = makePainter(state, map, followVerses, host);
+    const painter = makePainter(state, map, followVerses, host, passOf);
     draw();
     // Reflowed whenever the space changes enough to matter (a phone turned on its side);
     // the scrolling line only needs its anchor, which is read from the width each frame
@@ -93,9 +100,9 @@ export async function loadScore(host, url, { words = true, verses = true, view =
     }).observe(host);
 
     return {
-        verseAt: (now) => painter.verseAt(now),
-        verseCount: map.verses.length,
-        /** When each time through the tune starts (seconds into the MIDI). */
+        verseAt: (now) => passOf(painter.verseAt(now)),
+        verseCount: passCount,
+        /** When each time through the tune played starts (seconds into the MIDI). */
         verseStarts: map.verses,
         /** Part `ch`'s notes as [notehead, start, length, pitch]; [] when the hymn hasn't that part. */
         partNotes: (ch) => map.parts.find((p) => p.ch === ch)?.notes ?? [],
@@ -474,7 +481,36 @@ function lastStarted(entries, now) {
     return found;
 }
 
-function makePainter(state, map, lightWords, host) {
+/** The note map for the MIDI cut down to the introduction and `passes` (see
+ *  src/verses.js, which cuts at the same times): the notes of the other times
+ *  through left out, and the rest moved up to follow on. */
+export function cutMap(map, passes) {
+    const starts = map.verses;
+    const passAt = (t) => lastStarted(starts.map((s) => [0, s]), t) + 1;
+    const lengthOf = (p) => (p === 0 ? starts[0] : (starts[p] ?? Infinity) - starts[p - 1]);
+    const kept = [0, ...passes];
+    const at = new Map(); // original pass -> when it starts in the cut MIDI
+    let t = 0;
+    for (const p of kept) {
+        at.set(p, t);
+        t += lengthOf(p);
+    }
+    const startOf = (p) => (p === 0 ? 0 : starts[p - 1]);
+    const parts = map.parts.map((part) => ({
+        ...part,
+        notes: part.notes.flatMap((note) => {
+            const p = passAt(note[1]);
+            if (!at.has(p)) return [];
+            const start = at.get(p) + note[1] - startOf(p);
+            // Held over a cut: let go at it, as the cut MIDI does
+            const length = Math.min(note[2], startOf(p) + lengthOf(p) - note[1]);
+            return [[note[0], start, length, ...note.slice(3)]];
+        }),
+    }));
+    return { ...map, verses: passes.map((p) => at.get(p)), parts };
+}
+
+function makePainter(state, map, lightWords, host, passOf = (k) => k) {
     let lit = new Map(); // svg element -> part (MIDI channel: 0 S, 1 A, 2 T, 3 B)
     let lastLine = null, lastFollow = 0;
 
@@ -635,7 +671,7 @@ function makePainter(state, map, lightWords, host) {
             const verse = verseAt(now);
             const scrolling = state.view === "scroll";
             // The verse's line of words: in the scrolling view the only one there is
-            const wordsRow = scrolling ? 0 : verse - 1;
+            const wordsRow = scrolling ? 0 : passOf(verse) - 1;
             // Each part's note sounding at `now`, muted or not: the words follow the
             // melody's notes even when the melody itself is muted
             // The SVG elements of a part's j-th note; null when it isn't drawn

@@ -650,6 +650,9 @@ input[type="range"] { width: 100%; margin: 0; accent-color: var(--primary); }
 .lyrics p { margin: 0 0 16px; white-space: pre-line; }
 .lyrics p.is-current { margin-left: -12px; padding-left: 9px; border-left: 3px solid var(--primary); }
 .lyrics .credits { font-size: 0.8rem; color: var(--text-2); }
+/* A verse left out of what's sung (the Verses buttons) */
+.lyrics p.is-skipped { opacity: 0.45; }
+.verse-pick button[data-pass] { min-width: 36px; padding: 5px 10px; }
 
 .btn {
     padding: 10px 20px;
