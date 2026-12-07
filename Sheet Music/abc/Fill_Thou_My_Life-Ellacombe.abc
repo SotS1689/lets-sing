@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (Fill_Thou_My_Life-Ellacombe.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ELLACOMBE
+C:William H. Monk
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] F | (G/ A/) B B A | B3 z/ F/- | F/ B (A/ G/) F B/- | B/ D E F F/- | F/ (G/ A/) B c c/- | c/ d3 F/- | F/ B (A/ G/) F B/- | B/ D E F F/- | F/ (G/ A/) B B A/- | A/ B3 (B/ | c/) d c d e/- | e/ c (A/ B/) c (B/ | c/) d c d e/- | e/ c3 F/- | F/ B (A/ G/) F B/- | B/ D E F3/2 |]
+[V:A] D | E D/ E/ F F | F3 z/ F/- | F/ B A/ G/ F F/- | F/ D C/ B,/ C D/- | D/ E F G F/- | F/ F3 F/- | F/ B A/ G/ F F/- | F/ D C/ B,/ C D/- | D/ E D/ E/ F F/- | F/ F3 D/ | E/ F F F G/- | G/ F F F D/ | E/ F F F G/- | G/ F3 F/- | F/ B A/ G/ F F/- | F/ D C/ B,/ C3/2 |]
+[V:T] B, | B, B, C C | D3 z/ F,/- | F,/ B, A,/ G,/ F, B,/- | B,/ B, B, A, B,/- | B,/ B, B, B, A,/- | A,/ B,3 F,/- | F,/ B, A,/ G,/ F, B,/- | B,/ B, B, A, B,/- | B,/ B, B, C C/- | C/ D3 B,/- | B,/ B, C B, B,/- | B,/ A, F,/ G,/ A, B,/- | B,/ B, C B, B,/- | B,/ A,3 F,/- | F,/ B, A,/ G,/ F, B,/- | B,/ B, B, A,3/2 |]
+[V:B] B,, | E, G, F, F, | B,,3 z/ F,/- | F,/ B, A,/ G,/ F, D,/- | D,/ G, G, F, B,,/- | B,,/ E, D, E, F,/- | F,/ B,,3 F,/- | F,/ B, A,/ G,/ F, D,/- | D,/ G, G, F, B,,/- | B,,/ E, G, F, F,/- | F,/ B,,3 B,/- | B,/ B, A, B, E,/- | E,/ F, F, F, B,/- | B,/ B, A, B, E,/- | E,/ F,3 F,/- | F,/ B, A,/ G,/ F, D,/- | D,/ G, G, F,3/2 |]

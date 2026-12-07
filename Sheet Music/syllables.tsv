@@ -53,11 +53,13 @@ accomplished	ac-com-plished
 accord	ac-cord
 according	ac-cor-ding	ac-cording
 accords	ac-cords
+accursd	ac-cursd	accursd
 accursed	ac-cursed
 accuse	ac-cuse
 accuses	ac-cu-ses
 ache	ache
 acknowledge	ack-now-ledge
+acknowledged	ack-now-ledged
 acquaintance	ac-quain-tance
 acquitted	ac-quit-ted
 acre	a-cre
@@ -141,6 +143,7 @@ allegiance	al-le-giance
 alleluia	al-le-lu-ia
 alleluias	al-le-luias	al-leluias	al-le-lu-ias
 alloy	al-loy
+alls	alls
 ally	al-ly
 almighty	al-migh-ty
 almightys	al-migh-tys
@@ -231,6 +234,7 @@ appointed	ap-poin-ted
 appose	ap-pose	appose	ap-po-se
 appraise	ap-praise
 approach	ap-proach
+approaches	ap-proa-ches
 approaching	ap-proa-ching	ap-proaching
 appropriate	ap-pro-pri-ate
 approved	ap-proved
@@ -279,6 +283,7 @@ aside	a-side
 ask	ask
 asked	asked
 asking	a-sking	asking
+asks	asks
 asleep	a-sleep
 aspirations	a-spi-ra-tions
 aspire	a-spire	aspire
@@ -309,6 +314,7 @@ at	at
 ate	ate
 athirst	a-thirst	athirst
 atone	a-tone
+atoned	a-toned	atoned
 atonement	a-to-nement
 atones	a-tones	atones
 atoning	a-to-ning	a-toning
@@ -452,12 +458,14 @@ begotten	be-got-ten
 beguile	be-guile
 beguiled	be-guiled	be-gu-iled
 begun	be-gun
+behalf	be-half
 behavior	be-ha-vior
 beheld	be-held
 behest	be-hest
 behind	be-hind
 behold	be-hold
 beholder	be-hol-der
+beholders	be-hol-ders
 beholding	be-hol-ding	be-holding
 beholds	be-holds	beholds
 being	be-ing	being
@@ -517,6 +525,7 @@ bethlem	beth-lem	bethlem
 betide	be-tide
 betimes	be-times	betimes
 betoken	be-to-ken	be-token
+betray	be-tray
 betrayed	be-trayed
 better	bet-ter
 between	be-tween
@@ -628,6 +637,7 @@ bottle	bott-le
 boughs	boughs
 bought	bought
 bound	bound
+bounding	boun-ding	bounding
 boundless	bound-less
 bounds	bounds
 bounteous	boun-teous	bounteous	boun-te-ous
@@ -637,6 +647,7 @@ bountiful	boun-ti-ful
 bounty	boun-ty
 bow	bow
 bowed	bowed
+bowel	bo-wel
 bowels	bowels	bo-wels
 bowers	bo-wers	bowers
 bowing	bo-wing	bowing
@@ -772,12 +783,14 @@ canopy	ca-no-py
 canst	canst
 cant	cant
 captain	cap-tain
+captains	cap-tains
 captive	cap-tive
 captives	cap-tives
 captivity	cap-ti-vi-ty
 captors	cap-tors
 care	care
 carefully	ca-re-fully
+careless	ca-reless
 cares	cares
 careth	ca-reth
 careworn	ca-re-worn	ca-reworn
@@ -873,6 +886,7 @@ chastise	cha-stise
 chastisement	cha-sti-se-ment	cha-sti-sement
 chastnest	chast-nest	chastnest
 chastning	chast-ning	chastning
+cheat	cheat
 cheeks	cheeks
 cheer	cheer
 cheered	cheered	che-ered
@@ -918,6 +932,7 @@ christlike	christ-like	christlike	christ-li-ke
 christmas	christ-mas
 christs	christs
 church	church
+churches	chur-ches
 churchyard	church-yard
 chuse	chuse
 circling	cir-cling
@@ -927,6 +942,7 @@ citizens	ci-ti-zens
 city	ci-ty
 clad	clad
 claim	claim
+claimeth	clai-meth
 clap	clap
 clasp	clasp
 clasps	clasps
@@ -1004,6 +1020,7 @@ commend	com-mend
 commission	com-mis-sion
 commit	com-mit
 committed	com-mit-ted
+common	com-mon
 commune	com-mune
 communion	com-mu-nion
 community	com-mu-ni-ty
@@ -1020,6 +1037,7 @@ compassionate	com-pas-sio-nate
 compassions	com-pas-sions	com-passions	com-pas-si-ons
 complain	com-plain
 complaint	com-plaint
+complaints	com-plaints
 complete	com-plete
 completed	com-ple-ted
 comply	com-ply
@@ -1049,6 +1067,7 @@ conduct	con-duct
 conference	con-ference	con-fe-rence
 conferred	con-ferred
 confess	con-fess
+confessd	con-fessd	confessd
 confessed	con-fessed
 confesses	con-fes-ses
 confessing	con-fes-sing	con-fessing
@@ -1076,6 +1095,7 @@ congregations	cong-re-ga-tions
 conquer	con-quer
 conquered	con-quered	con-qu-ered
 conquering	con-que-ring	con-quering
+conqueror	con-que-ror
 conquerors	con-que-rors
 conquring	con-qu-ring	con-quring
 conqurors	con-qu-rors	con-qurors
@@ -1097,6 +1117,7 @@ constant	con-stant
 constantly	con-stant-ly
 constrain	cons-train
 constrained	cons-trained	cons-tra-ined
+constraining	cons-trai-ning	cons-training
 consultations	con-sul-ta-tions
 consume	con-sume
 consumed	con-sumed
@@ -1126,6 +1147,7 @@ contrivance	con-tri-vance
 contrived	con-trived
 control	con-trol
 controlling	con-trol-ling	con-trolling
+controls	con-trols
 conversation	con-ver-sa-tion
 converse	con-verse
 conversion	con-ver-sion
@@ -1148,6 +1170,7 @@ correctest	cor-rec-test
 corrupt	cor-rupt
 corruption	cor-rup-tion
 cost	cost
+costing	co-sting	costing
 costliest	cost-li-est	cost-liest
 costly	cost-ly
 cottage	cot-tage
@@ -1181,7 +1204,7 @@ covetous	co-ve-tous	co-vetous	co-ve-to-us
 covnant	cov-nant	covnant
 covring	cov-ring	covring
 coward	co-ward
-cowardice	cow-ar-dice
+cowardice	co-war-dice
 cradle	crad-le
 craft	craft
 craftsmans	craft-smans
@@ -1359,6 +1382,7 @@ defying	de-fy-ing	de-fying
 degradation	de-gra-da-tion
 degree	de-gree
 deign	deign
+deigned	deigned	de-igned
 deigns	deigns
 deignst	deignst
 deity	de-i-ty
@@ -1429,6 +1453,7 @@ desolation	de-so-la-tion
 desolations	de-so-la-tions	de-so-lations	de-so-la-ti-ons
 despair	de-spair
 despairing	de-spai-ring	de-spairing
+despisd	de-spisd	despisd
 despise	de-spise
 despised	de-spised
 despite	de-spite
@@ -1461,6 +1486,7 @@ devouring	de-vo-u-ring	de-vou-ring
 devours	de-vo-urs	de-vours
 devout	de-vout
 dew	dew
+dews	dews
 diadem	di-a-dem
 diamonds	dia-monds
 did	did
@@ -1583,6 +1609,7 @@ double	dou-ble
 doubles	do-ubles
 doubt	doubt
 doubtful	doubt-ful
+doubting	doub-ting	doubting
 doubtings	doub-tings	doubtings	do-ub-tings
 doubts	doubts
 dove	dove
@@ -1696,6 +1723,7 @@ eer	eer	e-er
 efface	ef-face
 effect	ef-fect
 effected	ef-fec-ted
+effectual	ef-fec-tual	ef-fectual	ef-fec-tu-al
 effort	ef-fort
 efforts	ef-forts
 egypt	e-gypt
@@ -1716,6 +1744,7 @@ embrace	em-brace
 embraces	em-bra-ces
 embracing	em-bra-cing	em-bracing
 emmanuel	em-ma-nu-el
+emmanuels	em-ma-nu-els	em-man-uels
 emotion	e-mo-tion
 empire	em-pi-re	em-pire
 empires	em-pi-res	em-pires
@@ -1725,6 +1754,7 @@ emptied	emp-tied
 empty	emp-ty
 enable	e-na-ble
 encamps	en-camps	encamps
+encircled	en-cir-cled
 encountered	en-coun-tered	en-co-un-tered
 encourage	en-cou-rage
 end	end
@@ -1755,6 +1785,7 @@ enlarge	en-large
 enlarged	en-larged
 enlighten	en-ligh-ten
 enlightened	en-ligh-tened
+enlisting	en-li-sting	en-listing
 enmies	en-mies	enmies	en-mi-es
 enmity	en-mi-ty
 enmys	en-mys	enmys
@@ -1850,6 +1881,7 @@ exalted	e-xal-ted
 exalting	e-xal-ting	e-xalting
 examine	e-xa-mine
 example	e-xam-ple
+exceedeth	ex-cee-deth
 exceeding	ex-cee-ding	ex-ceeding
 exceeds	ex-ceeds
 excel	ex-cel
@@ -1868,6 +1900,7 @@ exerts	e-xerts
 exile	e-xile
 exiled	e-xiled
 exiles	e-xiles
+expand	ex-pand
 expands	ex-pands
 expect	ex-pect
 expectant	ex-pec-tant
@@ -1902,7 +1935,7 @@ eyes	eyes
 fabled	fa-bled
 face	face
 faces	fa-ces
-facing	fa-cing
+facing	fa-cing	facing
 fade	fade
 fadeless	fa-de-less	fa-deless
 fading	fa-ding	fading
@@ -2054,7 +2087,7 @@ finish	fi-nish
 finished	fi-nished
 fire	fire	fi-re
 firebrands	fi-re-brands
-fired	fired	fi-red
+fired	fi-red
 fires	fires	fi-res
 firm	firm
 firmament	fir-ma-ment	fir-mament
@@ -2067,6 +2100,7 @@ fishers	fi-shers
 fit	fit
 fitness	fit-ness
 fitting	fit-ting	fitting
+five	five
 fix	fix
 fixed	fixed
 fixes	fi-xes
@@ -2077,6 +2111,7 @@ flames	flames
 flaming	fla-ming	flaming
 flash	flash
 flashing	fla-shing	flashing
+flatter	flat-ter
 flattered	flat-tered
 flattereth	flat-te-reth
 flattery	flat-te-ry	flat-tery
@@ -2242,6 +2277,7 @@ freedom	free-dom
 freely	free-ly
 frees	frees
 fresh	fresh
+fret	fret
 fretting	fret-ting	fretting
 friend	friend
 friendless	friend-less	friendless	fri-end-less
@@ -2361,6 +2397,7 @@ gladness	glad-ness	gladness
 glads	glads
 gladsome	glad-some	gladsome	glad-so-me
 glance	glance
+glass	glass
 glassy	glas-sy
 gleam	gleam
 gleaming	glea-ming	gleaming
@@ -2482,6 +2519,7 @@ guest	guest
 guests	guests
 guidance	gui-dance
 guide	guide
+guided	gui-ded
 guides	guides
 guidest	gui-dest
 guiding	gui-ding	guiding
@@ -2526,6 +2564,7 @@ handful	hand-ful
 handiwork	han-di-work
 hands	hands
 handyworks	han-dy-works
+hang	hang
 hangs	hangs
 happened	hap-pened
 happily	hap-pi-ly
@@ -2586,6 +2625,7 @@ heals	heals
 health	health
 healthful	health-ful
 healths	healths
+healthy	heal-thy
 heap	heap
 heaped	heaped	he-aped
 heaps	heaps
@@ -2766,6 +2806,7 @@ hurtful	hurt-ful
 husband	hus-band
 hush	hush
 hushd	hushd
+hushed	hushed
 hymn	hymn
 hymns	hymns
 hypocrisy	hy-po-cri-sy
@@ -2792,13 +2833,14 @@ im	im
 image	i-mage
 imaged	i-maged	imaged
 images	i-ma-ges
+imagination	i-ma-gi-na-tion
 imagine	i-ma-gine
 imbrue	im-brue	imbrue	im-bru-e
 imbrued	im-brued	imbrued	im-bru-ed
 imbued	im-bued
 imitate	i-mi-tate
 immanuel	im-ma-nuel
-immanuels	im-ma-nuels
+immanuels	im-ma-nuels	im-ma-nu-els
 immense	im-mense
 immortal	im-mor-tal
 immortality	im-mor-ta-li-ty
@@ -2809,6 +2851,7 @@ imparting	im-par-ting	im-parting
 imparts	im-parts
 impatience	im-pa-tience
 impelled	im-pelled
+impend	im-pend
 impended	im-pen-ded	im-pended
 implore	im-plore
 imploring	im-plo-ring	im-ploring
@@ -2874,7 +2917,7 @@ insert	in-sert	insert
 insomuch	in-so-much	in-somuch
 inspiration	in-spi-ra-tion
 inspire	in-spire	inspire
-inspired	in-spired	in-spi-red
+inspired	in-spi-red
 inspires	in-spires	inspires
 instead	in-stead
 instilled	in-stilled
@@ -2970,6 +3013,7 @@ journeys	jour-neys
 joy	joy
 joyful	jo-yful
 joyfully	jo-y-fully
+joyfulness	jo-y-ful-ness	jo-y-fulness
 joyous	jo-yous
 joys	joys
 jubilant	ju-bi-lant
@@ -3130,7 +3174,7 @@ less	less
 lessons	les-sons
 lest	lest
 let	let
-lethargy	leth-ar-gy
+lethargy	le-thar-gy
 leviathans	le-vi-a-thans
 lewd	lewd
 liars	li-ars
@@ -3242,6 +3286,7 @@ lost	lost
 lot	lot
 lots	lots
 loud	loud
+louder	lou-der
 loudest	lou-dest
 loudly	loud-ly
 lovd	lovd
@@ -3265,6 +3310,7 @@ lowing	lo-wing	lowing
 lowliest	low-liest	lowliest	low-li-est
 lowliness	low-li-ness	low-liness
 lowly	low-ly
+loyal	lo-yal
 lullaby	lul-la-by
 luring	lu-ring	luring
 lurk	lurk
@@ -3273,6 +3319,7 @@ lurking	lur-king	lurking
 lurks	lurks
 lust	lust
 luster	lu-ster
+lustered	lu-stered	lustered
 lusts	lusts
 lying	ly-ing	lying
 lyre	lyre
@@ -3401,6 +3448,7 @@ mercyseat	mer-cy-seat
 mere	mere
 meribah	me-ri-bah	me-ribah
 merit	me-rit
+merits	me-rits
 merry	mer-ry
 message	mes-sage
 messages	mes-sa-ges
@@ -3548,6 +3596,7 @@ nails	nails
 naked	na-ked
 name	name
 names	names
+nameth	na-meth
 naphtlis	napht-lis	naphtlis
 narrow	nar-row
 natal	na-tal
@@ -3563,6 +3612,7 @@ nazarene	na-za-rene	na-zarene	na-za-re-ne
 nazareth	na-za-reth
 near	near
 nearer	nea-rer
+neareth	nea-reth
 neath	neath	ne-ath
 neck	neck
 need	need
@@ -3804,6 +3854,7 @@ pardning	pard-ning	pardning
 pardon	par-don
 pardond	par-dond	pardond
 pardoned	par-doned
+pardoning	par-do-ning	par-doning
 pardons	par-dons
 parent	pa-rent
 parents	pa-rents
@@ -3905,6 +3956,7 @@ perverse	per-verse
 pervert	per-vert
 pestilence	pe-sti-lence
 petition	pe-ti-tion
+petitions	pe-ti-tions
 pharaoh	pha-raoh
 pharaohs	pha-raohs
 philistines	phi-li-stines
@@ -4083,6 +4135,7 @@ primal	pri-mal
 prince	prince
 princely	prin-cely
 princes	prin-ces
+print	print
 prints	prints
 prisner	pri-sner	prisner
 prisners	pri-sners	prisners
@@ -4092,6 +4145,7 @@ prisoners	pri-soners	pri-so-ners
 privilege	pri-vilege	pri-vi-lege
 prize	prize
 proceed	pro-ceed
+proceedeth	pro-cee-deth
 proceeding	pro-cee-ding	pro-ceeding
 proclaim	pro-claim
 proclaimed	pro-claimed	pro-cla-imed
@@ -4226,6 +4280,7 @@ rags	rags
 raiment	rai-ment	raiment	ra-i-ment
 raiments	rai-ments	raiments	ra-i-ments
 rain	rain
+rainbow	rain-bow
 rained	rained	ra-ined
 raise	raise
 raised	raised	ra-ised
@@ -4235,6 +4290,7 @@ raising	rai-sing	raising
 rams	rams
 ran	ran
 rang	rang
+ranging	rang-ing	ranging
 rank	rank
 ranked	ranked
 ranks	ranks
@@ -4256,11 +4312,13 @@ reaches	rea-ches
 read	read
 ready	rea-dy
 real	real
+really	real-ly
 realm	realm
 realms	realms
 reap	reap
 reapers	rea-pers	reapers	re-a-pers
 reapest	rea-pest
+reapeth	rea-peth
 reaping	rea-ping	reaping
 reappearing	reap-pea-ring	reap-pearing	re-ap-pea-ring
 rear	rear
@@ -4297,6 +4355,7 @@ reclaim	re-claim
 reclined	re-clined
 recognized	re-cog-nized
 recompense	re-com-pense
+reconcild	re-con-cild	re-concild
 reconciled	re-con-ciled
 reconciling	re-con-ci-ling	re-con-ciling
 record	re-cord
@@ -4372,6 +4431,7 @@ remained	re-mained	re-ma-ined
 remaineth	re-mai-neth
 remaining	re-mai-ning	re-maining
 remains	re-mains
+remedy	re-me-dy
 remember	re-mem-ber
 rememberance	re-mem-be-rance	re-mem-berance	re-mem-be-ran-ce
 remembered	re-mem-bered
@@ -4440,6 +4500,7 @@ requiteth	re-qui-teth	re-quiteth	re-qu-i-teth
 rescue	re-scue
 rescued	re-scued
 rescues	re-scues
+resemblance	re-sem-blance
 resemble	re-sem-ble
 resembling	re-sem-bling
 reserved	re-served
@@ -4476,6 +4537,7 @@ resurrectionlight	re-sur-rec-tion-light
 resurrections	re-sur-rec-tions
 retain	re-tain
 retire	re-tire	re-ti-re
+retreat	re-treat
 retribution	re-tri-bu-tion
 return	re-turn
 returned	re-turned
@@ -4554,6 +4616,7 @@ rolled	rolled
 rolling	rol-ling	rolling
 rolls	rolls
 room	room
+rooms	rooms
 root	root
 rose	rose
 rough	rough
@@ -4586,10 +4649,12 @@ rushing	ru-shing	rushing
 rustling	rust-ling	rustling
 sabaoth	sa-baoth	sabaoth	sa-ba-oth
 sabbath	sab-bath
+sabbaths	sab-baths
 sackcloth	sack-cloth	sackcloth
 sacrament	sa-cra-ment
 sacraments	sa-cra-ments
 sacred	sa-cred
+sacredness	sa-cred-ness
 sacrifice	sa-cri-fice
 sacrifices	sa-cri-fi-ces
 sacrificial	sa-cri-fi-cial	sa-cri-ficial
@@ -4712,6 +4777,7 @@ second	se-cond
 secret	se-cret
 secretly	se-cret-ly
 secure	se-cure
+secured	se-cured
 securely	se-cu-rely
 secures	se-cures
 securest	se-cu-rest
@@ -4875,6 +4941,7 @@ sicknesses	sick-nes-ses	sick-nesses
 side	side
 sideth	si-deth
 sigh	sigh
+sighed	sighed
 sighing	sigh-ing	sighing
 sighs	sighs
 sight	sight
@@ -4958,8 +5025,9 @@ slippry	slip-pry	slippry
 slope	slope
 slopes	slopes
 sloth	sloth
-slothful	sloth-ful
+slothful	sloth-ful	slothful
 slow	slow
+slowly	slow-ly
 slumber	slum-ber
 slumberers	slum-be-rers	slum-berers
 slumbers	slum-bers	slumbers
@@ -5107,6 +5175,7 @@ springest	spring-est
 springing	spring-ing	springing
 springs	springs
 springtime	spring-time
+sprinkles	sprink-les
 sprit	sprit
 sprits	sprits
 sprung	sprung
@@ -5123,6 +5192,7 @@ stagger	stag-ger
 stain	stain
 stained	stained	sta-ined
 stains	stains
+stake	stake
 stalk	stalk
 stall	stall
 stalwart	stal-wart
@@ -5138,6 +5208,7 @@ star	star
 stare	stare
 starry	star-ry
 stars	stars
+starve	starve
 state	state
 stately	sta-tely
 station	sta-tion
@@ -5154,6 +5225,7 @@ steals	steals
 steep	steep
 steeples	ste-eples
 stem	stem
+step	step
 stephen	ste-phen
 stepping	step-ping	stepping
 steps	steps
@@ -5161,6 +5233,7 @@ stern	stern
 stewards	ste-wards
 stick	stick
 stiff	stiff
+stifle	sti-fle
 still	still
 stilled	stilled
 stillest	stil-lest
@@ -5277,6 +5350,7 @@ suffring	suf-fring	suffring
 suffrings	suf-frings	suffrings
 sufice	su-fice	sufice	su-fi-ce
 suggest	sug-gest
+suit	suit
 sullen	sul-len
 sultry	sul-try
 sum	sum
@@ -5287,6 +5361,7 @@ summoning	sum-mo-ning	sum-moning
 summons	sum-mons
 sun	sun
 sunday	sun-day
+sundered	sun-dered	sundered
 sundry	sun-dry
 sung	sung
 sunlight	sun-light
@@ -5302,6 +5377,7 @@ supplication	sup-pli-ca-tion	sup-pli-cation	sup-pli-ca-ti-on
 supplications	sup-pli-ca-tions	sup-pli-cations	sup-pli-ca-ti-ons
 supplied	sup-plied
 supplies	sup-plies
+supplieth	sup-plieth	supplieth	sup-pli-eth
 supply	sup-ply
 supplying	sup-ply-ing	sup-plying
 support	sup-port
@@ -5314,10 +5390,11 @@ surcease	sur-cease
 sure	sure
 surely	su-rely
 surest	su-rest
-surety	su-re-ty
+surety	su-re-ty	sure-ty
 surges	sur-ges
 surging	sur-ging	surging
 surnamed	sur-named	surnamed
+surprise	sur-prise
 surrender	sur-ren-der
 surround	sur-round
 surrounded	sur-roun-ded
@@ -5353,6 +5430,7 @@ sweets	sweets
 swell	swell
 swelling	swel-ling	swelling
 swept	swept
+swerve	swerve
 swift	swift
 swiftly	swift-ly
 swing	swing
@@ -5456,6 +5534,7 @@ thanks	thanks
 thanksgiving	thanks-gi-ving	thanks-giving
 thapostle	tha-post-le	tha-postle
 thappointed	thap-poin-ted	thap-pointed	thap-po-in-ted
+thapproaching	thap-proa-ching	thap-proaching	thap-pro-a-ching
 tharchangels	thar-chang-els	thar-changels
 that	that
 thatoning	tha-to-ning	tha-toning
@@ -5572,6 +5651,7 @@ till	till
 timbrel	tim-brel	timbrel
 timbrels	tim-brels	timbrels
 time	time
+timely	ti-mely
 times	times
 timid	ti-mid
 tireless	ti-re-less
@@ -5746,6 +5826,7 @@ unable	u-na-ble
 unadvisedly	u-nad-vi-sed-ly	u-nad-vi-sedly
 unavailing	u-na-vai-ling	u-na-vailing
 unavenged	u-na-venged	u-navenged
+unaware	u-na-ware
 unawares	u-na-wares
 unbelief	un-be-lief	un-belief	un-be-li-ef
 unbinding	un-bin-ding	un-binding
@@ -5794,7 +5875,7 @@ unfathomed	un-fa-thomed	un-fathomed
 unfearing	un-fea-ring	un-fearing	un-fe-a-ring
 unfeigned	un-feigned	un-fe-igned	unfeigned
 unfilled	un-filled
-unfinished	un-fin-ished
+unfinished	un-fi-nished
 unfold	un-fold
 unfoldest	un-fol-dest
 unfolding	un-fol-ding	un-folding
@@ -5802,11 +5883,13 @@ unfurled	un-furled
 unfurling	un-fur-ling	un-furling
 ungodly	ung-od-ly
 ungranted	ung-ran-ted	ung-ranted
+ungrateful	ung-ra-teful
 unharmed	un-harmed
 unhasting	un-ha-sting	un-hasting
 unheard	un-heard
 unhindered	un-hin-dered
 unholy	un-ho-ly
+unhurt	un-hurt
 union	u-nion
 unison	u-ni-son
 unite	u-nite
@@ -5815,6 +5898,7 @@ unity	u-ni-ty
 universal	u-ni-ver-sal
 universe	u-ni-verse
 unjust	un-just
+unjustly	un-just-ly
 unknown	un-known
 unless	un-less
 unlike	un-like
@@ -5845,7 +5929,7 @@ untainted	un-tain-ted
 unthankfully	un-thank-ful-ly	un-thank-fully
 until	un-til
 untimely	un-ti-mely
-untired	un-tired
+untired	un-tired	untired
 unto	un-to
 untold	un-told
 untrod	un-trod	untrod
@@ -6033,6 +6117,7 @@ warn	warn
 warnd	warnd
 warning	war-ning	warning
 warring	war-ring	warring
+warrior	war-rior	war-ri-or
 warriors	war-riors	war-ri-ors
 wars	wars
 was	was
@@ -6084,10 +6169,12 @@ wearied	wea-ried
 wearies	wea-ries	wearies	we-a-ries
 wearing	wea-ring	wearing
 weary	wea-ry	weary
+web	web
 wed	wed
 wedding	wed-ding	wedding
 wedlock	wed-lock
 weds	weds
+week	week
 weekday	week-day
 weep	weep
 weeping	wee-ping	weeping
@@ -6285,6 +6372,7 @@ wouldst	wouldst
 wound	wound
 wounded	woun-ded
 wounds	wounds
+wove	wove
 wraps	wraps
 wrath	wrath
 wraths	wraths

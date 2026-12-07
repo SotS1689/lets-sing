@@ -1,0 +1,32 @@
+% Source: Cyber Hymnal Sabbath.nwc
+X:1
+T:Sabbath
+M:3/4
+L:1/8
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G3/2 A1/2 | B3 B c B | A4 F3/2 G1/2 | A3 c B A |
+[V:A] D3/2 G1/2 | G3 G A G | F4 D3/2 D1/2 | D3 F G D |
+[V:T] B,3/2 C1/2 | D3 D D D | D4 A,3/2 B,1/2 | C3 A, D C |
+[V:B] G,3/2 G,1/2 | G,3 G, F, G, | D,4 D,3/2 D,1/2 | D,3 D, D, D, |
+[V:S] G4 G3/2 A1/2 | B3 B c B | A4 d3/2 c1/2 | B G F2 E2 |
+[V:A] D4 G3/2 G1/2 | G3 G A G | F4 A3/2 A1/2 | G E D2 ^C2 |
+[V:T] B,4 B,3/2 C1/2 | D3 D D D | D4 D3/2 D1/2 | D B, A,2 (A, G,) |
+[V:B] G,4 G,3/2 G,1/2 | G,3 G, F, G, | D,4 F,3/2 F,1/2 | G, G, A,2 A,,2 |
+[V:S] D4 d3/2 c1/2 | B3 d c B | A4 B3/2 c1/2 | d3 G c B |
+[V:A] D4 B3/2 A1/2 | G3 G F G | F4 G3/2 G1/2 | G3 G A G |
+[V:T] F,4 D3/2 D1/2 | D3 D D D | D4 G,3/2 A,1/2 | B,3 B, D D |
+[V:B] D,4 D,3/2 F,1/2 | G,3 B, A, G, | D,4 D,3/2 D,1/2 | D,3 E, F, G, |
+[V:S] A4 d3/2 c1/2 | B3 d c B | A4 B3/2 c1/2 | d G B2 A2 |
+[V:A] F4 D3/2 D1/2 | D3 G F G | F4 G3/2 G1/2 | G G G2 F2 |
+[V:T] D4 B,3/2 A,1/2 | G,3 D D D | D4 G,3/2 A,1/2 | B, E D2 C2 |
+[V:B] D,4 D,3/2 F,1/2 | G,3 B, A, G, | D,4 G,3/2 G,1/2 | G, C, D,2 D,2 |
+[V:S] G4 |]
+[V:A] D4 |]
+[V:T] B,4 |]
+[V:B] G,4 |]

@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (Who_Is_on_the_Lords_Side-Armageddon.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ARMAGEDDON
+C:C. Luise Reichardt
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G G e d | c2 G2 | A A c c | G4 | ^G G A c | e2 d2 | c A G ^F | G4 | G G A E | G2 F2 | B G c E | D4 | E C F D | G E A F | E2 D2 | C4 | c G E C | A2 G2 | C D E F | G4 | c3/2 c/ c c | e2 c2 | G c d3/2 c/ | c4 |]
+[V:A] E E G G | G2 E2 | F F F F | E4 | E E E E | E2 ^G2 | A E D D | D4 | E E ^C C | E2 D2 | F F E C | B,4 | C C B, B, | C C C C | C2 B,2 | C4 | C G E C | F2 E2 | C D E F | G4 | E3/2 E/ A A | G2 G2 | E E F3/2 F/ | E4 |]
+[V:T] C C C B, | C2 C2 | C C C C | C4 | D D C C | B,2 E2 | E C B, A, | B,4 | G, G, G, G, | G, A, G, C | D D C C | G, F, E, D, | G, G, G, G, | G, G, A, C | G,2 G, F, | E,4 | C G, E, C, | C2 C2 | C, D, E, F, | G,4 | C3/2 C/ C C | C2 C2 | C C B,3/2 G,/ | G,4 |]
+[V:B] C, C, C G, | E,2 C,2 | F, F, A, A, | C4 | B, B, A, A, | ^G,2 E,2 | A, C, D, D, | G,,4 | G, G, G, G, | G, A, G, C | G, G, G, G, | G, F, E, D, | C, E, D, F, | E, G, F, A, | G,2 G,,2 | C,4 | C, G, E, C, | F,2 C,2 | C, D, E, F, | G,4 | A,3/2 A,/ F, F, | C2 E, F, | G, G, G,,3/2 G,,/ | C,4 |]

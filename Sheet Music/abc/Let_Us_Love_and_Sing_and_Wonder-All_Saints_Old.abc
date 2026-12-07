@@ -1,0 +1,24 @@
+% Source: Cyber Hymnal AllSaintsOld.nwc
+X:1
+T:All Saints Old
+M:4/4
+L:1/8
+Q:1/4=108
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] c2 G2 A2 A2 | G3 F E2 C2 | G2 (A B) c2 B2 | A2 A2 G4 |
+[V:A] E2 G2 F2 F2 | D2 (B,2 C2) C2 | D2 D2 C2 D2 | E2 (D C) B,4 |
+[V:T] G,2 C2 C2 D2 | G,2 G,2 G,2 E,2 | G,2 (^F, G,) G,2 G,2 | G,2 ^F,2 G,4 |
+[V:B] C,2 E,2 F,2 (D, C,) | B,,2 G,,2 C,2 C,2 | B,,2 (D, G,) E,2 D,2 | C,2 D,2 G,4 |
+[V:S] c2 G2 A2 A2 | G3 F E2 C2 | G2 (A B) c2 B2 | A2 A2 G4 |
+[V:A] C2 E2 F2 F2 | D2 (D2 C2) C2 | D2 D2 C2 D2 | E2 (D C) B,4 |
+[V:T] G,2 C2 C2 D2 | G,2 G,2 G,2 E,2 | G,2 (^F, G,) G,2 G,2 | G,2 ^F,2 G,4 |
+[V:B] E,2 C,2 F,2 (D, C,) | B,,2 G,,2 C,2 C,2 | B,,2 (D, G,) E,2 D,2 | C,2 D,2 G,,4 |
+[V:S] d2 d2 d2 (c d) | e2 (d c) d4 | c2 G2 (A B) c2 | d2 d2 c4 |]
+[V:A] G2 A2 G2 G2 | G2 G2 G4 | E2 G2 F2 E2 | A2 (G F) E4 |]
+[V:T] B,2 (D C) B,2 (C B,) | C2 (B, C) B,4 | C2 C2 C2 C2 | C2 B,2 C4 |]
+[V:B] G,2 ^F,2 (G, =F,) (E, D,) | C,2 (G, E,) G,4 | A,2 E,2 F,2 A,2 | F,2 G,2 C,4 |]

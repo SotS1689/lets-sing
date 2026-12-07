@@ -1,0 +1,36 @@
+% Source: Cyber Hymnal TellMeTheOldOldStory.nwc
+X:1
+T:Tell Me the Old, Old Story
+M:4/4
+L:1/8
+Q:1/4=112
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] E2 E3/2 F1/2 G2 G2 | A4 G2 G2 | c2 c2 c2 (E3/2 ^F1/2) | G6 G2 |
+[V:A] C2 C3/2 D1/2 E2 E2 | F4 E2 E2 | E2 E2 E2 (E3/2 ^D1/2) | (E4 D2) F2 |
+[V:T] G,2 G,3/2 G,1/2 C2 C2 | C4 C2 C2 | A,2 A,2 A,2 C2 | (C4 B,2) G,2 |
+[V:B] C,2 C,3/2 C,1/2 C,2 C,2 | C,4 C,2 C,2 | A,2 A,2 A,2 A,2 | G,6 G,2 |
+[V:S] c2 c2 (c B) (A G) | (A2 B2) c2 A2 | G2 (F E) D2 (G F) | E8 |
+[V:A] E2 E2 (E G) (F E) | (F2 G2) A2 F2 | E2 (D C) B,2 (E D) | C8 |
+[V:T] G,2 G,2 G,2 C2 | C4 C2 C2 | C2 G,2 G,2 G,2 | G,8 |
+[V:B] C,2 C,2 C,2 C,2 | F,4 F,2 F,2 | G,2 G,2 G,,2 G,,2 | C,8 |
+[V:S] (D3/2 C1/2) D3/2 E1/2 F2 F2 | (E3/2 F1/2) G4 G2 | (^F G) (A B) c2 ^F2 | G6 G2 |
+[V:A] (B,3/2 A,1/2) B,3/2 C1/2 D2 D2 | (C3/2 D1/2) E4 E2 | D2 D2 ^F2 D2 | D6 F2 |
+[V:T] G,2 G,3/2 G,1/2 G,2 G,2 | G,2 C4 C2 | (A, B,) (C B,) A,2 C2 | B,6 G,2 |
+[V:B] G,,2 G,,3/2 G,,1/2 G,,2 G,,2 | C,2 C,4 C,2 | D,2 D,2 D,2 D,2 | G,,6 G,2 |
+[V:S] c2 c2 (c B) (A G) | (A2 B2) c2 A2 | G2 (F E) D2 (G F) | E8 |
+[V:A] E2 E2 (E G) (F E) | (F2 G2) A2 F2 | E2 (D C) B,2 (E D) | C8 |
+[V:T] G,2 G,2 G,2 C2 | C4 C2 C2 | C2 G,2 G,2 G,2 | G,8 |
+[V:B] C,2 C,2 C,2 C,2 | F,4 F,2 F,2 | G,2 G,2 G,,2 G,,2 | C,8 |
+[V:S] E2 E3/2 F1/2 G2 G2 | A4 G4 | B2 B3/2 c1/2 d2 d2 | d4 c4 |
+[V:A] C2 C3/2 D1/2 E2 E2 | F4 E4 | F2 F3/2 E1/2 F2 F2 | F4 E4 |
+[V:T] G,2 G,3/2 G,1/2 C2 C2 | C4 C4 | D2 D3/2 C1/2 B,2 B,2 | B,4 C4 |
+[V:B] C,2 C,3/2 C,1/2 C,2 C,2 | F,4 C,4 | G,2 G,3/2 G,1/2 G,2 G,2 | G,4 C,4 |
+[V:S] e2 e3/2 d1/2 c2 c2 | c4 A2 A2 | G2 c2 (B c) d2 | c8 |]
+[V:A] G2 G3/2 F1/2 E2 G2 | F4 F2 F2 | E2 E2 (D E) F2 | E8 |]
+[V:T] C2 C3/2 G,1/2 G,2 _B,2 | A,4 C2 C2 | C2 G,2 G,2 G,2 | G,8 |]
+[V:B] C,2 C,3/2 C,1/2 C,2 C,2 | F,4 F,2 F,2 | G,2 G,2 G,2 G,,2 | C,8 |]

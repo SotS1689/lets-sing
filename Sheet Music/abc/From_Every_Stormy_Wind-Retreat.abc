@@ -1,0 +1,18 @@
+% Source: transcribed from the app's own MIDI (From_Every_Stormy_Wind-Retreat.mid) by Sheet Music/transcribe_midi.py
+% Slurs added by hand where the Trinity Hymnal (no. 631) sings two notes to one syllable (From, -y, from, a, 'tis, -neath).
+X:1
+T:RETREAT
+C:Thomas Hastings
+M:6/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] (D/ E/) | F2 F F (E D) | G2 G F2 (A/ B/) | c2 c c B A | B2 d c2 c | d2 c (B2 G) | F2 D C2 (D/ E/) | F2 F (F E) D | G3 A3 | B4- B2 |]
+[V:A] B,/ C/ | D2 D D C B, | B,2 E D2 C/ D/ | E2 E E D C | D2 F F2 F | F2 F D2 E | D2 B, A,2 B,/ C/ | D2 D D C B, | B,3 E3 | D4- D2 |]
+[V:T] F, | B,2 B, B,2 F, | E,2 B, B,2 C/ B,/ | A,2 A, A, B, C | B,2 B, A,2 A, | B,2 A, B,2 B, | B,2 F, F,2 F, | B,2 B, B,2 F, | E,3 C3 | B,4- B,2 |]
+[V:B] B,, | B,,2 B,, B,,2 B,, | E,2 E, B,,2 F, | F,2 F, F,2 F, | B,,2 B,, F,2 F, | B,,2 F, G,2 E, | B,,2 D, F,2 B,, | B,,2 B,, B,,2 B,, | E,3 F,3 | B,,4- B,,2 |]

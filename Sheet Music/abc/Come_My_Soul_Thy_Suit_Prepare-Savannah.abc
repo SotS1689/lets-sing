@@ -1,0 +1,16 @@
+% Source: transcribed from the app's own MIDI (Come_My_Soul_Thy_Suit_Prepare-Savannah.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:SAVANNAH (FOUNDERY)
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] A (A/ G/) | F E (D/ E/) F | E2 A (A/ G/) | F E (D/ E/) F | E2 A A | B (A/ G/) F ^G | A2 B c | d (F/ E/) F E | D4 |]
+[V:A] D E | D C D/ E/ D | C2 D C | D C B, D | C2 D D | D E D D | C2 D E | D D D C | D4 |]
+[V:T] F, A, | A, A, A, A, | A,2 A, A, | A, G, F, B, | E,2 D, D/ C/ | B, E, A, B, | E,2 B, ^A, | B, B, A, G, | F,4 |]
+[V:B] D, C, | D, G, F, D, | A,,2 F, E, | D, A,, B,, ^G,, | A,, G,, F,, F, | G, C, D,/ C,/ B,, | A,,2 G,, F,, | B,, G,, A,, A,, | D,4 |]

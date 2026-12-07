@@ -1,0 +1,33 @@
+% Source: Cyber Hymnal WasFragIchNachDerWelt.nwc
+% Slur added by hand: "flow-" is sung over E-D (Trinity Hymnal no. 602).
+X:1
+T:Was fragâ ich nach der Welt?
+M:4/4
+L:1/8
+Q:1/4=115
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G2 | E2 (D C) G2 G2 | A6 A2 | (D C) D2 G2 F2 |
+[V:A] D2 | C2 B,2 C2 E2 | F6 D2 | (D C) B,2 C2 D2 |
+[V:T] G,2 | G,2 F,2 G,2 C2 | C6 C2 | (B, A,) (G, F,) G,2 G,2 |
+[V:B] B,,2 | C,2 D,2 E,2 C,2 | F,6 ^F,2 | G,2 (G, F,) (E, D,) (C, B,,) |
+[V:S] (E2 D2) C2 G2 | A2 A2 G2 F2 | E6 D2 | E2 ^F2 G2 A2 |
+[V:A] D C- C B, G,2 C2 | C2 F2 (F E) D2 | C6 D2 | C2 C2 B,2 E2 |
+[V:T] G,4 E,2 G,2 | F,2 A,2 (B, C) (C B,) | G,6 G,2 | G,2 A,2 G,2 G,2 |
+[V:B] C,2 G,,2 C,2 E,2 | F,2 D,2 G,2 G,,2 | C,6 B,,2 | C,2 (B,, A,,) E,2 (D, C,) |
+[V:S] (B2 A G) G2 G2 | G2 G2 c2 _B2 | A6 A2 | A2 A2 d2 c2 |
+[V:A] D4 D2 D2 | (E D) (E F) G2 E2 | F6 G2 | G2 ^F2 (^F E) (E D) |
+[V:T] (G,2 ^F,2) B,2 G,2 | C2 C2 G,2 C2 | C6 E2 | D2 A,2 (A, G,) (G, ^F,) |
+[V:B] D,4 G,,2 E,2 | C2 (C, D,) E,2 C,2 | F,6 ^C,2 | (D, E,) (D, C,) (B,, C,) D,2 |
+[V:S] B6 G2 | A2 G2 A2 B2 | c6 G2 | G2 (F E) D2 D2 |
+[V:A] D6 C2 | C2 C2 (F E) F2 | E6 D2 | (E D) C2 C2 B,2 |
+[V:T] G,6 G,2 | F,2 G,2 (D C) D2 | C6 D2 | G,2 A,2 A,2 (G, F,) |
+[V:B] G,,6 E,2 | F,2 E,2 D,2 ^G,,2 | A,,6 B,,2 | (C, B,,) (A,, G,,) F,,2 G,,2 |
+[V:S] C6 |]
+[V:A] G,6 |]
+[V:T] E,6 |]
+[V:B] C,,6 |]

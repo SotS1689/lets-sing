@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (O_Christ_Our_King_Creator_Lord-Cromer.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:CROMER
+C:John A. Lloyd, Sr.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D G B | E (c/ A/) G (F/ C/) | G A B d | G (c/ B/) A (G/ ^C/) | F F G A | B B c (d/ =F/) | e e d c | B (c/ A/) G (F/ C/) | G4 |]
+[V:A] B, D D | C E/ C/ B,/ D/ F/ C/ | B, D D D | B, E A,/ D/ G/ ^C/ | D A, B, D | D G, G,/ G/ d/ =F/ | E G G F | G E/ C/ B,/ D/ F/ C/ | B,4 |]
+[V:T] G, G, G, | G, A, D,/ B,/ A, | G, F, G, G, | G, A,/ G,/ F, G, | A, D, D,/ D/ A,,/ C/ | B, D/ =F,/ G, B, | C C B, A, | G, G,/ E,/ D,/ B,/ A, | G,4 |]
+[V:B] G,, B,, G,, | C, A,, D, D, | G,, D, G, B,, | E, A,, D, E, | D, D,/ C,/ B,, A,,/ C/ | G,,/ G, =F,/ E, D, | C, C, D, D, | E, C, D, D, | G,,4 |]
