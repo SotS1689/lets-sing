@@ -1,0 +1,40 @@
+% Source: Cyber Hymnal FightTheGoodFight.nwc
+X:1
+T:Fight the Good Fight
+M:6/8
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:A
+[V:S] E | A2 B A2 F | E3 A2 B | c2 d c2 B |
+[V:A] E | A2 B A2 F | E3 C2 D | E2 F E2 D |
+[V:T] E, | A,2 B, A,2 F, | E,3 E,2 E, | A,2 A, A,2 E, |
+[V:B] E, | A,2 B, A,2 F, | E,3 A,,2 A,, | A,,2 A,, A,,2 A,, |
+[V:S] A3- A2 G | F2 ^E F2 G | A2 G A2 B | c2 B B2 c |
+[V:A] C3- C2 E | D2 D D2 D | D2 D D2 D | ^D2 ^D ^D2 ^D |
+[V:T] E,3- E,2 A, | A,2 B, A,2 G, | F,2 ^E, F,2 F, | F,2 F, A,2 A, |
+[V:B] A,,3- A,,2 C, | D,2 D, D,2 D, | D,2 D, D,2 D, | B,,2 B,, B,,2 B,, |
+[V:S] B6 | E3 F3 | E3 A2 B | c2 c d3 |
+[V:A] (E3 D3) | C3 D3 | C3 C2 D | E2 E F3 |
+[V:T] G,6 | A,3 A,3 | A,3 E,2 E, | A,2 A, A,3 |
+[V:B] E,6 | A,,3 A,,3 | A,,3 A,,2 A,, | A,,2 A,, D,3 |
+[V:S] c3- c2 z | B3 c3 | B3 B2 A | G F E F2 B |
+[V:A] E3- E2 z | E3 E3 | E3 E2 F | E ^D E C2 ^D |
+[V:T] A,3- A,2 z | G,3 A,3 | G,3 B,2 C | B, A, G, A,2 A, |
+[V:B] A,,3- A,,2 z | E,3 E,3 | E,3 G,,2 A,, | B,, B,, B,, B,,2 B,, |
+[V:S] E3- E2 z | E F G (A B) c | d3- d2 B | e3- e2 d |
+[V:A] E3- E2 z | E E E E2 A | G3- G2 G | c3- c2 B |
+[V:T] G,3- G,2 z | G, A, B, (C B,) A, | B,2 E E3- | E2 E E2 E |
+[V:B] E,3- E,2 z | E, E, E, E,2 E, | E,2 E, E,3- | E,2 E, (E, F,) G, |
+[V:S] c2 B A3 | A2 A A2 A | B2 A G2 F | E A2 B3 |
+[V:A] A2 E E3 | F2 F F2 F | D2 D D2 D | C E2 E3 |
+[V:T] E2 D C3 | D2 D D2 D | F,2 F, B,2 A, | A, C2 D3 |
+[V:B] A,2 A, A,3 | D,2 D, D,2 D, | D,2 D, D,2 D, | E, E,2 E,3 |
+[V:S] A3- A2 |]
+[V:A] E3- E2 |]
+[V:T] C3- C2 |]
+[V:B] A,,3- A,,2 |]

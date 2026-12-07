@@ -10,6 +10,7 @@ hymn the app already has (an alternate tune).
     python "Missing Hymns/add_from_cyber_hymnal.py" <page url> [options]
 
     --tune NAME     use the page's alternate tune whose name contains NAME
+    --reuse STEM    reuse this app MIDI (file stem) for the tune, or 'none' to use the Cyber Hymnal's
                     (default: the page's main "Music:" tune)
     --verses 1-4,6  only these stanzas (default: all the page gives)
     --title TEXT    the title to list it under (default: the page's title)
@@ -90,14 +91,19 @@ def tune_of(fragment, url):
 def read_page(url):
     page = fetch(url).decode("utf-8", errors="replace")
     title = text(re.search(r"<title>(.*?)</title>", page, re.S).group(1))
-    words = re.search(r'<span class="lead">Words:</span>(.*?)</p>', page, re.S)
-    author = re.search(r'<a href="[^"]*/bio/[^"]+">(.*?)</a>', words.group(1)) if words else None
-    words_line = text(words.group(1)) if words else ""
+    # "Words:" and "Music:" lines, or one "Words & Music:" line (gospel songs; may have soft hyphens)
+    both = r'<span class="lead">Words (?:&amp;|&) Mu­?sic:</span>'
+    words = re.search(rf'<span class="lead">Words:</span>(.*?)</p>|{both}(.*?)</p>', page, re.S)
+    words_html = (words.group(1) or words.group(2)) if words else ""
+    author = re.search(r'<a href="[^"]*/bio/[^"]+">(.*?)</a>', words_html)
+    words_line = re.sub(r"\s*\(🔊[^)]*\)", "", text(words_html))  # the listen/pdf/nwc links
     # Just the source, up to the sentence with its year: some pages run on into a story
     year = re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b[^.]*", words_line)
     words_line = words_line[:year.end()] if year else words_line.split(". ")[0]
-    music = re.search(r'<span class="lead">Music:</span>(.*?)</p>', page, re.S)
-    tunes = [tune_of(music.group(1), url)] if music else []
+    music = re.search(rf'<span class="lead">Mu­?sic:</span>(.*?)</p>|{both}(.*?)</p>', page, re.S)
+    tunes = [tune_of(music.group(1) or music.group(2), url)] if music else []
+    if music and music.group(2) is not None and tunes[0]["name"] == Path(tunes[0]["midi"] or "tune").stem.replace("_", " ").title():
+        tunes[0]["name"] = title  # a gospel song's tune is named for the song
     alt = re.search(r'<div class="alt-tune">(.*?)</div>', page, re.S)
     if alt:
         tunes += [tune_of(li, url) for li in re.findall(r"<li>(.*?)</li>", alt.group(1), re.S)]
@@ -343,6 +349,7 @@ def main():
     ap.add_argument("--tune")
     ap.add_argument("--verses")
     ap.add_argument("--title")
+    ap.add_argument("--reuse", help="the app hymn MIDI (file stem) to reuse, or 'none' for the Cyber Hymnal's")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--page-text", action="store_true")
     args = ap.parse_args()
@@ -386,6 +393,8 @@ def main():
     # The app's own copy of this tune: a hymn set to it whose MIDI and score are here
     reuse = [h for h in hymns if tune_names(h) & wanted and (MIDI_DIR / midi_file(h)).exists()]
     reuse.sort(key=lambda h: not (ABC_DIR / (Path(midi_file(h)).stem + ".abc")).exists())
+    if args.reuse:  # the same tune name can cover another setting (meter, variant)
+        reuse = [] if args.reuse == "none" else [h for h in hymns if Path(midi_file(h)).stem == args.reuse]
 
     same_title = [h for h in hymns if norm(h["title"]) == norm(title)]
     stem = f"{slug(title)}-{slug(tune['name'])}"
@@ -396,7 +405,8 @@ def main():
         "id": new_id, "title": title, "tune": tune["name"],
         "Author": page["author"], "Composer": tune["composer"],
         "midi_url": f"assets/midi/{stem}.mid", "mp3_url": "", "verses": verses,
-        "credits": f"Words: {page['words'].rstrip('.')}. Music: '{tune['name'].upper()}' {tune['composer']}"
+        "credits": f"Words: {page['words'].rstrip('.')}. Music: '{tune['name'].upper()}'"
+                   + (f" {tune['composer']}" if tune["composer"] else "")
                    + (f", {tune['year']}" if tune["year"] and tune["year"] not in tune["composer"] else "")
                    + f". Text and tune as given in the Cyber Hymnal ({args.url.split('://')[-1]}). copyright: public domain.",
     }

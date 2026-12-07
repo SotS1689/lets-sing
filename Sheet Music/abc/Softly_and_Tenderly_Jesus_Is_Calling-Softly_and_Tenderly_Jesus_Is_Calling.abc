@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (Softly_and_Tenderly_Jesus_Is_Calling-Softly_and_Tenderly_Jesus_Is_Calling.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:SOFTLY AND TENDERLY JESUS IS CALLING
+C:Will L. Thompson
+M:6/8
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] c3/4 (B1/4 A/) A/ | G/ A/ B/ A/ F/ F/ | E3/2 A/ A/ A/ | c3/4 (B1/4 A/) B3/2- | B c3/4 (B1/4 A/) A/ | G/ A/ B/ A/ F/ F/ | E3/2 A/ A/ d/ | c3/4 (A1/4 B/) A3/2- | A E/ B G/ | G c/ A B/ | c3/2 B/ B/ (B/ | c1/4) c3/4 =d/ e d/ | d z/ c3/4 (B1/4 A/) | A/ G/ A/ B/ A/ F/ | F/ E3/2 A/ A/ | d/ c3/4 A1/4 B/ A |]
+[V:A] E3/4 D1/4 C/ E/ | D/ C/ D/ D/ D/ D/ | C3/2 E/ E/ E/ | =D3/4 D1/4 D/ E3/2- | E E3/4 D1/4 C/ E/ | D/ C/ D/ D/ D/ D/ | C3/2 E/ E/ F/ | E3/4 C1/4 D/ C3/2- | C E/ B G/ | G c/ A G/ | c3/2 G/ G/ B/ | =A1/4 A3/4 A/ G A/ | B z/ E3/4 D1/4 C/ | E/ D/ C/ D/ D/ D/ | D/ C3/2 E/ E/ | F/ E3/4 C1/4 D/ C |]
+[V:T] A,3/4 A,1/4 A,/ A,/ | E,/ E,/ F,/ F,/ A,/ A,/ | A,3/2 C/ C/ C/ | A,3/4 A,1/4 B,/ G,3/2- | G, A,3/4 A,1/4 A,/ A,/ | E,/ E,/ F,/ F,/ A,/ A,/ | A,3/2 A,/ A,/ A,/ | A,3/4 A,1/4 G,/ A,3/2- | A, z3/2 D/ | D E/ C E/ | E3/2 E/ E/ E/ | E1/4 E3/4 B,/ B,3/2 | E z/ A,3/4 A,1/4 A,/ | A,/ E,/ E,/ F,/ F,/ A,/ | A,/ A,3/2 A,/ A,/ | A,/ A,3/4 A,1/4 G,/ A, |]
+[V:B] A,,3/4 A,,1/4 A,,/ C,/ | B,,/ A,,/ D,/ D,/ D,/ A,,/ | A,,3/2 A,/ A,/ A,/ | F,3/4 F,1/4 F,/ E,3/2- | E, A,,3/4 A,,1/4 A,,/ C,/ | B,,/ A,,/ D,/ D,/ F,/ A,,/ | A,,3/2 C,/ C,/ D,/ | E,3/4 E,1/4 E,/ A,,3/2- | A,, z3/2 E,/ | E, E/ C E,/ | A,3/2 B,/ B,/ G,/ | F,1/4 F,3/4 B,/ E, F,/ | G, z/ A,,3/4 A,,1/4 A,,/ | C,/ B,,/ A,,/ D,/ D,/ D,/ | A,,/ A,,3/2 C,/ C,/ | D,/ E,3/4 E,1/4 E,/ A,, |]

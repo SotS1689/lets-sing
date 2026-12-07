@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (We_Three_Kings-We_Three_Kings.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:WE THREE KINGS
+C:John H. Hopkins, Jr.
+M:3/8
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B A/ | G (E/ | F/) (G/ F/) | E3/2 | B A/ | G E/ | F/ G/ F/ | E3/2 | G G/ | A A/ | B B/ | d/ c/ B/ | A/ B/ A/ | G F/ | E3/2- | E3/2 | F3/2 | A3/2 | G G/ | G D/ | G E/ | G3/2 | G G/ | G D/ | G E/ | G3/2 | G G/ | A B/ | c B/ | A B/ | G G/ | G D/ | G E/ | G3/2 |]
+[V:A] G F/ | E E/ | ^D/ D/ D/ | E3/2 | G F/ | E E/ | ^D/ D/ D/ | E3/2 | E E/ | F F/ | G G/ | G/ F/ G/ | E/ E/ E/ | E ^D/ | E3/2- | E3/2 | D3/2 | D3/2 | D D/ | D B,/ | E C/ | D3/2 | D D/ | D B,/ | E C/ | D3/2 | E E/ | F G/ | G G/ | F G/ | D D/ | D B,/ | E C/ | D3/2 |]
+[V:T] B, B,/ | B, G,/ | A,/ B,/ A,/ | G,3/2 | B, B,/ | B, G,/ | A,/ B,/ A,/ | G,3/2 | B, B,/ | D D/ | D D/ | B,/ C/ D/ | C/ C/ C/ | B, A,/ | G,3/2- | G,3/2 | A,3/2 | C3/2 | B, B,/ | B, G,/ | G, G,/ | B,3/2 | B, B,/ | B, G,/ | B, G,/ | B,3/2 | B, B,/ | D D/ | E D/ | D D/ | B, B,/ | B, B,/ | G, G,/ | B,3/2 |]
+[V:B] E, E,/ | E, E,/ | B,,/ B,,/ B,,/ | E,3/2 | E, E,/ | E, E,/ | B,,/ B,,/ B,,/ | E,3/2 | E, E,/ | D, D,/ | G, G,/ | B,/ A,/ G,/ | A,/ A,/ A,/ | B, B,,/ | E,3/2- | E,3/2 | D,3/2 | D,3/2 | G, G,/ | G, G,/ | C, C,/ | G,3/2 | G, G,/ | G, G,/ | E, C,/ | G,,3/2 | E, E,/ | D, G,/ | C, G,/ | D, G,/ | G, G,/ | G, G,/ | C, C,/ | G,,3/2 |]

@@ -18,6 +18,9 @@ a reading aid only - a verse is only set when every line comes out to the right
 number of syllables, whatever the cut.
 
     python "Sheet Music/build_syllables.py" path/to/cmudict.dict
+
+Words split by hand go in Sheet Music/syllables_hand.tsv (same layout); each
+line there replaces what this script would write for that word.
 """
 
 import json
@@ -27,6 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "Sheet Music" / "syllables.tsv"
+HAND = ROOT / "Sheet Music" / "syllables_hand.tsv"
 
 VOWELS = "aeiouy"
 # Consonant pairs that begin a syllable together (so "a-bove" but "sil-ver")
@@ -184,6 +188,11 @@ def main():
                 key = re.sub(r"[^a-z]", "", w.lower())
                 if key and key not in words:
                     words[key] = splits(w, cmu)
+    if HAND.exists():
+        for line in HAND.read_text(encoding="utf-8").splitlines():
+            k, *v = line.strip().split("\t")
+            if k and v and not k.startswith("#"):
+                words[k] = v
     lines = [f"{k}\t" + "\t".join(v) for k, v in sorted(words.items()) if v]
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{len(words)} words, {len(lines)} written -> {OUT.relative_to(ROOT)}")

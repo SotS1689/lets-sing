@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (All_Things_Bright_and_Beautiful-Royal_Oak.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ROYAL OAK
+C:Martin F. Shaw
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] d B c B | (A/ G/) (F/ E/) D B | c E F (E/ F/) | G4 | d B c B | (A/ G/) (F/ E/) D B | c E F (E/ F/) | G3 D | B, D D (C/ B,/) | C E2 C | (E/ G/) A (F/ G/) A | D3 (G/ A/) | B A G (A/ B/) | c3/2 z/ A (B/ c/) | d E F (E/ F/) | G4 |]
+[V:A] D2 C D | E C D B | C2 A,2 | B,3 C | D2 C D | E C D B | C2 A,2 | B,3 D | B, D D C/ B,/ | C E2 C | D E D D | D3 D | D3 F | E B F D | D E A,2 | B,4 |]
+[V:T] G,2 F, G, | E, A,/ F,/ G, G, | E, C, D, D,, | G, D, G, A, | B, G, G,2 | E, A,/ F,/ G, G, | E, C, D, D,, | G,, D, G, D, | G,, G, =F, G, | E, G, A,,2 | A, G, A, F, | G,3 C | B,3 F,/ G,/ | A,3/2 z/ F, C, | G,2 D, D,, | G, D, G,,2 |]
+[V:B] B,, G,, A,, G,, | C, A,, B,, G, | E, C, D, D,, | G,, D, G, A, | G, F, E, D, | C, A,, B,, G, | E, C, D, D,, | G,, D, G, D, | G,, G, =F, G, | C,2 A,,2 | D,3 C, | B,, A,, G,, E,/ F,/ | G, F, E, D, | C, A,, D, C, | B,, C, D, D,, | G, D, G,,2 |]

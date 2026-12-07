@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (God_Be_with_You_Till_We_Meet_Again-God_Be_with_You.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:GOD BE WITH YOU
+C:William G. Tomer
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] E3/2 E/ E/ E/ E/ E/ | G D E2 | A3/2 A/ A/ A/ A/ A/ | A2 G2 | G3/2 G/ G/ G/ G/ G/ | G2 E2 | E3/2 (E/ A/) (G/ C/) D/ | E D C (E3/4 F1/4) | G c e (d3/4 c1/4) | A c2 (B3/4 A1/4) | G3/2 (A/ G/) (E/ C/) E/ | D3 E3/4 F1/4 | G c e d3/4 c1/4 | A c2 c3/4 (A1/4 | G/) E/ C/ D/ E D | C4 |]
+[V:A] C3/2 C/ C/ C/ C/ C/ | C B, C2 | C3/2 F/ F/ F/ F/ F/ | F2 E2 | D3/2 D/ D/ D/ F/ F/ | E2 C2 | C3/2 C/ F/ E/ C/ C/ | C B, C C3/4 D1/4 | E2 G G3/4 G1/4 | F A2 G3/4 F1/4 | E3/2 F/ E/ C/ C/ E/ | B,3 C3/4 D1/4 | E2 G G3/4 G1/4 | F A2 F3/4 F1/4 | E/ C/ C/ C/ C B, | C4 |]
+[V:T] G,3/2 G,/ G,/ G,/ G,/ G,/ | G, G, G,2 | F,3/2 C/ C/ C/ C/ C/ | C2 C2 | B,3/2 B,/ B,/ B,/ D/ D/ | C2 G,2 | G,3/2 G,/ C/ C/ G,/ A,/ | G, F, E, z | z G,/ G,/ C C3/4 C1/4 | C C C C3/4 C1/4 | C3/2 C/ C/ G,/ E,/ G,/ | G, G,/ G,/ G, z | z G,/ G,/ C C3/4 C1/4 | C C C A,3/4 C1/4 | C/ G,/ G,/ A,/ G, F, | E,4 |]
+[V:B] C,3/2 C,/ C,/ C,/ C,/ C,/ | E, G, C,2 | F,3/2 F,/ F,/ F,/ F,/ F,/ | C,2 C,2 | G,3/2 G,/ G,/ G,/ G,,/ G,,/ | C,2 C,2 | C,3/2 C,/ C,/ C,/ E,/ F,/ | G, G,, C, z | z C,/ C,/ C, E,3/4 E,1/4 | F, F, F, F,3/4 F,1/4 | C,3/2 C,/ C, C, | G,, G,,/ G,,/ G,, z | z C,/ C,/ C, E,3/4 E,1/4 | F, F, F, F,3/4 F,1/4 | C,/ C,/ E,/ F,/ G, G,, | C,4 |]

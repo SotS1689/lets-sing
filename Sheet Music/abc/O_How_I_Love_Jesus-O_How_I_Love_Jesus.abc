@@ -1,0 +1,16 @@
+% Source: transcribed from the app's own MIDI (O_How_I_Love_Jesus-O_How_I_Love_Jesus.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:O HOW I LOVE JESUS
+M:6/8
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] A/ c c/ | (c/ B/) c/ A A/ | A A/ B B/ | (B/ A/) B/ c3/2 | e d/ c c/ | (c/ B/) c/ A A/ | A A/ (B/ c/) d/ | c B/ A3/2- | A3/2 c3/2 | (c/ B/) c/ A3/2 | A3/2 B3/2 | (B/ A/) B/ c3/2 | e d/ c3/2 | c/ B/ c/ A3/2 | A A/ (B/ c/) d/ | c B/ A3/2 |]
+[V:A] C/ E E/ | E/ D/ E/ C C/ | C E/ E E/ | E E/ E3/2 | A E/ E E/ | E/ D/ E/ C C/ | C E/ F F/ | E D/ C3/2- | C3/2 E3/2 | E/ D/ E/ C3/2 | C E/ D3/2 | D/ C/ D/ E3/2 | A3/2 E3/2 | E/ D/ E/ C3/2 | C E/ F F/ | E D/ C3/2 |]
+[V:T] A,/ A, A,/ | A, A,/ A, A,/ | A, A,/ G, G,/ | G,/ F,/ G,/ A,3/2 | C B,/ A, A,/ | A, A,/ A, A,/ | A, A,/ A, A,/ | A, G,/ A,3/2- | A,3/2 A,3/2 | A,/ A,/ A,/ A,3/2 | A,3/2 G,3/2 | G,/ A,/ G,/ A,3/2 | C B,/ A,3/2 | A,/ A,/ A,/ A,3/2 | A, A,/ A, A,/ | A, G,/ A,3/2 |]
+[V:B] A,,/ A,, A,,/ | A,, A,,/ A,, A,,/ | A,, C,/ E, E,/ | E, E,/ A,3/2 | C A,/ A,, A,,/ | A,, A,,/ A,, A,,/ | A,, C,/ D, D,/ | E, E,/ A,,3/2- | A,,3/2 A,,3/2 | A,,/ A,,/ A,,/ A,,3/2 | A,, C,/ E,3/2 | E,/ E,/ E,/ A,3/2 | A,3/2 A,,3/2 | A,,/ A,,/ A,,/ A,,3/2 | A,, D,/ D, D,/ | E, E,/ A,,3/2 |]

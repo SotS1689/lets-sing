@@ -63,6 +63,22 @@
     "credits": "Words: Isaac Watts, 1709. Music: 'St. Cross' John Bacchus Dykes, 1861. Setting: \"Hymns Ancient and Modern\", 1869. copyright: public domain.  This score is a part of the Open Hymnal Project, 2011 Revision."
   },
   {
+    "id": 754,
+    "title": "A Charge to Keep I Have",
+    "tune": "Boylston",
+    "Author": "Charles Wesley",
+    "Composer": "Lowell Mason",
+    "midi_url": "assets/midi/A_Charge_to_Keep_I_Have-Boylston.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. A charge to keep I have,\nA God to glorify,\nA never-dying soul to save,\nAnd fit it for the sky.",
+      "2. To serve the present age,\nMy calling to fulfill:\nO may it all my powers engage\nTo do my master’s will!",
+      "3. Arm me with jealous care,\nAs in Thy sight to live;\nAnd O Thy servant, Lord, prepare\nA strict account to give!",
+      "4. Help me to watch and pray,\nAnd on Thyself rely,\nAssured, if I my trust betray,\nI shall for ever die."
+    ],
+    "credits": "Words: Charles Wesley, Short Hymns on Select Passages of the Holy Scriptures 1762. Music: 'BOYLSTON' Lowell Mason, 1832. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/c/h/a/r/chargkeep.htm\r). copyright: public domain."
+  },
+  {
     "id": 1,
     "title": "A Child of The King",
     "tune": "Binghamton",
@@ -638,6 +654,25 @@
     "version": 2,
     "meter": "8.7.8.7.8.7.8.7.8.7",
     "music_source": "the Trinity Hymnal (1990), no. 605"
+  },
+  {
+    "id": 755,
+    "title": "All Things Bright and Beautiful",
+    "tune": "Royal Oak",
+    "Author": "Cecil F. Alexander",
+    "Composer": "Martin F. Shaw",
+    "midi_url": "assets/midi/All_Things_Bright_and_Beautiful-Royal_Oak.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Each little flower that opens,\nEach little bird that sings,\nHe made their glowing colors,\nHe made their tiny wings.\nAll things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful:\nThe Lord God made them all.",
+      "2. The rich man in his castle,\nThe poor man at his gate,\nHe made them, high or lowly,\nAnd ordered their estate.\nAll things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful:\nThe Lord God made them all.",
+      "3. The purple headed mountains,\nThe river running by,\nThe sunset and the morning\nThat brightens up the sky.\nAll things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful:\nThe Lord God made them all.",
+      "4. The cold wind in the winter,\nThe pleasant summer sun,\nThe ripe fruits in the garden,\nHe made them every one.\nAll things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful:\nThe Lord God made them all.",
+      "5. The tall trees in the greenwood,\nThe meadows where we play,\nThe rushes by the water,\nTo gather every day.\nAll things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful:\nThe Lord God made them all.",
+      "6. He gave us eyes to see them,\nAnd lips that we might tell\nHow great is God Almighty,\nWho has made all things well.\nAll things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful:\nThe Lord God made them all."
+    ],
+    "credits": "Words: Cecil F. Alexander, Hymns for Little Children, 1848. Music: 'ROYAL OAK' Martin F. Shaw. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/a/l/l/t/allthing.htm\r). copyright: public domain.",
+    "meter": "7.6.7.6.7.6.7.6"
   },
   {
     "id": 18,
@@ -1238,6 +1273,25 @@
     "credits": "Words: Johann Jakob Rambach, 1734.  Translated by Catherine Winkworth, 1863 and August Crull, 1884. Music: 'O Dass Ich Tausend Zungen Hätte (Dretzel)' Kornelius Heinrich Dretzel, 1731. Setting: \"Mehrstimmiges ChoralBuch\", 1906. copyright: public domain.  This score is a part of the Open Hymnal Project, 2011 Revision. Words as given by the Cyber Hymnal in stanzas 1, 2, 3, 4, 5, 7."
   },
   {
+    "id": 816,
+    "title": "Battle Hymn of the Republic",
+    "tune": "John Brown’s Body",
+    "Author": "Julia W. Howe",
+    "Composer": "John William Steffe",
+    "midi_url": "assets/midi/Battle_Hymn_of_the_Republic-John_Browns_Body.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Mine eyes have seen the glory\nOf the coming of the Lord;\nHe is trampling out the vintage\nWhere the grapes of wrath are stored;\nHe hath loosed the fateful lightning\nOf His terrible swift sword;\nHis truth is marching on.\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nHis truth is marching on.",
+      "2. I have seen Him in the watch fires\nOf a hundred circling camps\nThey have builded Him an altar\nIn the evening dews and damps;\nI can read His righteous sentence\nBy the dim and flaring lamps;\nHis day is marching on.\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nHis day is marching on.",
+      "3. I have read a fiery Gospel\nSpirit in burnished rows of steel;\nAs ye deal with My contemners,\nSo with you My grace shall deal;\nLet the Hero, born of woman,\nCrush the serpent with His heel,\nSince God is marching on.\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nSince God is marching on.",
+      "4. He has sounded forth the trumpet\nThat shall never call retreat;\nHe is sifting out the hearts of men\nBefore His judgment seat;\nOh, be swift, my soul, to answer Him!\nBe jubilant, my feet;\nOur God is marching on.\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nOur God is marching on.",
+      "5. In the beauty of the lilies\nChrist was born across the sea,\nWith a glory in His bosom\nThat transfigures you and me:\nAs He died to make men holy,\nLet us live to make men free;\nWhile God is marching on.\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nWhile God is marching on.",
+      "6. He is coming like the glory\nOf the morning on the wave,\nHe is wisdom to the mighty,\nHe is honor to the brave;\nSo the world shall be His footstool,\nAnd the soul of wrong His slave,\nOur God is marching on.\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nGlory! Glory! Hallelujah!\nOur God is marching on."
+    ],
+    "credits": "Words: Julia W. Howe, 1861, alt. Music: 'JOHN BROWN’S BODY' John William Steffe, 1852. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/b/a/t/t/batthotr.htm\r). copyright: public domain.",
+    "meter": "8.7.8.7.8.7.6.8.8.8.6"
+  },
+  {
     "id": 396,
     "psalm_number": 57,
     "title": "Be Merciful to Me, O God (Psalm 57)",
@@ -1677,6 +1731,22 @@
     "credits": "Words: Psalm 86, The Psalter, 1912 (public domain). Tune: 'ROLLAND' (8.8.8.8)."
   },
   {
+    "id": 756,
+    "title": "Break Thou the Bread of Life",
+    "tune": "Bread of Life",
+    "Author": "Mary A. Lathbury",
+    "Composer": "William F. Sherwin",
+    "midi_url": "assets/midi/Break_Thou_the_Bread_of_Life-Bread_of_Life.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Break Thou the bread of life, dear Lord, to me,\nAs Thou didst break the loaves beside the sea;\nBeyond the sacred page I seek Thee, Lord;\nMy Spirit pants for Thee, O living Word!",
+      "2. Bless Thou the truth, dear Lord, to me, to me,\nAs Thou didst bless the bread by Galilee;\nThen shall all bondage cease, all fetters fall;\nAnd I shall find my peace, my all in all.",
+      "3. Thou art the bread of life, O Lord, to me,\nThy holy Word the truth that saveth me;\nGive me to eat and live with Thee above;\nTeach me to love Thy truth, for Thou art love.",
+      "4. O send Thy Spirit, Lord, now unto me,\nThat He may touch my eyes, and make me see:\nShow me the truth concealed within Thy Word,\nAnd in Thy Book revealed I see the Lord."
+    ],
+    "credits": "Words: Mary A. Lathbury, 1877; verses 3–4, Alexander Groves, in the Wesleyan Methodist Magazine (London: September 1913). Music: 'BREAD OF LIFE' William F. Sherwin, 1877. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/b/t/t/b/bttblife.htm\r). copyright: public domain."
+  },
+  {
     "id": 46,
     "title": "Breathe on Me, Breath of God",
     "tune": "Aylesbury or Wirksworth",
@@ -1689,6 +1759,24 @@
       "3. Breathe on me, breath of God,\nSo shall I never die,\nBut live with Thee the perfect life\nOf Thine eternity."
     ],
     "credits": "Words: Edwin Hatch, 1878. Music: 'Aylesbury' or 'Wirksworth' found in John Chetham's Psalmody, 1718. Setting: \"Hymns Ancient and Modern\", 1904. copyright: public domain.  This score is a part of the Open Hymnal Project, 2010 Revision."
+  },
+  {
+    "id": 757,
+    "title": "Brightest and Best of the Sons of the Morning",
+    "tune": "Morning Star",
+    "Author": "Reginald Heber",
+    "Composer": "James P. Harding",
+    "midi_url": "assets/midi/Brightest_and_Best_of_the_Sons_of_the_Morning-Morning_Star.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Brightest and best of the sons of the morning,\nDawn on our darkness and lend us Thine aid;\nStar of the East, the horizon adorning,\nGuide where our infant Redeemer is laid.",
+      "2. Cold on His cradle the dewdrops are shining;\nLow lies His head with the beasts of the stall;\nAngels adore Him in slumber reclining,\nMaker and Monarch and Savior of all!",
+      "3. Say, shall we yield Him, in costly devotion,\nOdors of Edom and offerings divine?\nGems of the mountain and pearls of the ocean,\nMyrrh from the forest, or gold from the mine?",
+      "4. Vainly we offer each ample oblation,\nVainly with gifts would His favor secure;\nRicher by far is the heart’s adoration,\nDearer to God are the prayers of the poor.",
+      "5. Hail the blest morn when the great Mediator\nDown from the regions of glory descends.\nShepherds, go worship the Babe in the manger;\nLo! for His guard the bright angels attend."
+    ],
+    "credits": "Words: Reginald Heber, 1811. Music: 'MORNING STAR' James P. Harding, 1892. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/b/r/i/g/brightes.htm\r). copyright: public domain.",
+    "meter": "11.10.11.10"
   },
   {
     "id": 47,
@@ -1804,6 +1892,24 @@
       "3. Death cannot keep his prey-\nJesus my Savior!\nHe tore the bars away-\nJesus my Lord!\nUp from the grave He arose,\nWith a mighty triumph o'er His foes;\nHe arose a Victor from the dark domain,\nAnd He lives forever with His saints to reign.\nHe arose! He arose!\nHallelujah! Christ arose!\nHe arose! He arose!"
     ],
     "credits": "Words: Robert Lowry, 1874. Music: 'Christ Arose' Robert Lowry, 1874. Setting: Living Hymns, 1923. copyright: public domain.  This score is a part of the Open Hymnal Project, 2007 Revision."
+  },
+  {
+    "id": 758,
+    "title": "Christ Is Made the Sure Foundation",
+    "tune": "Regent Square",
+    "Author": "John M. Neale",
+    "Composer": "Henry T. Smart",
+    "midi_url": "assets/midi/Christ_Is_Made_the_Sure_Foundation-Regent_Square.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Christ is made the sure foundation,\nChrist the head and cornerstone;\nChosen of the Lord, and precious,\nBinding all the Church in one,\nHoly Zion’s help forever,\nAnd her confidence alone.",
+      "2. All that dedicated city,\nDearly loved of God on high,\nIn exultant jubilation,\nPours perpetual melody,\nGod the One in Three adoring\nIn glad hymns eternally.",
+      "3. To this temple, where we call Thee,\nCome, O Lord of Hosts, today;\nWith Thy wonted lovingkindness\nHear Thy servants as they pray.\nAnd Thy fullest benediction\nShed within its walls alway.",
+      "4. Here vouchsafe to all Thy servants\nWhat they ask of Thee to gain;\nWhat they gain from Thee forever\nWith the blessèd to retain,\nAnd hereafter in Thy glory\nEvermore with Thee to reign.",
+      "5. Laud and honor to the Father,\nLaud and honor to the Son,\nLaud and honor to the Spirit,\nEver Three and ever One;\nConsubstantial, co-eternal,\nWhile unending ages run."
+    ],
+    "credits": "Words: Unknown author, 7th Century (Angularis fundamentum). Translated from Latin to English by John M. Neale in Mediæval Hymns, 1851. Music: 'REGENT SQUARE' Henry T. Smart, 1867. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/c/m/a/d/cmadesur.htm\r). copyright: public domain.",
+    "meter": "8.7.8.7.8.7"
   },
   {
     "id": 50,
@@ -1954,6 +2060,21 @@
     "music_source": "the Trinity Hymnal (1990), no. 277"
   },
   {
+    "id": 759,
+    "title": "Christ, Whose Glory Fills the Skies",
+    "tune": "Ratisbon",
+    "Author": "Charles Wesley",
+    "Composer": "Johann G. Werner",
+    "midi_url": "assets/midi/Christ_Whose_Glory_Fills_the_Skies-Ratisbon.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Christ, whose glory fills the skies,\nChrist, the true, the only Light,\nSun of Righteousness, arise,\nTriumph o’er the shades of night;\nDayspring from on high, be near;\nDay-star, in my heart appear.",
+      "2. Dark and cheerless is the morn\nUnaccompanied by Thee;\nJoyless is the day’s return\nTill Thy mercy’s beams I see;\nTill they inward light impart,\nGlad my eyes, and warm my heart.",
+      "3. Visit then this soul of mine,\nPierce the gloom of sin and grief;\nFill me, Radiancy divine,\nScatter all my unbelief;\nMore and more Thyself display,\nShining to the perfect day."
+    ],
+    "credits": "Words: Charles Wesley, Hymns and Spiritual Songs 1740. Music: 'RATISBON' Johann G. Werner, 1815. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/c/w/g/f/cwgfthes.htm\r). copyright: public domain."
+  },
+  {
     "id": 55,
     "title": "Come Down, O Love Divine",
     "tune": "Down Ampney",
@@ -2035,6 +2156,22 @@
     "version": 2,
     "meter": "8.7.8.7.8.7.8.7",
     "music_source": "the Trinity Hymnal (1990), no. 457"
+  },
+  {
+    "id": 760,
+    "title": "Come, Christians, Join to Sing",
+    "tune": "Madrid (Evans)",
+    "Author": "Christian H. Bateman",
+    "Composer": "David Evans",
+    "midi_url": "assets/midi/Come_Christians_Join_to_Sing-Madrid.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Come, Christians, join to sing\nAlleluia! Amen!\nLoud praise to Christ our king;\nAlleluia! Amen!\nLet all, with heart and voice,\nBefore His throne rejoice;\nPraise is His gracious choice.\nAlleluia! Amen!",
+      "2. Come, lift your hearts on high,\nAlleluia! Amen!\nLet praises fill the sky;\nAlleluia! Amen!\nHe is our guide and friend;\nTo us He’ll condescend;\nHis love shall never end.\nAlleluia! Amen!",
+      "3. Praise yet our Christ again,\nAlleluia! Amen!\nLife shall not end the strain;\nAlleluia! Amen!\nOn Heaven’s blissful shore,\nHis goodness we’ll adore,\nSinging forevermore,\nAlleluia! Amen!"
+    ],
+    "credits": "Words: Christian H. Bateman, Sacred Melodies for Children (Edinburgh, Scotland: 1843). Music: 'MADRID (EVANS)' David Evans, 1927. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/c/o/c/h/cochrist.htm\r). copyright: public domain.",
+    "meter": "6.6.6.6.6.6.6.6"
   },
   {
     "id": 57,
@@ -2313,6 +2450,22 @@
     "credits": "Words: Johann Olearius (Oelschlaeger), 1671.  Translated by Catherine Winkworth, 1862. Music: 'Freu dich sehr, o meine Seele' from Trente Quatre Pseaumes de David, Geneva, 1551. Setting: \"Evangelical Lutheran Hymn-Book\", 1931. copyright: public domain.  This score is a part of the Open Hymnal Project, 2008 Revision."
   },
   {
+    "id": 795,
+    "title": "Count Your Blessings",
+    "tune": "Count Your Blessings",
+    "Author": "Johnson Oatman, Jr.",
+    "Composer": "Edwin O. Excell",
+    "midi_url": "assets/midi/Count_Your_Blessings-Count_Your_Blessings.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. When upon life’s billows\nYou are tempest tossed,\nWhen you are discouraged,\nThinking all is lost,\nCount your many blessings,\nName them one by one,\nAnd it will surprise you\nWhat the Lord hath done.\nCount your blessings,\nName them one by one,\nCount your blessings,\nSee what God hath done!\nCount your blessings,\nName them one by one,\nAnd it will surprise you\nWhat the Lord hath done.",
+      "2. Are you ever burdened\nWith a load of care?\nDoes the cross seem heavy\nYou are called to bear?\nCount your many blessings,\nEvery doubt will fly,\nAnd you will keep singing\nAs the days go by.\nCount your blessings,\nName them one by one,\nCount your blessings,\nSee what God hath done!\nCount your blessings,\nName them one by one,\nAnd it will surprise you\nWhat the Lord hath done.",
+      "3. When you look at others\nWith their lands and gold,\nThink that Christ has promised\nYou His wealth untold;\nCount your many blessings.\nWealth can never buy\nYour reward in Heaven,\nNor your home on high.\nCount your blessings,\nName them one by one,\nCount your blessings,\nSee what God hath done!\nCount your blessings,\nName them one by one,\nAnd it will surprise you\nWhat the Lord hath done.",
+      "4. So, amid the conflict\nWhether great or small,\nDo not be disheartened,\nGod is over all;\nCount your many blessings,\nAngels will attend,\nHelp and comfort give you\nTo your journey’s end.\nCount your blessings,\nName them one by one,\nCount your blessings,\nSee what God hath done!\nCount your blessings,\nName them one by one,\nAnd it will surprise you\nWhat the Lord hath done."
+    ],
+    "credits": "Words: Johnson Oatman, Jr., in Songs for Young People, by Edwin Excell (Chicago, Illinois: Curts & Jennings, 1897), number 34. Music: 'COUNT YOUR BLESSINGS' Edwin O. Excell. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/c/o/u/n/countyou.htm\r). copyright: public domain."
+  },
+  {
     "id": 64,
     "title": "Creator of the Stars of Night",
     "tune": "Conditor Alme Siderum",
@@ -2457,6 +2610,24 @@
     "credits": "Words: Martin Luther, 1523.  Translated by Richard Massie, 1854, alt. Music: 'Nun Freut Euch' attr. Martin Luther from Etlich Christlich Lider, Wittenberg, 1524. Setting: Johann Hermann Schein, 1627. copyright: public domain.  This score is a part of the Open Hymnal Project, 2009 Revision. Words as given by the Cyber Hymnal."
   },
   {
+    "id": 761,
+    "title": "Dear Lord and Father of Mankind",
+    "tune": "Rest (Maker)",
+    "Author": "John G. Whittier",
+    "Composer": "Frederick C. Maker",
+    "midi_url": "assets/midi/Dear_Lord_and_Father_of_Mankind-Rest.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Dear Lord and Father of mankind,\nForgive our foolish ways;\nReclothe us in our rightful mind,\nIn purer lives Thy service find,\nIn deeper reverence, praise.",
+      "2. In simple trust like theirs who heard,\nBeside the Syrian sea,\nThe gracious calling of the Lord,\nLet us, like them, without a word,\nRise up and follow Thee.",
+      "3. O Sabbath rest by Galilee,\nO calm of hills above,\nWhere Jesus knelt to share with Thee\nThe silence of eternity,\nInterpreted by love!",
+      "4. With that deep hush subduing all\nOur words and works that drown\nThe tender whisper of Thy call,\nAs noiseless let Thy blessing fall\nAs fell Thy manna down.",
+      "5. Drop Thy still dews of quietness,\nTill all our strivings cease;\nTake from our souls the strain and stress,\nAnd let our ordered lives confess\nThe beauty of Thy peace.",
+      "6. Breathe through the heats of our desire\nThy coolness and Thy balm;\nLet sense be dumb, let flesh retire;\nSpeak through the earthquake, wind, and fire,\nO still, small voice of calm."
+    ],
+    "credits": "Words: John G. Whittier, in the Atlantic Monthly, April 1872. Music: 'REST (MAKER)' Frederick C. Maker, 1887. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/d/e/a/r/dearlord.htm\r). copyright: public domain."
+  },
+  {
     "id": 70,
     "title": "Despair Not, O Heart",
     "tune": "Iam Moesta or Jam Moesta or Despair Not O Heart or Med Sorgen Og Klagen",
@@ -2515,6 +2686,38 @@
     "midi_url": "assets/midi/psalm_058_york.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 58, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'YORK' (CM), Scottish Psalter, 1615; harm. after Thomas Ravenscroft. Music and score from the svrbc psalter's tune library (Cyber Hymnal NWC score (hymntime.com) - Source: The English Hymnal (London: Oxford University Press, 1906), # 472. Melody is from the Scottish Psalter, 1650; harmonized by John Milton (1562â1647), father of poet John Milton (1608â1674).)."
+  },
+  {
+    "id": 796,
+    "title": "Down at the Cross",
+    "tune": "Down at the Cross",
+    "Author": "Elisha A. Hoffman",
+    "Composer": "John H. Stockton",
+    "midi_url": "assets/midi/Down_at_the_Cross-Down_At_The_Cross.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Down at the cross where my Savior died,\nDown where for cleansing from sin I cried,\nThere to my heart was the blood applied;\nGlory to His name!\nGlory to His name, glory to His name:\nThere to my heart was the blood applied;\nGlory to His name!",
+      "2. I am so wondrously saved from sin,\nJesus so sweetly abides within;\nThere at the cross where He took me in;\nGlory to His name!\nGlory to His name, glory to His name:\nThere to my heart was the blood applied;\nGlory to His name!",
+      "3. Oh, precious fountain that saves from sin,\nI am so glad I have entered in;\nThere Jesus saves me and keeps me clean;\nGlory to His name!\nGlory to His name, glory to His name:\nThere to my heart was the blood applied;\nGlory to His name!",
+      "4. Come to this fountain so rich and sweet,\nCast thy poor soul at the Savior’s feet;\nPlunge in today, and be made complete;\nGlory to His name!\nGlory to His name, glory to His name:\nThere to my heart was the blood applied;\nGlory to His name!"
+    ],
+    "credits": "Words: Elisha A. Hoffman, in Joy to the World, by Tullius O’Kane, John Sweney & Charles C. McCabe (Cincinnati, Ohio: Hitchcock & Walden, 1878). Music: 'DOWN AT THE CROSS' John H. Stockton. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/d/o/w/n/downattc.htm\r). copyright: public domain."
+  },
+  {
+    "id": 762,
+    "title": "Eternal Father, Strong to Save",
+    "tune": "Melita",
+    "Author": "William Whiting",
+    "Composer": "John B. Dykes",
+    "midi_url": "assets/midi/Eternal_Father_Strong_to_Save-Melita.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Eternal Father, strong to save,\nWhose arm hath bound the restless wave,\nWho bidd’st the mighty ocean deep\nIts own appointed limits keep;\nOh, hear us when we cry to Thee,\nFor those in peril on the sea!",
+      "2. O Christ! Whose voice the waters heard\nAnd hushed their raging at Thy Word,\nWho walked upon the foaming deep,\nAnd calm amidst its rage didst sleep;\nOh, hear us when we cry to Thee,\nFor those in peril on the sea!",
+      "3. Most Holy Spirit! Who didst brood\nUpon the chaos dark and rude,\nAnd bid its angry tumult cease,\nAnd give, for wild confusion, peace;\nOh, hear us when we cry to Thee,\nFor those in peril on the sea!",
+      "4. O Trinity of love and power!\nOur family shield in danger’s hour;\nFrom rock and tempest, fire and foe,\nProtect us wheresoe’er we go;\nThus evermore shall rise to Thee\nGlad hymns of praise from land and sea."
+    ],
+    "credits": "Words: William Whiting, 1860. Music: 'MELITA' John B. Dykes, 1861. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/e/t/e/r/eternalf.htm\r). copyright: public domain."
   },
   {
     "id": 72,
@@ -2632,6 +2835,21 @@
       "4. Amen, Lord Jesus, grant our prayer!\nGreat Captain, now Thine arm make bare;\nFight for us once again.\nSo shall thy saints and martyrs raise\nA mighty chorus to Thy praise,\nWorld without end. Amen."
     ],
     "credits": "Words: Attr. to King Gustavus Adolphus of Sweden (1594-1632), Jacob Fabricius (1593-1654)or Johann M. Altenburg (1584-1640).  Translated by Catherine Winkworth, 1855. Music: 'Kommt her zu mir, spricht Gottes Sohn' traditional German, 1490. Setting: \"Mehrstimmiges Choralbuch\", 1906. copyright: public domain.  This score is a part of the Open Hymnal Project, 2011 Revision."
+  },
+  {
+    "id": 763,
+    "title": "Fight the Good Fight",
+    "tune": "Fight the Good Fight",
+    "Author": "J. Bidlake Habington",
+    "Composer": "John B. Herbert",
+    "midi_url": "assets/midi/Fight_the_Good_Fight-Fight_The_Good_Fight.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. We soon shall see the day\nWhen our toils and cares shall cease;\nWhen we shall cast our arms away,\nAnd dwell in endless peace:\nIf, like Paul, we shall fight the good fight;\nIf, like Paul, we lay hold on eternal life;\nWe shall receive a crown,\nA crown of righteousness,\nWhich the Lord, the righteous Judge,\nShall give us that day.",
+      "2. This hope supports us here,\nAnd it makes our burdens light;\n’Twill serve our drooping hearts to cheer,\nTill faith shall end in sight:\nIf, like Paul, we shall fight the good fight;\nIf, like Paul, we lay hold on eternal life;\nWe shall receive a crown,\nA crown of righteousness,\nWhich the Lord, the righteous Judge,\nShall give us that day.",
+      "3. Then, of the prize possessed,\nWe of wars shall hear no more;\nBut ever with our leader rest\nOn yonder peaceful shore:\nIf, like Paul, we shall fight the good fight;\nIf, like Paul, we lay hold on eternal life;\nWe shall receive a crown,\nA crown of righteousness,\nWhich the Lord, the righteous Judge,\nShall give us that day."
+    ],
+    "credits": "Words: J. Bidlake Habington, 1907. Music: 'FIGHT THE GOOD FIGHT' John B. Herbert. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/f/i/g/h/fightgof.htm\r). copyright: public domain."
   },
   {
     "id": 750,
@@ -2758,6 +2976,22 @@
     "midi_url": "http://www.hymntime.com/tch/mid/m/o/r/r/morris_chant.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 37, The Psalter, 1912 (public domain). Tune: 'MORRIS CHANT' (CM (8.6.8.6))."
+  },
+  {
+    "id": 764,
+    "title": "From All That Dwell Below the Skies",
+    "tune": "Duke Street",
+    "Author": "Isaac Watts",
+    "Composer": "John Hatton",
+    "midi_url": "assets/midi/From_All_That_Dwell_Below_the_Skies-Duke_Street.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. From all that dwell below the skies,\nLet the Creator’s praise arise;\nLet the Redeemer’s name be sung,\nThrough every land, by every tongue.",
+      "2. Eternal are Thy mercies, Lord;\nEternal truth attends Thy Word.\nThy praise shall sound from shore to shore,\nTill suns shall rise and set no more.",
+      "3. Your lofty themes, ye mortals, bring,\nIn songs of praise divinely sing;\nThe great salvation loud proclaim,\nAnd shout for joy the Savior’s name.",
+      "4. In every land begin the song;\nTo every land the strains belong;\nIn cheerful sounds all voices raise,\nAnd fill the world with loudest praise."
+    ],
+    "credits": "Words: Stanzas 1–2, Isaac Watts, The Psalms of David 1719; stanza 3, anonymous; stanza 4, Robert Spence, Pocket Hymn Book 1780. Music: 'DUKE STREET' John Hatton, 1793. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/f/a/l/l/fallthat.htm\r). copyright: public domain."
   },
   {
     "id": 79,
@@ -3118,6 +3352,43 @@
     "credits": "Words: James Montgomery, 1820. Music: 'Gethsemane' or 'Petra' Richard Redhead, 1853. Setting: \"The Church Hymnal, Revised and Enlarged\" (Episcopal), 1896. copyright: public domain.  This score is a part of the Open Hymnal Project, 2011 Revision."
   },
   {
+    "id": 812,
+    "title": "Go, Tell It on the Mountain",
+    "tune": "Go Tell It on the Mountain",
+    "Author": "John W. Work, Jr.",
+    "Composer": "",
+    "midi_url": "assets/midi/Go_Tell_It_on_the_Mountain-Go_Tell_It_On_The_Mountain.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. While shepherds kept their watching\nO’er silent flocks by night\nBehold throughout the heavens\nThere shone a holy light.\nGo, tell it on the mountain,\nOver the hills and everywhere\nGo, tell it on the mountain,\nThat Jesus Christ is born.",
+      "2. The shepherds feared and trembled,\nWhen lo! above the earth,\nRang out the angel chorus\nThat hailed the Savior’s birth.\nGo, tell it on the mountain,\nOver the hills and everywhere\nGo, tell it on the mountain,\nThat Jesus Christ is born.",
+      "3. Down in a lowly manger\nThe humble Christ was born\nAnd God sent us salvation\nThat blessèd Christmas morn.\nGo, tell it on the mountain,\nOver the hills and everywhere\nGo, tell it on the mountain,\nThat Jesus Christ is born."
+    ],
+    "credits": "Words: From Folk Songs of the American Negro, by John W. Work, Jr. (Nashville, Tennessee: 1907). Music: 'GO TELL IT ON THE MOUNTAIN'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/g/o/t/i/gotitotm.htm\r). copyright: public domain.",
+    "meter": "7.6.7.6.7.8.7.6"
+  },
+  {
+    "id": 797,
+    "title": "God Be with You Till We Meet Again",
+    "tune": "God Be with You",
+    "Author": "Jeremiah E. Rankin",
+    "Composer": "William G. Tomer",
+    "midi_url": "assets/midi/God_Be_with_You_Till_We_Meet_Again-God_Be_with_You.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. God be with you till we meet again;\nBy His counsels guide, uphold you,\nWith His sheep securely fold you;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again.",
+      "2. God be with you till we meet again;\nNeath His wings protecting hide you;\nDaily manna still provide you;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again.",
+      "3. God be with you till we meet again;\nWith the oil of joy anoint you;\nSacred ministries appoint you;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again.",
+      "4. God be with you till we meet again;\nWhen life’s perils thick confound you;\nPut His arms unfailing round you;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again.",
+      "5. God be with you till we meet again;\nOf His promises remind you;\nFor life’s upper garner bind you;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again.",
+      "6. God be with you till we meet again;\nSicknesses and sorrows taking,\nNever leaving or forsaking;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again.",
+      "7. God be with you till we meet again;\nKeep love’s banner floating o’er you,\nStrike death’s threatening wave before you;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again.",
+      "8. God be with you till we meet again;\nEnded when for you earth’s story,\nIsrael’s chariot sweep to glory;\nGod be with you till we meet again.\nTill we meet, till we meet,\nTill we meet at Jesus’ feet;\nTill we meet, till we meet,\nGod be with you till we meet again."
+    ],
+    "credits": "Words: Jeremiah E. Rankin, in Gospel Bells, compiled by Rankin, John W. Bischoff & Otis Presbrey (Chicago, Illinois: Western Sunday School Publishing, 1880). Music: 'GOD BE WITH YOU' William G. Tomer, 1880. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/g/b/e/w/gbewiyou.htm\r). copyright: public domain.",
+    "meter": "9.8.8.9.6.7.6.9"
+  },
+  {
     "id": 88,
     "title": "God Himself is Present",
     "tune": "Wunderbarer König or Arnsberg or Groeningen",
@@ -3167,6 +3438,40 @@
     "midi_url": "assets/midi/God_Moves_in_a_Mysterious_Way.mid",
     "mp3_url": "",
     "credits": "Words: William Cowper. Music: 'DUNDEE' Scottish Psalter (1615). copyright: public domain."
+  },
+  {
+    "id": 765,
+    "title": "God of Grace and God of Glory",
+    "tune": "Cwm Rhondda",
+    "Author": "Harry E. Fosdick",
+    "Composer": "John Hughes",
+    "midi_url": "assets/midi/God_of_Grace_and_God_of_Glory-Cwm_Rhondda.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. God of grace and God of glory,\nOn Thy people pour Thy power.\nCrown Thine ancient Church’s story,\nBring her bud to glorious flower.\nGrant us wisdom, grant us courage,\nFor the facing of this hour,\nFor the facing of this hour.",
+      "2. Lo! the hosts of evil ’round us,\nScorn Thy Christ, assail His ways.\nFrom the fears that long have bound us,\nFree our hearts to faith and praise.\nGrant us wisdom, grant us courage,\nFor the living of these days,\nFor the living of these days.",
+      "3. Cure Thy children’s warring madness,\nBend our pride to Thy control.\nShame our wanton selfish gladness,\nRich in things and poor in soul.\nGrant us wisdom, grant us courage,\nLest we miss Thy kingdom’s goal,\nLest we miss Thy kingdom’s goal.",
+      "4. Set our feet on lofty places,\nGird our lives that they may be,\nArmored with all Christ-like graces,\nIn the fight to set men free.\nGrant us wisdom, grant us courage,\nThat we fail not man nor Thee,\nThat we fail not man nor Thee.",
+      "5. Save us from weak resignation,\nTo the evils we deplore.\nLet the search for Thy salvation,\nBe our glory evermore.\nGrant us wisdom, grant us courage,\nServing Thee whom we adore,\nServing Thee whom we adore."
+    ],
+    "credits": "Words: Harry E. Fosdick, 1930. Music: 'CWM RHONDDA' John Hughes, 1907. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/g/o/d/g/godgragl.htm\r). copyright: public domain."
+  },
+  {
+    "id": 818,
+    "title": "God of Our Fathers",
+    "tune": "National Hymn",
+    "Author": "Daniel C. Roberts",
+    "Composer": "George W. Warren",
+    "midi_url": "assets/midi/God_of_Our_Fathers-National_Hymn.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. God of our fathers, whose almighty hand\nLeads forth in beauty all the starry band\nOf shining worlds in splendor through the skies\nOur grateful songs before Thy throne arise.",
+      "2. Thy love divine hath led us in the past,\nIn this free land by Thee our lot is cast,\nBe Thou our ruler, guardian, guide and stay,\nThy Word our law, Thy paths our chosen way.",
+      "3. From war’s alarms, from deadly pestilence,\nBe Thy strong arm our ever sure defense;\nThy true religion in our hearts increase,\nThy bounteous goodness nourish us in peace.",
+      "4. Refresh Thy people on their toilsome way,\nLead us from night to never ending day;\nFill all our lives with love and grace divine,\nAnd glory, laud, and praise be ever Thine."
+    ],
+    "credits": "Words: Daniel C. Roberts, 1876. Music: 'NATIONAL HYMN' George W. Warren, 1888. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/g/o/d/o/godofath.htm\r). copyright: public domain.",
+    "meter": "10.10.10.10"
   },
   {
     "id": 419,
@@ -3341,6 +3646,49 @@
     "credits": "Words: Psalm 48, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'ST. ANNE' (CM), Setting: composite found in \"The Lutheran Hymnary\", 1913.. Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (Our God, Our Help In Ages Past))."
   },
   {
+    "id": 766,
+    "title": "Hail the Day That Sees Him Rise",
+    "tune": "Llanfair",
+    "Author": "Charles Wesley",
+    "Composer": "Robert Williams",
+    "midi_url": "assets/midi/Hail_the_Day_That_Sees_Him_Rise-Llanfair.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Hail the day that sees Him rise, Alleluia!\nTo His throne above the skies, Alleluia!\nChrist, awhile to mortals given, Alleluia!\nReascends His native Heaven, Alleluia!",
+      "2. There the glorious triumph waits, Alleluia!\nLift your heads, eternal gates, Alleluia!\nChrist hath conquered death and sin, Alleluia!\nTake the King of glory in, Alleluia!",
+      "3. Circled round with angel powers, Alleluia!\nTheir triumphant Lord, and ours, Alleluia!\nConqueror over death and sin, Alleluia!\nTake the King of glory in! Alleluia!",
+      "4. Him though highest Heav’n receives, Alleluia!\nStill He loves the earth He leaves, Alleluia!\nThough returning to His throne, Alleluia!\nStill He calls mankind His own, Alleluia!",
+      "5. See! He lifts His hands above, Alleluia!\nSee! He shows the prints of love, Alleluia!\nHark! His gracious lips bestow, Alleluia!\nBlessings on His church below, Alleluia!",
+      "6. Still for us His death He pleads, Alleluia!\nPrevalent He intercedes, Alleluia!\nNear Himself prepares our place, Alleluia!\nHarbinger of human race, Alleluia!",
+      "7. Master (will we ever say), Alleluia!\nTaken from our head to day, Alleluia!\nSee Thy faithful servants, see, Alleluia!\nEver gazing up to Thee, Alleluia!",
+      "8. Grant, though parted from our sight, Alleluia!\nFar above yon azure height, Alleluia!\nGrant our hearts may thither rise, Alleluia!\nSeeking Thee beyond the skies, Alleluia!",
+      "9. Ever upward let us move, Alleluia!\nWafted on the wings of love, Alleluia!\nLooking when our Lord shall come, Alleluia!\nLonging, gasping after home, Alleluia!",
+      "10. There we shall with Thee remain, Alleluia!\nPartners of Thy endless reign, Alleluia!\nThere Thy face unclouded see, Alleluia!\nFind our heaven of heavens in Thee, Alleluia!"
+    ],
+    "credits": "Words: Charles Wesley, Hymns and Sacred Poems 1739, page 211. Music: 'LLANFAIR' Robert Williams, 1817. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/d/a/y/hdaytshr.htm\r). copyright: public domain."
+  },
+  {
+    "id": 831,
+    "title": "Hail to the Lord's Anointed!",
+    "tune": "Ellacombe",
+    "Author": "James Montgomery",
+    "Composer": "William H. Monk",
+    "midi_url": "assets/midi/Hail_to_the_Lords_Anointed-Ellacombe.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Hail to the Lord’s anointed!\nGreat David’s greater Son;\nHail in the time appointed,\nHis reign on earth begun!\nHe comes to break oppression,\nTo set the captive free;\nTo take away transgression,\nAnd rule in equity.",
+      "2. He comes, with succor speedy\nTo those who suffer wrong;\nTo help the poor and needy,\nAnd bid the weak be strong;\nTo give them songs for sighing,\nTheir darkness turn to light,\nWhose souls, condemned and dying,\nWere precious in His sight.",
+      "3. By such shall He be fearèd\nWhile sun and moon endure;\nBeloved, obeyed, reverèd;\nFor He shall judge the poor,\nThrough changing generations,\nWith justice, mercy, truth;\nWhile stars maintain their stations,\nOr moons renew their youth.",
+      "4. He shall come down, like showers\nUpon the fruitful earth,\nAnd love, joy, hope, like flowers,\nSpring in His path to birth:\nBefore Him, on the mountains,\nShall peace, the herald, go,\nAnd righteousness in fountains,\nFrom hill to valley flow.",
+      "5. Arabia’s desert ranger,\nTo Him shall bow the knee;\nThe Ethiopian stranger\nHis glory come to see;\nWith offerings of devotion,\nShips from the isles shall meet,\nTo pour the wealth of ocean\nIn tribute at His feet.",
+      "6. Kings shall fall down before Him,\nAnd gold and incense bring;\nAll nations shall adore Him,\nHis praise all people sing;\nFor He shall have dominion\nO’er river, sea and shore,\nFar as the eagle’s pinion\nOr dove’s light wing can soar.",
+      "7. For Him shall prayer unceasing\nAnd daily vows ascend;\nHis kingdom still increasing,\nA kingdom without end:\nThe mountain dews shall nourish\nA seed in weakness sown,\nWhose fruit shall spread and flourish\nAnd shake like Lebanon.",
+      "8. O’er every foe victorious,\nHe on His throne shall rest;\nFrom age to age more glorious,\nAll blessing and all blest.\nThe tide of time shall never\nHis covenant remove;\nHis name shall stand forever,\nHis name to us is—Love."
+    ],
+    "credits": "Words: James Montgomery, 1821. Music: 'ELLACOMBE' William H. Monk, 1784. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/a/i/l/l/haillord.htm). copyright: public domain.",
+    "meter": "7.6.7.6.7.6.7.6"
+  },
+  {
     "id": 741,
     "title": "Hail, Thou Once Despisèd Jesus",
     "tune": "In Babilone",
@@ -3356,6 +3704,23 @@
     ],
     "credits": "Words: Attributed to John Bakewell (1757) & Martin Madan (1760). Music: 'IN BABILONE' Julius E. Röntgen, 1710. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/o/n/c/honcedes.htm). copyright: public domain.",
     "meter": "8.7.8.7.8.7.8.7"
+  },
+  {
+    "id": 798,
+    "title": "He Hideth My Soul",
+    "tune": "Seoul",
+    "Author": "Fanny Crosby",
+    "Composer": "William J. Kirkpatrick",
+    "midi_url": "assets/midi/He_Hideth_My_Soul-Seoul.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. A wonderful Savior is Jesus my Lord,\nA wonderful Savior to me;\nHe hideth my soul in the cleft of the rock,\nWhere rivers of pleasure I see.\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life with the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand.",
+      "2. A wonderful Savior is Jesus my Lord,\nHe taketh my burden away;\nHe holdeth me up, and I shall not be moved,\nHe giveth me strength as my day.\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life with the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand.",
+      "3. With numberless blessings each moment He crowns,\nAnd filled with His fullness divine,\nI sing in my rapture, oh, glory to God\nFor such a Redeemer as mine!\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life with the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand.",
+      "4. When clothed in His brightness, transported I rise\nTo meet Him in clouds of the sky,\nHis perfect salvation, His wonderful love\nI’ll shout with the millions on high.\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life with the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand."
+    ],
+    "credits": "Words: Fanny Crosby, in The Finest of the Wheat, No. 1 (Chicago, Illinois: Robert R. McCabe, 1890). Music: 'SEOUL' William J. Kirkpatrick. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/e/h/i/hehideth.htm\r). copyright: public domain.",
+    "meter": "11.8.11.8.11.8.11.8.8"
   },
   {
     "id": 416,
@@ -3440,6 +3805,44 @@
     "credits": "Words: Psalm 12, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'YORK' (CM), Scottish Psalter, 1615; harm. after Thomas Ravenscroft. Music and score from the svrbc psalter's tune library (Cyber Hymnal NWC score (hymntime.com) - Source: The English Hymnal (London: Oxford University Press, 1906), # 472. Melody is from the Scottish Psalter, 1650; harmonized by John Milton (1562â1647), father of poet John Milton (1608â1674).)."
   },
   {
+    "id": 768,
+    "title": "Here, O My Lord, I See Thee",
+    "tune": "Penitentia",
+    "Author": "Horatius Bonar",
+    "Composer": "Edward Dearle",
+    "midi_url": "assets/midi/Here_O_My_Lord_I_See_Thee-Penitentia.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Here, O my Lord, I see Thee face to face;\nHere would I touch and handle things unseen;\nHere grasp with firmer hand eternal grace,\nAnd all my weariness upon Thee lean.",
+      "2. Here would I feed upon the bread of God,\nHere drink with Thee the royal wine of Heav’n;\nHere would I lay aside each earthly load,\nHere taste afresh the calm of sin forgiven.",
+      "3. This is the hour of banquet and of song;\nThis is the heavenly table spread for me;\nHere let me feast, and feasting, still prolong\nThe hallowed hour of fellowship with Thee.",
+      "4. Too soon we rise; the symbols disappear;\nThe feast, tho’ not the love, is past and gone.\nThe bread and wine remove; but Thou art here,\nNearer than ever, still my shield and sun.",
+      "5. I have no help but Thine; nor do I need\nAnother arm save Thine to lean upon;\nIt is enough, my Lord, enough indeed;\nMy strength is in Thy might, Thy might alone.",
+      "6. I have no wisdom save in Him who is\nMy wisdom and my teacher both in One;\nNo wisdom can I lack while Thou art wise;\nNo teaching do I crave save Thine alone.",
+      "7. Mine is the sin, but Thine the righteousness:\nMine is the guilt, but Thine the cleansing blood;\nHere is my robe, my refuge, and my peace;\nThy blood, Thy righteousness, O Lord my God!",
+      "8. I know that deadly evils compass me,\nDark perils threaten, yet I would not fear,\nNor poorly shrink, nor feebly turn to flee,\nThou, O my Christ, art buckler, sword and spear.",
+      "9. But see, the pillar cloud is rising now,\nAnd moving onward thro’ the desert night;\nIt beckons, and I follow, for I know\nIt leads me to the heritage of light.",
+      "10. Feast after feast thus comes and passes by;\nYet, passing, points to the glad feast above,\nGiving sweet foretaste of the festal joy,\nThe Lamb’s great bridal feast of bliss and love."
+    ],
+    "credits": "Words: Horatius Bonar, 1855. Music: 'PENITENTIA' Edward Dearle, 1874. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/e/r/e/hereomyl.htm\r). copyright: public domain."
+  },
+  {
+    "id": 799,
+    "title": "Higher Ground",
+    "tune": "Higher Ground",
+    "Author": "Johnson Oatman, Jr.",
+    "Composer": "Charles H. Gabriel",
+    "midi_url": "assets/midi/Higher_Ground-Higher_Ground.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I’m pressing on the upward way,\nNew heights I’m gaining every day;\nStill praying as I’m onward bound,\nLord, plant my feet on higher ground.\nLord, lift me up and let me stand,\nBy faith, on Heaven’s table land,\nA higher plane than I have found;\nLord, plant my feet on higher ground.",
+      "2. My heart has no desire to stay\nWhere doubts arise and fears dismay;\nThough some may dwell where those abound,\nMy prayer, my aim, is higher ground.\nLord, lift me up and let me stand,\nBy faith, on Heaven’s table land,\nA higher plane than I have found;\nLord, plant my feet on higher ground.",
+      "3. I want to live above the world,\nThough Satan’s darts at me are hurled;\nFor faith has caught the joyful sound,\nThe song of saints on higher ground.\nLord, lift me up and let me stand,\nBy faith, on Heaven’s table land,\nA higher plane than I have found;\nLord, plant my feet on higher ground.",
+      "4. I want to scale the utmost height\nAnd catch a gleam of glory bright;\nBut still I’ll pray till Heav’n I’ve found,\nLord, plant my feet on higher ground.\nLord, lift me up and let me stand,\nBy faith, on Heaven’s table land,\nA higher plane than I have found;\nLord, plant my feet on higher ground."
+    ],
+    "credits": "Words: Johnson Oatman, Jr., in Songs of Love and Praise, No. 5, by John R. Sweney et al., 1898. Music: 'HIGHER GROUND' Charles H. Gabriel. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/i/g/h/highergr.htm\r). copyright: public domain."
+  },
+  {
     "id": 751,
     "title": "How Sweet and Awful Is the Place",
     "tune": "St. Columba",
@@ -3479,6 +3882,58 @@
     "credits": "Words: John Newton, Olney Hymns (London: W. Oliver, 1779), Book 1, number 57. Music: 'ST. PETER (REINAGLE)' Alexander R. Reinagle, 1836. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/s/w/e/hsweetnj.htm). copyright: public domain."
   },
   {
+    "id": 769,
+    "title": "I Heard the Voice of Jesus Say",
+    "tune": "Vox Dilecti",
+    "Author": "Horatius Bonar",
+    "Composer": "John B. Dykes",
+    "midi_url": "assets/midi/I_Heard_the_Voice_of_Jesus_Say-Vox_Dilecti.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I heard the voice of Jesus say,\nCome unto Me and rest;\nLay down, thou weary one, lay down\nThy head upon My breast.\nI came to Jesus as I was,\nWeary and worn and sad;\nI found in Him a resting place,\nAnd He has made me glad.",
+      "2. I heard the voice of Jesus say,\nBehold, I freely give\nThe living water; thirsty one,\nStoop down, and drink, and live.\nI came to Jesus, and I drank\nOf that life giving stream;\nMy thirst was quenched, my soul revived,\nAnd now I live in Him.",
+      "3. I heard the voice of Jesus say,\nI am this dark world’s light;\nLook unto Me, thy morn shall rise,\nAnd all thy day be bright.\nI looked to Jesus, and I found\nIn Him my star, my sun;\nAnd in that light of life I’ll walk,\nTill traveling days are done.",
+      "4. I heard the voice of Jesus say,\nMy Father’s house above\nHas many mansions; I’ve a place\nPrepared for you in love.\nI trust in Jesus—in that house,\nAccording to His word,\nRedeemed by grace, my soul shall live\nForever with the Lord."
+    ],
+    "credits": "Words: Horatius Bonar, Hymns Original and Selected 1846. Music: 'VOX DILECTI' John B. Dykes, 1868. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/h/e/a/iheardvj.htm\r). copyright: public domain."
+  },
+  {
+    "id": 770,
+    "title": "I Love Thy Kingdom, Lord",
+    "tune": "St. Thomas (Williams)",
+    "Author": "Timothy Dwight",
+    "Composer": "Aaron Williams",
+    "midi_url": "assets/midi/I_Love_Thy_Kingdom_Lord-St_Thomas.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I love Thy kingdom, Lord,\nThe house of Thine abode,\nThe church our blessed Redeemer saved\nWith His own precious blood.",
+      "2. I love Thy church, O God.\nHer walls before Thee stand,\nDear as the apple of Thine eye,\nAnd written on Thy hand.",
+      "3. If e’er to bless Thy sons\nMy voice or hands deny,\nThese hands let useful skills forsake,\nThis voice in silence die.",
+      "4. Should I with scoffers join\nHer altars to abuse?\nNo! Better far my tongue were dumb,\nMy hand its skill should lose.",
+      "5. For her my tears shall fall\nFor her my prayers ascend,\nTo her my cares and toils be giv’n\nTill toils and cares shall end.",
+      "6. Beyond my highest joy\nI prize her heav’nly ways,\nHer sweet communion, solemn vows,\nHer hymns of love and praise.",
+      "7. Jesus, Thou friend divine,\nOur Savior and our king,\nThy hand from every snare and foe\nShall great deliverance bring.",
+      "8. Sure as Thy truth shall last,\nTo Zion shall be giv’n\nThe brightest glories earth can yield\nAnd brighter bliss of Heav’n."
+    ],
+    "credits": "Words: Timothy Dwight, Psalms of David 1800. Music: 'ST. THOMAS (WILLIAMS)' Aaron Williams, 1770. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/l/o/v/ilovethy.htm\r). copyright: public domain."
+  },
+  {
+    "id": 800,
+    "title": "I Love to Tell the Story",
+    "tune": "Hankey",
+    "Author": "A. Katherine Hankey",
+    "Composer": "William G. Fischer",
+    "midi_url": "assets/midi/I_Love_to_Tell_the_Story-Hankey.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I love to tell the story\nOf unseen things above,\nOf Jesus and His glory,\nOf Jesus and His love.\nI love to tell the story,\nBecause I know ’tis true;\nIt satisfies my longings\nAs nothing else can do.\nI love to tell the story,\n’Twill be my theme in glory,\nTo tell the old, old story\nOf Jesus and His love.",
+      "2. I love to tell the story;\nMore wonderful it seems\nThan all the golden fancies\nOf all our golden dreams.\nI love to tell the story,\nIt did so much for me;\nAnd that is just the reason\nI tell it now to thee.\nI love to tell the story,\n’Twill be my theme in glory,\nTo tell the old, old story\nOf Jesus and His love.",
+      "3. I love to tell the story;\n’Tis pleasant to repeat\nWhat seems, each time I tell it,\nMore wonderfully sweet.\nI love to tell the story,\nFor some have never heard\nThe message of salvation\nFrom God’s own holy Word.\nI love to tell the story,\n’Twill be my theme in glory,\nTo tell the old, old story\nOf Jesus and His love.",
+      "4. I love to tell the story,\nFor those who know it best\nSeem hungering and thirsting\nTo hear it like the rest.\nAnd when, in scenes of glory,\nI sing the new, new song,\n’Twill be the old, old story\nThat I have loved so long.\nI love to tell the story,\n’Twill be my theme in glory,\nTo tell the old, old story\nOf Jesus and His love."
+    ],
+    "credits": "Words: A. Katherine Hankey, 1866. Music: 'HANKEY' William G. Fischer, 1869. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/l/t/t/ilttts.htm\r). copyright: public domain."
+  },
+  {
     "id": 742,
     "title": "I Need Thee, Precious Jesus",
     "tune": "Savoy Chapel",
@@ -3494,6 +3949,56 @@
       "5. I need Thee, precious Jesus,\nAnd hope to see Thee soon,\nEncircled with the rainbow\nAnd seated on Thy throne.\nThere, with Thy blood bought children,\nMy joy shall ever be,\nTo sing Thy praises, Jesus,\nTo gaze, O Lord, on Thee."
     ],
     "credits": "Words: Frederick Whitfield, 1855. Music: 'SAVOY CHAPEL' John B. Calkin, 1870. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/n/e/e/ineedtpj.htm). copyright: public domain."
+  },
+  {
+    "id": 801,
+    "title": "I Will Sing the Wondrous Story",
+    "tune": "Banneux",
+    "Author": "Francis H. Rowley",
+    "Composer": "Peter P. Bilhorn",
+    "midi_url": "assets/midi/I_Will_Sing_the_Wondrous_Story-Banneux.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I will sing the wondrous story\nOf the Christ who died for me.\nHow He left His home in glory\nFor the cross of Calvary.\nYes, I’ll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea.",
+      "2. I was lost, but Jesus found me,\nFound the sheep that went astray,\nThrew His loving arms around me,\nDrew me back into His way.\nYes, I’ll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea.",
+      "3. I was bruised, but Jesus healed me,\nFaint was I from many a fall,\nSight was gone, and fears possessed me,\nBut He freed me from them all.\nYes, I’ll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea.",
+      "4. Days of darkness still come o’er me,\nSorrow’s path I often tread,\nBut the Savior still is with me;\nBy His hand I’m safely led.\nYes, I’ll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea.",
+      "5. He will keep me till the river\nRolls its waters at my feet;\nThen He’ll bear me safely over,\nWhere the loved ones I shall meet.\nYes, I’ll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea."
+    ],
+    "credits": "Words: Francis H. Rowley, 1886. Music: 'BANNEUX' Peter P. Bilhorn, 1886. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/w/i/l/s/iwilsing.htm\r). copyright: public domain.",
+    "meter": "8.7.8.7.8.7.8.7"
+  },
+  {
+    "id": 771,
+    "title": "In Christ There Is No East or West",
+    "tune": "St. Peter (Reinagle)",
+    "Author": "William A. Dunkerley",
+    "Composer": "Alexander R. Reinagle",
+    "midi_url": "assets/midi/In_Christ_There_Is_No_East_or_West-St_Peter.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. In Christ there is no East or West,\nIn Him no South or North;\nBut one great fellowship of love\nThroughout the whole wide earth.",
+      "2. In Him shall true hearts everywhere\nTheir high communion find;\nHis service is the golden cord,\nClose binding humankind.",
+      "3. Join hands, then, members of the faith,\nWhatever your race may be!\nWho serves My Father as His child\nIs surely kin to Me.",
+      "4. In Christ now meet both East and West,\nIn Him meet North and South;\nAll Christly souls are one in Him\nThroughout the whole wide earth."
+    ],
+    "credits": "Words: William A. Dunkerley, 1908. Music: 'ST. PETER (REINAGLE)' Alexander R. Reinagle, 1836. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/c/n/o/icnoeast.htm\r). copyright: public domain."
+  },
+  {
+    "id": 824,
+    "title": "In the Garden",
+    "tune": "In the Garden",
+    "Author": "C. Austin Miles",
+    "Composer": "C. Austin Miles",
+    "midi_url": "assets/midi/In_the_Garden-In_the_Garden.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I come to the garden alone\nWhile the dew is still on the roses\nAnd the voice I hear falling on my ear\nThe Son of God discloses.\nAnd He walks with me,\nAnd He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share\nAs we tarry there,\nNone other has ever known.",
+      "2. He speaks, and the sound of His voice,\nIs so sweet the birds hush their singing,\nAnd the melody that He gave to me\nWithin my heart is ringing.\nAnd He walks with me,\nAnd He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share\nAs we tarry there,\nNone other has ever known.",
+      "3. I’d stay in the garden with Him\nThough the night around me be falling,\nBut He bids me go; through the voice of woe\nHis voice to me is calling.\nAnd He walks with me,\nAnd He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share\nAs we tarry there,\nNone other has ever known."
+    ],
+    "credits": "Words: C. Austin Miles, The Gospel Message No. 2 (New York: Hall-Mack, 1912), number 45. Music: 'IN THE GARDEN' C. Austin Miles, 1912. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/n/g/a/ingarden.htm). copyright: public domain.",
+    "meter": "8.9.10.7.5.5.8.5.5.7"
   },
   {
     "id": 378,
@@ -3526,6 +4031,38 @@
     "midi_url": "assets/midi/psalm_038_st_flavian.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 38, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'ST. FLAVIAN' (CM), Setting: \"The Church Hymnal, Revised and Enlarged\" (Episcopal), 1905.. Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (Lord Who Throughout These Forty Days))."
+  },
+  {
+    "id": 813,
+    "title": "Infant Holy, Infant Lowly",
+    "tune": "W Zlobie Lezy",
+    "Author": "Edith M. Reed",
+    "Composer": "",
+    "midi_url": "assets/midi/Infant_Holy_Infant_Lowly-W_Zlobie_Lezy.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Infant holy, Infant lowly,\nFor His bed a cattle stall;\nOxen lowing, little knowing,\nChrist the Babe is Lord of all.\nSwift are winging angels singing,\nNoels ringing, tidings bringing:\nChrist the Babe is Lord of all.",
+      "2. Flocks were sleeping, shepherds keeping\nVigil till the morning new\nSaw the glory, heard the story,\nTidings of a Gospel true.\nThus rejoicing, free from sorrow,\nPraises voicing, greet the morrow:\nChrist the Babe was born for you."
+    ],
+    "credits": "Words: Traditional carol, in Spiewniczek Piesni Koscielne, 1908. Music: 'W ZLOBIE LEZY'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/i/n/f/a/infantho.htm\r). copyright: public domain.",
+    "meter": "8.7.8.7.8.8.7"
+  },
+  {
+    "id": 819,
+    "title": "Jesus Calls Us",
+    "tune": "Galilee (Jude)",
+    "Author": "Cecil F. Alexander",
+    "Composer": "William H. Jude",
+    "midi_url": "assets/midi/Jesus_Calls_Us-Galilee.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Jesus calls us over the tumult\nOf our life’s wild, restless, sea;\nDay by day His sweet voice soundeth,\nSaying, Christian, follow Me!",
+      "2. As of old Saint Andrew heard it\nBy the Galilean lake,\nTurned from home and toil and kindred,\nLeaving all for Jesus’ sake.",
+      "3. Jesus calls us from the worship\nOf the vain world’s golden store,\nFrom each idol that would keep us,\nSaying, Christian, love Me more!",
+      "4. In our joys and in our sorrows,\nDays of toil and hours of ease,\nStill He calls, in cares and pleasures,\nChristian, love Me more than these!",
+      "5. Jesus calls us! By Thy mercies,\nSavior may we hear Thy call,\nGive our hearts to Thine obedience,\nServe and love Thee best of all."
+    ],
+    "credits": "Words: Cecil F. Alexander, in Hymns for Public Worship, by the Society for the Propagation of Christian Knowledge, 1852. Music: 'GALILEE (JUDE)' William H. Jude, 1874. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/j/e/s/u/s/c/jesuscus.htm\r). copyright: public domain."
   },
   {
     "id": 570,
@@ -3598,6 +4135,68 @@
     "credits": "Words: Bernard of Clairvaux, 12th Century (Jesu dulcis memoria). Translated from Latin to English by Ray Palmer, 1858. Music: 'HESPERUS' Henry Baker, 1854. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/j/t/h/o/jthoujoy.htm). copyright: public domain."
   },
   {
+    "id": 802,
+    "title": "Just a Closer Walk with Thee",
+    "tune": "Closer Walk",
+    "Author": "",
+    "Composer": "",
+    "midi_url": "assets/midi/Just_a_Closer_Walk_with_Thee-Closer_Walk.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I am weak, but Thou art strong;\nJesus, keep me from all wrong;\nI’ll be satisfied as long\nAs I walk, let me walk close to Thee.\nJust a closer walk with Thee,\nGrant it, Jesus, is my plea,\nDaily walking close to Thee,\nLet it be, dear Lord, let it be.",
+      "2. Through this world of toil and snares,\nIf I falter, Lord, who cares?\nWho with me my burden shares?\nNone but Thee, dear Lord, none but Thee.\nJust a closer walk with Thee,\nGrant it, Jesus, is my plea,\nDaily walking close to Thee,\nLet it be, dear Lord, let it be.",
+      "3. When my feeble life is o’er,\nTime for me will be no more;\nGuide me gently, safely o’er\nTo Thy kingdom shore, to Thy shore.\nJust a closer walk with Thee,\nGrant it, Jesus, is my plea,\nDaily walking close to Thee,\nLet it be, dear Lord, let it be."
+    ],
+    "credits": "Words: Unknown author. Music: 'CLOSER WALK'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/j/u/s/t/justaclo.htm\r). copyright: public domain.",
+    "meter": "7.7.7.8.7.7.7.8"
+  },
+  {
+    "id": 803,
+    "title": "Lead Me to Calvary",
+    "tune": "Lead Me to Calvary",
+    "Author": "Jennie E. Hussey",
+    "Composer": "William J. Kirkpatrick",
+    "midi_url": "assets/midi/Lead_Me_to_Calvary-Lead_Me_To_Calvary.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. King of my life, I crown Thee now,\nThine shall the glory be;\nLest I forget Thy thorn crowned brow,\nLead me to Calvary.\nLest I forget Gethsemane,\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary.",
+      "2. Show me the tomb where Thou wast laid,\nTenderly mourned and wept;\nAngels in robes of light arrayed\nGuarded Thee whilst Thou slept.\nLest I forget Gethsemane,\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary.",
+      "3. Let me like Mary, through the gloom,\nCome with a gift to Thee;\nShow to me now the empty tomb,\nLead me to Calvary.\nLest I forget Gethsemane,\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary.",
+      "4. May I be willing, Lord, to bear\nDaily my cross for Thee;\nEven Thy cup of grief to share,\nThou hast borne all for me.\nLest I forget Gethsemane,\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary."
+    ],
+    "credits": "Words: Jennie E. Hussey, 1921. Music: 'LEAD ME TO CALVARY' William J. Kirkpatrick. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/l/e/a/d/m/leadmetc.htm\r). copyright: public domain."
+  },
+  {
+    "id": 772,
+    "title": "Lead On, O King Eternal",
+    "tune": "Lancashire",
+    "Author": "Ernest W. Shurtleff",
+    "Composer": "Henry T. Smart",
+    "midi_url": "assets/midi/Lead_On_O_King_Eternal-Lancashire.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Lead on, O King eternal,\nThe day of march has come;\nHenceforth in fields of conquest\nThy tents shall be our home.\nThrough days of preparation\nThy grace has made us strong;\nAnd now, O King eternal,\nWe lift our battle song.",
+      "2. Lead on, O King eternal,\nTill sin’s fierce war shall cease,\nAnd holiness shall whisper\nThe sweet amen of peace.\nFor not with swords’ loud clashing,\nNor roll of stirring drums;\nWith deeds of love and mercy\nThe heav’nly kingdom comes.",
+      "3. Lead on, O King eternal,\nWe follow, not with fears,\nFor gladness breaks like morning\nWhere’er Thy face appears.\nThy cross is lifted over us,\nWe journey in its light;\nThe crown awaits the conquest;\nLead on, O God of might."
+    ],
+    "credits": "Words: Ernest W. Shurtleff, 1888. Music: 'LANCASHIRE' Henry T. Smart, 1836. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/l/e/a/d/o/leadonok.htm\r). copyright: public domain."
+  },
+  {
+    "id": 804,
+    "title": "Leaning on the Everlasting Arms",
+    "tune": "Showalter",
+    "Author": "Elisha A. Hoffman",
+    "Composer": "Anthony J. Showalter",
+    "midi_url": "assets/midi/Leaning_on_the_Everlasting_Arms-Showalter.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. What a fellowship, what a joy divine,\nLeaning on the everlasting arms;\nWhat a blessedness,\nWhat a peace is mine,\nLeaning on the everlasting arms.\nLeaning, leaning,\nSafe and secure from all alarms;\nLeaning, leaning,\nLeaning on the everlasting arms.",
+      "2. O how sweet to walk in this pilgrim way,\nLeaning on the everlasting arms;\nO how bright the path\nGrows from day to day,\nLeaning on the everlasting arms.\nLeaning, leaning,\nSafe and secure from all alarms;\nLeaning, leaning,\nLeaning on the everlasting arms.",
+      "3. What have I to dread? What have I to fear?\nLeaning on the everlasting arms;\nI have blessèd peace\nWith my Lord so near,\nLeaning on the everlasting arms.\nLeaning, leaning,\nSafe and secure from all alarms;\nLeaning, leaning,\nLeaning on the everlasting arms."
+    ],
+    "credits": "Words: Elisha A. Hoffman, in The Glad Evangel (Dalton, Georgia: A. J. Showalter, 1887). Music: 'SHOWALTER' Anthony J. Showalter. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/l/e/a/n/leanarms.htm\r). copyright: public domain."
+  },
+  {
     "id": 475,
     "psalm_number": 68,
     "title": "Let God Arise, and Scatterèd (Psalm 68)",
@@ -3647,6 +4246,21 @@
     "credits": "Words: Psalm 68, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'AZMON' (CM), . Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (O For A Thousand Tongues))."
   },
   {
+    "id": 830,
+    "title": "Let Us Break Bread Together",
+    "tune": "Let Us Break Bread Together",
+    "Author": "",
+    "Composer": "",
+    "midi_url": "assets/midi/Let_Us_Break_Bread_Together-Let_Us_Break_Bread_Together.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Let us break bread together on our knees (on our knees)\nLet us break bread together on our knees (on our knees)\nWhen I fall on my knees with my face to the rising sun,\nO Lord, have mercy on me.",
+      "2. Let us drink wine together on our knees (on our knees)\nLet us drink wine together on our knees (on our knees)\nWhen I fall on my knees with my face to the rising sun,\nO Lord, have mercy on me.",
+      "3. Let us praise God together on our knees (on our knees)\nLet us praise God together on our knees (on our knees)\nWhen I fall on my knees with my face to the rising sun,\nO Lord, have mercy on me."
+    ],
+    "credits": "Words: African-American spiritual. Music: 'LET US BREAK BREAD TOGETHER'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/l/e/t/u/letusbbt.htm). copyright: public domain."
+  },
+  {
     "id": 743,
     "title": "Let Us Love and Sing and Wonder",
     "tune": "All Saints Old",
@@ -3663,6 +4277,26 @@
       "6. Hark! the name of Jesus, sounded\nLoud, from golden harps above!\nLord, we blush, and are confounded,\nFaint our praises, cold our love!\nWash our souls and songs with blood,\nFor by Thee we come to God."
     ],
     "credits": "Words: John Newton, Twenty Six Letters on Religious Subjects, by Omicron 1774, alt. Music: 'ALL SAINTS OLD', 1698. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/l/e/t/u/letuslov.htm). copyright: public domain."
+  },
+  {
+    "id": 773,
+    "title": "Let Us with a Gladsome Mind",
+    "tune": "Monkland",
+    "Author": "John Milton",
+    "Composer": "John Antes",
+    "midi_url": "assets/midi/Let_Us_with_a_Gladsome_Mind-Monkland.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Let us, with a gladsome mind,\nPraise the Lord, for He is kind.\nFor His mercies aye endure,\nEver faithful, ever sure.",
+      "2. Let us blaze His name abroad,\nFor of gods He is the God.\nFor His mercies aye endure,\nEver faithful, ever sure.",
+      "3. He with all commanding might\nFilled the new made world with light.\nFor His mercies aye endure,\nEver faithful, ever sure.",
+      "4. He hath, with a piteous eye,\nLooked upon our misery.\nFor His mercies aye endure,\nEver faithful, ever sure.",
+      "5. He the golden tressèd sun\nCaused all day his course to run.\nFor His mercies aye endure,\nEver faithful, ever sure.",
+      "6. Th’hornèd moon to shine by night;\n’Mid her spangled sisters bright.\nFor His mercies aye endure,\nEver faithful, ever sure.",
+      "7. All things living He doth feed,\nHis full hand supplies their need.\nFor His mercies aye endure,\nEver faithful, ever sure.",
+      "8. Let us, with a gladsome mind,\nPraise the Lord, for He is kind.\nFor His mercies aye endure,\nEver faithful, ever sure."
+    ],
+    "credits": "Words: John Milton, 1623, alt. Music: 'MONKLAND' John Antes, 1790. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/l/e/t/u/letuglad.htm\r). copyright: public domain."
   },
   {
     "id": 459,
@@ -3737,6 +4371,25 @@
     "credits": "Words: Psalm 17, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'STRACATHRO' (CM), Charles Hutcheson (1792-1860). Music and score from the svrbc psalter's tune library (Cyber Hymnal NWC score (hymntime.com) - Source: The Methodist Hymnal (New York: Methodist Publishing House, 1932), # 340.)."
   },
   {
+    "id": 820,
+    "title": "Lord, Speak to Me",
+    "tune": "Canonbury",
+    "Author": "Frances R. Havergal",
+    "Composer": "Robert A. Schumann",
+    "midi_url": "assets/midi/Lord_Speak_to_Me-Canonbury.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Lord, speak to me that I may speak\nIn living echoes of Thy tone;\nAs Thou has sought, so let me seek\nThine erring children lost and lone.",
+      "2. O lead me, Lord, that I may lead\nThe wandering and the wavering feet;\nO feed me, Lord, that I may feed\nThy hungering ones with manna sweet.",
+      "3. O strengthen me, that while I stand\nFirm on the rock, and strong in Thee,\nI may stretch out a loving hand\nTo wrestlers with the troubled sea.",
+      "4. O teach me, Lord, that I may teach\nThe precious things Thou dost impart;\nAnd wing my words, that they may reach\nThe hidden depths of many a heart.",
+      "5. O give Thine own sweet rest to me,\nThat I may speak with soothing power\nA word in season, as from Thee,\nTo weary ones in needful hour.",
+      "6. O fill me with Thy fullness, Lord,\nUntil my very heart overflow\nIn kindling thought and glowing word,\nThy love to tell, Thy praise to show.",
+      "7. O use me, Lord, use even me,\nJust as Thou wilt, and when, and where,\nUntil Thy blessèd face I see,\nThy rest, Thy joy, Thy glory share."
+    ],
+    "credits": "Words: Frances R. Havergal, 1872. Music: 'CANONBURY' Robert A. Schumann, 1839. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/l/s/p/e/lspeak2m.htm\r). copyright: public domain."
+  },
+  {
     "id": 471,
     "psalm_number": 63,
     "title": "Lord, Thee My God, I'll Early Seek (Psalm 63)",
@@ -3790,6 +4443,42 @@
     "credits": "Words: Psalm 90, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'ST. ANNE' (CM), Setting: composite found in \"The Lutheran Hymnary\", 1913.. Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (Our God, Our Help In Ages Past))."
   },
   {
+    "id": 774,
+    "title": "Must Jesus Bear the Cross Alone?",
+    "tune": "Maitland",
+    "Author": "Thomas Shepherd",
+    "Composer": "George N. Allen",
+    "midi_url": "assets/midi/Must_Jesus_Bear_the_Cross_Alone-Maitland.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Must Jesus bear the cross alone,\nAnd all the world go free?\nNo, there’s a cross for everyone,\nAnd there’s a cross for me.",
+      "2. How happy are the saints above,\nWho once went sorrowing here!\nBut now they taste unmingled love,\nAnd joy without a tear.",
+      "3. The consecrated cross I’ll bear\nTill death shall set me free;\nAnd then go home my crown to wear,\nFor there’s a crown for me.",
+      "4. Upon the crystal pavement down\nAt Jesus’ piercèd feet,\nJoyful I’ll cast my golden crown\nAnd His dear name repeat.",
+      "5. O precious cross! O glorious crown!\nO resurrection day!\nWhen Christ the Lord from Heav’n comes down\nAnd bears my soul away."
+    ],
+    "credits": "Words: Stanza 1: Thomas Shepherd, Penitential Cries, 1693, alt. Music: 'MAITLAND' George N. Allen, 1844. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/m/u/s/t/mustjesu.htm\r). copyright: public domain.",
+    "meter": "8.6.8.6"
+  },
+  {
+    "id": 817,
+    "title": "My Country, 'Tis of Thee",
+    "tune": "America",
+    "Author": "Samuel F. Smith",
+    "Composer": "",
+    "midi_url": "assets/midi/My_Country_Tis_of_Thee-America.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. My country, ’tis of thee,\nSweet land of liberty,\nOf thee I sing;\nLand where my fathers died,\nLand of the pilgrims’ pride,\nFrom every mountainside,\nLet freedom ring!",
+      "2. My native country, thee,\nLand of the noble free,\nThy name I love;\nI love thy rocks and rills,\nThy woods and templed hills;\nMy heart with rapture thrills,\nLike that above.",
+      "3. No more shall tyrants here\nWith haughty steps appear,\nAnd soldier bands;\nNo more shall tyrants tread\nAbove the patriot dead—\nNo more our blood be shed\nBy alien hands.",
+      "4. Let music swell the breeze,\nAnd ring from all the trees,\nSweet freedom’s song;\nLet mortal tongues awake;\nLet all that breathe partake;\nLet rocks their silence break,\nThe sound prolong.",
+      "5. Our fathers’ God, to Thee,\nAuthor of liberty,\nTo Thee we sing;\nLong may our land be bright\nWith freedom’s holy light;\nProtect us by Thy might,\nGreat God, our king."
+    ],
+    "credits": "Words: Samuel F. Smith, 1831. Music: 'AMERICA', 1744. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/m/c/t/i/mctisoft.htm\r). copyright: public domain.",
+    "meter": "6.6.4.6.6.6.4"
+  },
+  {
     "id": 565,
     "title": "My Jesus, I Love Thee",
     "tune": "Gordon",
@@ -3804,6 +4493,97 @@
       "4. In mansions of glory and endless delight,\nI’ll ever adore Thee in Heaven so bright;\nI’ll sing with the glittering crown on my brow;\nIf ever I loved Thee, my Jesus, ’tis now."
     ],
     "credits": "Words: William R. Featherston, 1864. Music: 'GORDON' Adoniram J. Gordon, 1876. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/m/j/e/s/mjesusil.htm). copyright: public domain."
+  },
+  {
+    "id": 775,
+    "title": "My Song Is Love Unknown",
+    "tune": "Wesley",
+    "Author": "Samuel Crossman",
+    "Composer": "",
+    "midi_url": "assets/midi/My_Song_Is_Love_Unknown-Wesley.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. My song is love unknown,\nMy Savior’s love to me;\nLove to the loveless shown,\nThat they might lovely be.\nO who am I, that for my sake\nMy Lord should take frail flesh and die?",
+      "2. He came from His blest throne\nSalvation to bestow;\nBut men made strange, and none\nThe longed for Christ would know:\nBut O! my friend, my friend indeed,\nWho at my need His life did spend.",
+      "3. Sometimes they strew His way,\nAnd His sweet praises sing;\nResounding all the day\nHosannas to their king:\nThen Crucify! is all their breath,\nAnd for His death they thirst and cry.",
+      "4. Why, what hath my Lord done?\nWhat makes this rage and spite?\nHe made the lame to run,\nHe gave the blind their sight,\nSweet injuries! Yet they at these\nThemselves displease, and ’gainst Him rise.",
+      "5. They rise and needs will have\nMy dear Lord made away;\nA murderer they saved,\nThe Prince of Life they slay,\nYet cheerful He to suffering goes,\nThat He His foes from thence might free.",
+      "6. In life, no house, no home\nMy Lord on earth might have;\nIn death no friendly tomb\nBut what a stranger gave.\nWhat may I say? Heav’n was His home;\nBut mine the tomb wherein He lay.",
+      "7. Here might I stay and sing,\nNo story so divine;\nNever was love, dear King!\nNever was grief like Thine.\nThis is my friend, in whose sweet praise\nI all my days could gladly spend."
+    ],
+    "credits": "Words: Samuel Crossman, The Young Man’s Meditation 1664. Music: 'WESLEY'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/m/y/s/o/mysongis.htm\r). copyright: public domain.",
+    "meter": "6.6.6.6.8.8"
+  },
+  {
+    "id": 805,
+    "title": "Near the Cross",
+    "tune": "Near the Cross",
+    "Author": "Fanny Crosby",
+    "Composer": "W. Howard Doane",
+    "midi_url": "assets/midi/Near_the_Cross-Near_the_Cross.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Jesus, keep me near the cross,\nThere a precious fountain\nFree to all, a healing stream\nFlows from Calvary’s mountain.\nIn the cross, in the cross,\nBe my glory ever;\nTill my raptured soul shall find\nRest beyond the river.",
+      "2. Near the cross, a trembling soul,\nLove and mercy found me;\nThere the bright and morning star\nSheds its beams around me.\nIn the cross, in the cross,\nBe my glory ever;\nTill my raptured soul shall find\nRest beyond the river.",
+      "3. Near the cross! O Lamb of God,\nBring its scenes before me;\nHelp me walk from day to day,\nWith its shadows o’er me.\nIn the cross, in the cross,\nBe my glory ever;\nTill my raptured soul shall find\nRest beyond the river.",
+      "4. Near the cross I’ll watch and wait\nHoping, trusting ever,\nTill I reach the golden strand,\nJust beyond the river.\nIn the cross, in the cross,\nBe my glory ever;\nTill my raptured soul shall find\nRest beyond the river."
+    ],
+    "credits": "Words: Fanny Crosby, in Bright Jewels, by William B. Bradbury (New York: Biglow & Main, 1869), page 130. Music: 'NEAR THE CROSS' W. Howard Doane. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/n/e/r/c/nercross.htm\r). copyright: public domain."
+  },
+  {
+    "id": 825,
+    "title": "Nothing but the Blood",
+    "tune": "Nothing but the Blood",
+    "Author": "Robert Lowry",
+    "Composer": "Robert Lowry",
+    "midi_url": "assets/midi/Nothing_but_the_Blood-Nothing_but_the_Blood.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. What can wash away my sin?\nNothing but the blood of Jesus;\nWhat can make me whole again?\nNothing but the blood of Jesus.\nOh! precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus.",
+      "2. For my pardon, this I see,\nNothing but the blood of Jesus;\nFor my cleansing this my plea,\nNothing but the blood of Jesus.\nOh! precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus.",
+      "3. Nothing can for sin atone,\nNothing but the blood of Jesus;\nNaught of good that I have done,\nNothing but the blood of Jesus.\nOh! precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus.",
+      "4. This is all my hope and peace,\nNothing but the blood of Jesus;\nThis is all my righteousness,\nNothing but the blood of Jesus.\nOh! precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus.",
+      "5. Now by this I’ll overcome—\nNothing but the blood of Jesus,\nNow by this I’ll reach my home—\nNothing but the blood of Jesus.\nOh! precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus.",
+      "6. Glory! Glory! This I sing—\nNothing but the blood of Jesus,\nAll my praise for this I bring—\nNothing but the blood of Jesus.\nOh! precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus."
+    ],
+    "credits": "Words: Robert Lowry, Gospel Music (New York: Biglow & Main, 1876), number 7. Music: 'NOTHING BUT THE BLOOD' Robert Lowry, 1876. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/n/b/t/b/nbtblood.htm). copyright: public domain."
+  },
+  {
+    "id": 776,
+    "title": "Now the Day Is Over",
+    "tune": "Merrial",
+    "Author": "Sabine Baring-Gould",
+    "Composer": "Joseph Barnby",
+    "midi_url": "assets/midi/Now_the_Day_Is_Over-Merrial.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Now the day is over,\nNight is drawing nigh,\nShadows of the evening\nSteal across the sky.",
+      "2. Now the darkness gathers,\nStars begin to peep,\nBirds, and beasts and flowers\nSoon will be asleep.",
+      "3. Jesus, give the weary\nCalm and sweet repose;\nWith Thy tenderest blessing\nMay mine eyelids close.",
+      "4. Grant to little children\nVisions bright of Thee;\nGuard the sailors tossing\nOn the deep, blue sea.",
+      "5. Comfort those who suffer,\nWatching late in pain;\nThose who plan some evil\nFrom their sin restrain.",
+      "6. Through the long night watches\nMay Thine angels spread\nTheir white wings above me,\nWatching round my bed.",
+      "7. When the morning wakens,\nThen may I arise\nPure, and fresh, and sinless\nIn Thy holy eyes.",
+      "8. Glory to the Father,\nGlory to the Son,\nAnd to Thee, blest Spirit,\nWhile all ages run."
+    ],
+    "credits": "Words: Sabine Baring-Gould, in The Church Times, February 16, 1867. Music: 'MERRIAL' Joseph Barnby, 1868. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/n/o/w/d/nowdayis.htm\r). copyright: public domain."
+  },
+  {
+    "id": 815,
+    "title": "O Beautiful for Spacious Skies",
+    "tune": "Materna",
+    "Author": "Katharine L. Bates",
+    "Composer": "Samuel A. Ward",
+    "midi_url": "assets/midi/O_Beautiful_for_Spacious_Skies-Materna.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O beautiful for spacious skies,\nFor amber waves of grain;\nFor purple mountain majesties\nAbove the fruited plain!\nAmerica! America!\nGod shed His grace on thee,\nAnd crown thy good with brotherhood,\nFrom sea to shining sea.",
+      "2. O beautiful for pilgrim feet,\nWhose stern, impassioned stress\nA thoroughfare for freedom beat\nAcross the wilderness!\nAmerica! America!\nGod mend thine every flaw,\nConfirm thy soul in self-control,\nThy liberty in law!",
+      "3. O beautiful for heroes proved\nIn liberating strife,\nWho more than self their country loved,\nAnd mercy more than life!\nAmerica! America!\nMay God thy gold refine,\nTill all success be nobleness,\nAnd every gain divine.",
+      "4. O beautiful for patriot dream\nThat sees beyond the years\nThine alabaster cities gleam,\nUndimmed by human tears!\nAmerica! America!\nGod mend thine every flaw,\nConfirm thy soul in self control,\nThy liberty in law."
+    ],
+    "credits": "Words: Katharine L. Bates, 1893, alt. Music: 'MATERNA' Samuel A. Ward, 1882. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/b/f/s/obfsskis.htm\r). copyright: public domain.",
+    "meter": "8.6.8.6.8.6.8.6"
   },
   {
     "id": 744,
@@ -3845,6 +4625,24 @@
     "midi_url": "assets/midi/psalm_095_azmon.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 95, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'AZMON' (CM), . Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (O For A Thousand Tongues))."
+  },
+  {
+    "id": 784,
+    "title": "O for a Closer Walk with God",
+    "tune": "Caithness",
+    "Author": "William Cowper",
+    "Composer": "",
+    "midi_url": "assets/midi/O_for_a_Closer_Walk_with_God-Caithness.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O for a closer walk with God,\nA calm and heavenly frame,\nA light to shine upon the road\nThat leads me to the Lamb!",
+      "2. Where is the blessedness I knew,\nWhen first I saw the Lord?\nWhere is the soul refreshing view\nOf Jesus, and His Word?",
+      "3. What peaceful hours I once enjoyed!\nHow sweet their memory still!\nBut they have left an aching void\nThe world can never fill.",
+      "4. Return, O holy Dove, return,\nSweet messenger of rest;\nI hate the sins that made Thee mourn\nAnd drove Thee from my breast.",
+      "5. The dearest idol I have known,\nWhate’er that idol be\nHelp me to tear it from Thy throne,\nAnd worship only Thee.",
+      "6. So shall my walk be close with God,\nCalm and serene my frame;\nSo purer light shall mark the road\nThat leads me to the Lamb."
+    ],
+    "credits": "Words: William Cowper, in Conyer’s Collection of Psalms and Hymns, 1772. Music: 'CAITHNESS', 1635. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/f/o/r/oforaclo.htm\r). copyright: public domain."
   },
   {
     "id": 752,
@@ -3904,6 +4702,62 @@
     "midi_url": "assets/midi/psalm_074_dundee.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 74, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'DUNDEE (FRENCH)' (CM), Scottish Psalter, 1615. Music and score from the svrbc psalter's tune library (Cyber Hymnal NWC score (hymntime.com) - Source: The Methodist Hymnal (New York: Methodist Publishing House, 1939), # 68. Also in The English Hymnal (London: Oxford University Press, 1906), # 43.)."
+  },
+  {
+    "id": 782,
+    "title": "O Happy Day, That Fixed My Choice",
+    "tune": "O Happy Day",
+    "Author": "Philip Doddridge",
+    "Composer": "Edward F. Rimbault",
+    "midi_url": "assets/midi/O_Happy_Day_That_Fixed_My_Choice-O_Happy_Day.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O happy day, that fixed my choice\nOn Thee, my Savior and my God!\nWell may this glowing heart rejoice,\nAnd tell its raptures all abroad.\nHappy day, happy day,\nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day\nHappy day, happy day,\nWhen Jesus washed my sins away.",
+      "2. O happy bond, that seals my vows\nTo Him who merits all my love!\nLet cheerful anthems fill His house,\nWhile to that sacred shrine I move.\nHappy day, happy day,\nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day\nHappy day, happy day,\nWhen Jesus washed my sins away.",
+      "3. ’Tis done: the great transaction’s done:\nI am the Lord’s and He is mine;\nHe drew me, and I followed on;\nCharmed to confess the voice divine.\nHappy day, happy day,\nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day\nHappy day, happy day,\nWhen Jesus washed my sins away.",
+      "4. Now rest my long divided heart,\nFixed on this blissful center, rest;\nWith ashes who would grudge to part\nWhen called on angels’ bread to feast?\nHappy day, happy day,\nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day\nHappy day, happy day,\nWhen Jesus washed my sins away.",
+      "5. High Heaven, that heard the solemn vow,\nThat vow renewed shall daily hear,\nTill in life’s latest hour I bow\nAnd bless in death a bond so dear.\nHappy day, happy day,\nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day\nHappy day, happy day,\nWhen Jesus washed my sins away."
+    ],
+    "credits": "Words: Philip Doddridge (1702–1751). Music: 'O HAPPY DAY' Edward F. Rimbault, 1854. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/h/a/p/ohappdad.htm\r). copyright: public domain."
+  },
+  {
+    "id": 806,
+    "title": "O How I Love Jesus",
+    "tune": "O How I Love Jesus",
+    "Author": "Frederick Whitfield",
+    "Composer": "",
+    "midi_url": "assets/midi/O_How_I_Love_Jesus-O_How_I_Love_Jesus.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. There is a name I love to hear,\nI love to speak its worth;\nIt sounds like music in mine ear,\nThe sweetest name on earth.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "2. It tells me of a Savior’s love,\nWho died to set me free;\nIt tells me of His precious blood,\nThe sinner’s perfect plea.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "3. It tells me of a Father’s smile\nBeaming upon His child;\nIt cheers me through this little while,\nThrough desert, waste, and wild.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "4. It tells me what my Father hath\nIn store for every day,\nAnd though I tread a darksome path,\nYields sunshine all the way.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "5. It tells of One whose loving heart\nCan feel my deepest woe;\nWho in my sorrow bears a part,\nThat none can bear below.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "6. It bids my trembling heart rejoice;\nIt dries each rising tear;\nIt tells me, in a still small voice,\nTo trust and never fear.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "7. Jesus, the name I love so well,\nThe name I love to hear!\nNo saint on earth its worth can tell,\nNo heart conceive how dear.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "8. This name shall shed its fragrance still\nAlong this thorny road,\nShall sweetly smooth the rugged hill\nThat leads me up to God.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!",
+      "9. And there, with all the blood-bought throng,\nFrom sin and sorrow free,\nI’ll sing the new eternal song\nOf Jesus’ love to me.\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me!"
+    ],
+    "credits": "Words: Frederick Whitfield, 1855. Music: 'O HOW I LOVE JESUS'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/h/i/l/ohiljesu.htm\r). copyright: public domain.",
+    "meter": "8.6.8.6.6.6.6.6"
+  },
+  {
+    "id": 777,
+    "title": "O Jesus, I Have Promised",
+    "tune": "Angel’s Story",
+    "Author": "John E. Bode",
+    "Composer": "Arthur H. Mann",
+    "midi_url": "assets/midi/O_Jesus_I_Have_Promised-Angels_Story.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O Jesus, I have promised\nTo serve Thee to the end;\nBe Thou forever near me,\nMy master and my friend;\nI shall not fear the battle\nIf Thou art by my side,\nNor wander from the pathway\nIf Thou wilt be my guide.",
+      "2. O let me feel Thee near me!\nThe world is ever near;\nI see the sights that dazzle,\nThe tempting sounds I hear;\nMy foes are ever near me,\nAround me and within;\nBut Jesus, draw Thou nearer,\nAnd shield my soul from sin.",
+      "3. O let me hear Thee speaking\nIn accents clear and still,\nAbove the storms of passion,\nThe murmurs of self will.\nO speak to reassure me,\nTo hasten or control;\nO speak, and make me listen,\nThou guardian of my soul.",
+      "4. O Jesus, Thou hast promised\nTo all who follow Thee\nThat where Thou art in glory\nThere shall Thy servant be.\nAnd Jesus, I have promised\nTo serve Thee to the end;\nO give me grace to follow,\nMy master and my friend.",
+      "5. O let me see Thy footprints,\nAnd in them plant mine own;\nMy hope to follow duly\nIs in Thy strength alone.\nO guide me, call me, draw me,\nUphold me to the end;\nAnd then in Heav’n receive me,\nMy Savior and my friend."
+    ],
+    "credits": "Words: John E. Bode, 1868, alt. Music: 'ANGEL’S STORY' Arthur H. Mann, 1881. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/j/i/h/ojihprom.htm\r). copyright: public domain."
   },
   {
     "id": 414,
@@ -4001,6 +4855,57 @@
     "credits": "Words: Psalm 102, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'ST. FLAVIAN' (CM), Setting: \"The Church Hymnal, Revised and Enlarged\" (Episcopal), 1905.. Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (Lord Who Throughout These Forty Days))."
   },
   {
+    "id": 778,
+    "title": "O Love That Wilt Not Let Me Go",
+    "tune": "St. Margaret (Peace)",
+    "Author": "George Matheson",
+    "Composer": "Albert L. Peace",
+    "midi_url": "assets/midi/O_Love_That_Wilt_Not_Let_Me_Go-St_Margaret.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O Love that wilt not let me go,\nI rest my weary soul in thee;\nI give thee back the life I owe,\nThat in thine ocean depths its flow\nMay richer, fuller be.",
+      "2. O light that followest all my way,\nI yield my flickering torch to thee;\nMy heart restores its borrowed ray,\nThat in thy sunshine’s blaze its day\nMay brighter, fairer be.",
+      "3. O Joy that seekest me through pain,\nI cannot close my heart to thee;\nI trace the rainbow through the rain,\nAnd feel the promise is not vain,\nThat morn shall tearless be.",
+      "4. O Cross that liftest up my head,\nI dare not ask to fly from thee;\nI lay in dust life’s glory dead,\nAnd from the ground there blossoms red\nLife that shall endless be."
+    ],
+    "credits": "Words: George Matheson, in the Church of Scotland magazine Life and Work, January 1882. Music: 'ST. MARGARET (PEACE)' Albert L. Peace, 1884. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/l/t/w/oltwnlmg.htm\r). copyright: public domain.",
+    "meter": "8.8.8.8.6"
+  },
+  {
+    "id": 779,
+    "title": "O Master, Let Me Walk with Thee",
+    "tune": "Maryton",
+    "Author": "Washington Gladden",
+    "Composer": "H. Percy Smith",
+    "midi_url": "assets/midi/O_Master_Let_Me_Walk_with_Thee-Maryton.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O Master, let me walk with Thee,\nIn lowly paths of service free;\nTell me Thy secret; help me bear\nThe strain of toil, the fret of care.",
+      "2. Help me the slow of heart to move\nBy some clear, winning word of love;\nTeach me the wayward feet to stay,\nAnd guide them in the homeward way.",
+      "3. O Master, let me walk with Thee,\nBefore the taunting Pharisee;\nHelp me to bear the sting of spite,\nThe hate of men who hide Thy light.",
+      "4. The sore distrust of souls sincere\nWho cannot read Thy judgments clear,\nThe dullness of the multitude,\nWho dimly guess that Thou art good.",
+      "5. Teach me Thy patience; still with Thee\nIn closer, dearer, company,\nIn work that keeps faith sweet and strong,\nIn trust that triumphs over wrong.",
+      "6. In hope that sends a shining ray\nFar down the future’s broadening way,\nIn peace that only Thou canst give,\nWith Thee, O Master, let me live."
+    ],
+    "credits": "Words: Washington Gladden, 1879. Music: 'MARYTON' H. Percy Smith, 1874. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/m/l/m/omlmwwt.htm\r). copyright: public domain."
+  },
+  {
+    "id": 780,
+    "title": "O Perfect Love",
+    "tune": "Perfect Love",
+    "Author": "Dorothy F. Gurney",
+    "Composer": "Joseph Barnby",
+    "midi_url": "assets/midi/O_Perfect_Love-Perfect_Love.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O perfect Love, all human thought transcending,\nLowly we kneel in prayer before Thy throne,\nThat theirs may be the love which knows no ending,\nWhom Thou forevermore dost join in one.",
+      "2. O perfect Life, be Thou their full assurance,\nOf tender charity and steadfast faith,\nOf patient hope and quiet, brave endurance,\nWith childlike trust that fears nor pain nor death.",
+      "3. Grant them the joy which brightens earthly sorrow;\nGrant them the peace which calms all earthly strife,\nAnd to life’s day the glorious unknown morrow\nThat dawns upon eternal love and life.",
+      "4. Hear us, O Father, gracious and forgiving,\nThrough Jesus Christ, Thy coeternal Word,\nWho, with the Holy Ghost, by all things living\nNow and to endless ages art adored."
+    ],
+    "credits": "Words: Dorothy F. Gurney, 1883. Music: 'PERFECT LOVE' Joseph Barnby, 1890. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/p/e/r/operflov.htm\r). copyright: public domain."
+  },
+  {
     "id": 575,
     "psalm_number": 98,
     "title": "O Sing a New Song to the Lord (Psalm 98)",
@@ -4020,6 +4925,28 @@
     "midi_url": "assets/midi/psalm_098_crediton.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 98, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'CREDITON' (8.6.8.6), attr. Jeremiah Clarke (d. 1707). The Scottish Psalter, 1883, names St. Gregory or Crediton for this psalm. Music from the Cyber Hymnal (crediton.mid). copyright: public domain."
+  },
+  {
+    "id": 781,
+    "title": "O Sons and Daughters, Let Us Sing!",
+    "tune": "O Filii Et Filiae",
+    "Author": "Jean Tisserand",
+    "Composer": "",
+    "midi_url": "assets/midi/O_Sons_and_Daughters_Let_Us_Sing-O_Filii_Et_Filiae.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O sons and daughters, let us sing!\nThe King of Heaven, the glorious King,\nOver death today rose triumphing.\nAlleluia! Alleluia!",
+      "2. That Easter morn, at break of day,\nThe faithful women went their way\nTo seek the tomb where Jesus lay.\nAlleluia! Alleluia!",
+      "3. An angel clad in white they see,\nWho sat, and spake unto the three,\nYour Lord doth go to Galilee.\nAlleluia! Alleluia!",
+      "4. That night th’apostles met in fear;\nAmidst them came their Lord most dear,\nAnd said, My peace be on all here.\nAlleluia! Alleluia!",
+      "5. When Thomas first the tidings heard,\nHow they had seen the risen Lord,\nHe doubted the disciples’ word.\nAlleluia! Alleluia!",
+      "6. My piercèd side, O Thomas, see;\nMy hands, My feet, I show to thee;\nNot faithless but believing be.\nAlleluia! Alleluia!",
+      "7. No longer Thomas then denied;\nHe saw the feet, the hands, the side;\nThou art my Lord and God, he cried.\nAlleluia! Alleluia!",
+      "8. How blessed are they who have not seen,\nAnd yet whose faith has constant been;\nFor they eternal life shall win.\nAlleluia! Alleluia!",
+      "9. On this most holy day of days\nOur hearts and voices, Lord, we raise\nTo Thee, in jubilee and praise.\nAlleluia! Alleluia!"
+    ],
+    "credits": "Words: Jean Tisserand (?–1494) (O filii et filiae, Rex coelestis, Rex gloriae). Music: 'O FILII ET FILIAE'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/s/o/n/osonsand.htm\r). copyright: public domain.",
+    "meter": "8.8.8.8"
   },
   {
     "id": 566,
@@ -4056,6 +4983,25 @@
     "version": 2,
     "meter": "7.6.7.6.7.6.7.6",
     "music_source": "the Trinity Hymnal (1990), no. 140"
+  },
+  {
+    "id": 783,
+    "title": "On Jordan's Stormy Banks I Stand",
+    "tune": "The Promised Land",
+    "Author": "Samuel Stennett",
+    "Composer": "Matilda T. Durham",
+    "midi_url": "assets/midi/On_Jordans_Stormy_Banks_I_Stand-The_Promised_Land.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. On Jordan’s stormy banks I stand,\nAnd cast a wishful eye\nTo Canaan’s fair and happy land,\nWhere my possessions lie.\nI am bound for the promised land,\nI am bound for the promised land;\nOh who will come and go with me?\nI am bound for the promised land.",
+      "2. O the transporting, rapturous scene,\nThat rises to my sight!\nSweet fields arrayed in living green,\nAnd rivers of delight!\nI am bound for the promised land,\nI am bound for the promised land;\nOh who will come and go with me?\nI am bound for the promised land.",
+      "3. There generous fruits that never fail,\nOn trees immortal grow;\nThere rocks and hills, and brooks and vales,\nWith milk and honey flow.\nI am bound for the promised land,\nI am bound for the promised land;\nOh who will come and go with me?\nI am bound for the promised land.",
+      "4. O’er all those wide extended plains\nShines one eternal day;\nThere God the Son forever reigns,\nAnd scatters night away.\nI am bound for the promised land,\nI am bound for the promised land;\nOh who will come and go with me?\nI am bound for the promised land.",
+      "5. No chilling winds or poisonous breath\nCan reach that healthful shore;\nSickness and sorrow, pain and death,\nAre felt and feared no more.\nI am bound for the promised land,\nI am bound for the promised land;\nOh who will come and go with me?\nI am bound for the promised land.",
+      "6. When I shall reach that happy place,\nI’ll be forever blest,\nFor I shall see my Father’s face,\nAnd in His bosom rest.\nI am bound for the promised land,\nI am bound for the promised land;\nOh who will come and go with me?\nI am bound for the promised land.",
+      "7. Filled with delight my raptured soul\nWould here no longer stay;\nThough Jordan’s waves around me roll,\nFearless I’d launch away.\nI am bound for the promised land,\nI am bound for the promised land;\nOh who will come and go with me?\nI am bound for the promised land."
+    ],
+    "credits": "Words: Samuel Stennett, in Selection of Hymns, by John Rippon, 1787. Music: 'THE PROMISED LAND' Matilda T. Durham, 1835. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/o/j/o/r/ojordsbi.htm\r). copyright: public domain."
   },
   {
     "id": 567,
@@ -4140,6 +5086,96 @@
     "credits": "Words: Psalm 111, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'ST. ANNE' (CM), Setting: composite found in \"The Lutheran Hymnary\", 1913.. Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (Our God, Our Help In Ages Past))."
   },
   {
+    "id": 810,
+    "title": "Precious Name",
+    "tune": "Precious Name",
+    "Author": "Lydia O. Baxter",
+    "Composer": "W. Howard Doane",
+    "midi_url": "assets/midi/Precious_Name-Precious_Name.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Take the name of Jesus with you,\nChild of sorrow and of woe,\nIt will joy and comfort give you;\nTake it then, where’er you go.\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n.\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n.",
+      "2. Take the name of Jesus ever,\nAs a shield from every snare;\nIf temptations round you gather,\nBreathe that holy name in prayer.\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n.\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n.",
+      "3. O the precious name of Jesus!\nHow it thrills our souls with joy,\nWhen His loving arms receive us,\nAnd His songs our tongues employ!\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n.\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n.",
+      "4. At the name of Jesus bowing,\nFalling prostrate at His feet,\nKing of kings in Heav’n we’ll crown Him,\nWhen our journey is complete.\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n.\nPrecious name, O how sweet!\nHope of earth and joy of Heav’n."
+    ],
+    "credits": "Words: Lydia O. Baxter, 1870. Music: 'PRECIOUS NAME' W. Howard Doane, 1871. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/p/r/e/c/precious.htm\r). copyright: public domain."
+  },
+  {
+    "id": 785,
+    "title": "Rejoice, Ye Pure in Heart",
+    "tune": "Marion",
+    "Author": "Edward H. Plumptre",
+    "Composer": "Arthur H. Messiter",
+    "midi_url": "assets/midi/Rejoice_Ye_Pure_in_Heart-Marion.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Rejoice ye pure in heart;\nRejoice, give thanks, and sing;\nYour glorious banner wave on high,\nThe cross of Christ your king.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "2. Bright youth and snow crowned age,\nStrong men and maidens meek,\nRaise high your free, exultant song,\nGod’s wondrous praises speak.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "3. Yes onward, onward still\nWith hymn, and chant and song,\nThrough gate, and porch and columned aisle,\nThe hallowed pathways throng.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "4. With all the angel choirs,\nWith all the saints of earth,\nPour out the strains of joy and bliss,\nTrue rapture, noblest mirth.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "5. Your clear hosannas raise;\nAnd alleluias loud;\nWhilst answering echoes upward float,\nLike wreaths of incense cloud.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "6. With voice as full and strong\nAs ocean’s surging praise,\nSend forth the hymns our fathers loved,\nThe psalms of ancient days.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "7. Yes, on through life’s long path,\nStill chanting as ye go;\nFrom youth to age, by night and day,\nIn gladness and in woe.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "8. Still lift your standard high,\nStill march in firm array,\nAs warriors through the darkness toil,\nTill dawns the golden day.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "9. At last the march shall end;\nThe wearied ones shall rest;\nThe pilgrims find their heavenly home,\nJerusalem the blessed.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "10. Then on, ye pure in heart!\nRejoice, give thanks and sing!\nYour glorious banner wave on high,\nThe cross of Christ your king.\nRejoice, rejoice, rejoice,\nGive thanks and sing.",
+      "11. Praise Him who reigns on high,\nThe Lord whom we adore,\nThe Father, Son and Holy Ghost,\nOne God forevermore.\nRejoice, rejoice, rejoice,\nGive thanks and sing."
+    ],
+    "credits": "Words: Edward H. Plumptre, 1865. Music: 'MARION' Arthur H. Messiter, 1883. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/r/e/j/o/rejoice.htm\r). copyright: public domain."
+  },
+  {
+    "id": 807,
+    "title": "Revive Us Again",
+    "tune": "Revive Us Again",
+    "Author": "William P. Mackay",
+    "Composer": "John J. Husband",
+    "midi_url": "assets/midi/Revive_Us_Again-Revive_Us_Again.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. We praise Thee, O God!\nFor the Son of Thy love,\nFor Jesus who died,\nAnd is now gone above.\nHallelujah! Thine the glory.\nHallelujah! Amen.\nHallelujah! Thine the glory.\nRevive us again.",
+      "2. We praise Thee, O God!\nFor Thy Spirit of light,\nWho hath shown us our Savior,\nAnd scattered our night.\nHallelujah! Thine the glory.\nHallelujah! Amen.\nHallelujah! Thine the glory.\nRevive us again.",
+      "3. All glory and praise\nTo the Lamb that was slain,\nWho hath borne all our sins,\nAnd hath cleansed every stain.\nHallelujah! Thine the glory.\nHallelujah! Amen.\nHallelujah! Thine the glory.\nRevive us again.",
+      "4. All glory and praise\nTo the God of all grace,\nWho hast bought us, and sought us,\nAnd guided our ways.\nHallelujah! Thine the glory.\nHallelujah! Amen.\nHallelujah! Thine the glory.\nRevive us again.",
+      "5. Revive us again;\nFill each heart with Thy love;\nMay each soul be rekindled\nWith fire from above.\nHallelujah! Thine the glory.\nHallelujah! Amen.\nHallelujah! Thine the glory.\nRevive us again."
+    ],
+    "credits": "Words: William P. Mackay, 1863. Music: 'REVIVE US AGAIN' John J. Husband, 1815. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/r/e/v/i/reviveus.htm\r). copyright: public domain.",
+    "meter": "5.6.7.5.8.6.8.5"
+  },
+  {
+    "id": 786,
+    "title": "Ride On, Ride On in Majesty!",
+    "tune": "Hebron",
+    "Author": "Henry H. Milman",
+    "Composer": "Lowell Mason",
+    "midi_url": "assets/midi/Ride_On_Ride_On_in_Majesty-Hebron.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Ride on! ride on in majesty!\nHark! all the tribes Hosanna cry!\nO Savior meek, pursue Thy road,\nWith palms and scattered garments strowed.",
+      "2. Ride on! ride on in majesty!\nIn lowly pomp ride on to die!\nO Christ! Thy triumph now begin\nOver captive death and conquered sin.",
+      "3. Ride on! ride on in majesty!\nThe wingèd squadrons of the sky\nLook down with sad and wondering eyes,\nTo see the approaching sacrifice!",
+      "4. Ride on! ride on in majesty!\nThy last and fiercest strife is nigh;\nThe Father on His sapphire throne,\nExpects His own anointed Son!",
+      "5. Ride on! ride on in majesty!\nIn lowly pomp ride on to die;\nBow Thy meek head to mortal pain!\nThen take, oh God! Thy power, and reign!"
+    ],
+    "credits": "Words: Henry H. Milman, 1820, alt. Music: 'HEBRON' Lowell Mason, 1830. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/r/i/d/e/rideride.htm\r). copyright: public domain."
+  },
+  {
+    "id": 787,
+    "title": "Rise Up, O Men of God",
+    "tune": "Festal Song",
+    "Author": "William P. Merrill",
+    "Composer": "William H. Walter",
+    "midi_url": "assets/midi/Rise_Up_O_Men_of_God-Festal_Song.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Rise up, O men of God!\nHave done with lesser things.\nGive heart and mind and soul and strength\nTo serve the King of kings.",
+      "2. Rise up, O men of God!\nThe kingdom tarries long.\nBring in the day of brotherhood\nAnd end the night of wrong.",
+      "3. Rise up, O men of God!\nThe church for you doth wait,\nHer strength unequal to her task;\nRise up and make her great!",
+      "4. Lift high the cross of Christ!\nTread where His feet have trod.\nAs brothers of the Son of Man,\nRise up, O men of God!"
+    ],
+    "credits": "Words: William P. Merrill, 1911. Music: 'FESTAL SONG' William H. Walter, 1872. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/r/i/s/e/u/riseupom.htm\r). copyright: public domain."
+  },
+  {
     "id": 745,
     "title": "Rise, My Soul, to Watch and Pray",
     "tune": "Straf Mich Nicht",
@@ -4174,6 +5210,23 @@
       "6. May Thy Gospel’s joyful sound\nConquer sinners, comfort saints;\nMay the fruits of grace abound,\nBring relief for all complaints;\nThus may all our Sabbaths prove\nTill we join the church above,\nThus may all our Sabbaths prove\nTill we join the church above!"
     ],
     "credits": "Words: John Newton, in Conyer’s Collection of Psalms and Hymns, 1774. Music: 'SABBATH' Lowell Mason, 1824. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/a/f/e/safelyth.htm). copyright: public domain."
+  },
+  {
+    "id": 808,
+    "title": "Shall We Gather at the River?",
+    "tune": "Hanson Place",
+    "Author": "Robert Lowry",
+    "Composer": "",
+    "midi_url": "assets/midi/Shall_We_Gather_at_the_River-Hanson_Place.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Shall we gather at the river,\nWhere bright angel feet have trod,\nWith its crystal tide forever\nFlowing by the throne of God?\nYes, we’ll gather at the river,\nThe beautiful, the beautiful river;\nGather with the saints at the river\nThat flows by the throne of God.",
+      "2. On the margin of the river,\nWashing up its silver spray,\nWe will talk and worship ever,\nAll the happy golden day.\nYes, we’ll gather at the river,\nThe beautiful, the beautiful river;\nGather with the saints at the river\nThat flows by the throne of God.",
+      "3. Ere we reach the shining river,\nLay we every burden down;\nGrace our spirits will deliver,\nAnd provide a robe and crown.\nYes, we’ll gather at the river,\nThe beautiful, the beautiful river;\nGather with the saints at the river\nThat flows by the throne of God.",
+      "4. At the smiling of the river,\nMirror of the Savior’s face,\nSaints, whom death will never sever,\nLift their songs of saving grace.\nYes, we’ll gather at the river,\nThe beautiful, the beautiful river;\nGather with the saints at the river\nThat flows by the throne of God.",
+      "5. Soon we’ll reach the silver river,\nSoon our pilgrimage will cease;\nSoon our happy hearts will quiver\nWith the melody of peace.\nYes, we’ll gather at the river,\nThe beautiful, the beautiful river;\nGather with the saints at the river\nThat flows by the throne of God."
+    ],
+    "credits": "Words: Robert Lowry, 1864. Music: 'HANSON PLACE', 1864. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/h/a/l/shalwega.htm\r). copyright: public domain."
   },
   {
     "id": 395,
@@ -4224,6 +5277,156 @@
     "midi_url": "assets/midi/psalm_081_detroit.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 81, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'DETROIT' (CM), William Bradshaw, Supplement to the Kentucky Harmony, 1820. Music and score from the svrbc psalter's tune library (The Sacred Harp 39t (\"as traditionally sung\"), via shapenote.net MusicXML. Transposed from E dorian down a tone, the Sacred Harp tenor taken as the melody, and the printed repeat of the second strain omitted for congregational use.)."
+  },
+  {
+    "id": 826,
+    "title": "Softly and Tenderly Jesus Is Calling",
+    "tune": "Softly and Tenderly Jesus Is Calling",
+    "Author": "Will L. Thompson",
+    "Composer": "Will L. Thompson",
+    "midi_url": "assets/midi/Softly_and_Tenderly_Jesus_Is_Calling-Softly_and_Tenderly_Jesus_Is_Calling.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Softly and tenderly Jesus is calling,\nCalling for you and for me;\nSee, on the portals He’s waiting and watching,\nWatching for you and for me.\nCome home, come home,\nYou who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!",
+      "2. Why should we tarry when Jesus is pleading,\nPleading for you and for me?\nWhy should we linger and heed not His mercies,\nMercies for you and for me?\nCome home, come home,\nYou who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!",
+      "3. Time is now fleeting, the moments are passing,\nPassing from you and from me;\nShadows are gathering, deathbeds are coming,\nComing for you and for me.\nCome home, come home,\nYou who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!",
+      "4. O for the wonderful love He has promised,\nPromised for you and for me!\nThough we have sinned, He has mercy and pardon,\nPardon for you and for me.\nCome home, come home,\nYou who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!"
+    ],
+    "credits": "Words: Will L. Thompson, in Sparkling Gems, Nos. 1 and 2, by J. Calvin Bushey (Chicago, Illinois: Will L. Thompson, 1880). Music: 'SOFTLY AND TENDERLY JESUS IS CALLING' Will L. Thompson, 1880. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/o/f/t/softlyat.htm). copyright: public domain.",
+    "meter": "11.7.11.7.4.7.11.7"
+  },
+  {
+    "id": 788,
+    "title": "Soldiers of Christ, Arise",
+    "tune": "Soldiers of Christ",
+    "Author": "Charles Wesley",
+    "Composer": "William P. Merrill",
+    "midi_url": "assets/midi/Soldiers_of_Christ_Arise-Soldiers_of_Christ.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Soldiers of Christ, arise,\nAnd put your armor on,\nStrong in the strength which God supplies\nThrough His eternal Son.\nStrong in the Lord of hosts,\nAnd in His mighty power,\nWho in the strength of Jesus trusts\nIs more than conqueror.",
+      "2. Stand then in His great might,\nWith all His strength endued,\nAnd take, to arm you for the fight,\nThe panoply of God;\nThat, having all things done,\nAnd all your conflicts past,\nYe may o’ercome through Christ alone\nAnd stand entire at last.",
+      "3. Stand then against your foes,\nIn close and firm array;\nLegions of wily fiends oppose\nThroughout the evil day;\nBut meet the sons of night,\nAnd mock their vain design,\nArmed in the arms of heavenly light,\nOf righteousness divine.",
+      "4. Leave no unguarded place,\nNo weakness of the soul,\nTake every virtue, every grace,\nAnd fortify the whole;\nIndissolubly joined,\nTo battle all proceed;\nBut arm yourselves with all the mind\nThat was in Christ, your head.",
+      "5. Let truth the girdle be,\nThat binds your armor on,\nIn faithful, firm sincerity\nTo Jesus cleave alone.\nLet faith and love combine\nTo guard your valiant breast:\nThe plate be righteousness divine,\nImputed, and impressed.",
+      "6. Still let your feet be shod,\nReady His will to do,\nReady in all the ways of God\nHis glory to pursue:\nRuin is spread beneath,\nThe Gospel greaves put on,\nAnd safe through all the snares of death\nTo life eternal run.",
+      "7. But, above all, lay hold\nOn faith’s victorious shield;\nArmed with that adamant and gold,\nBe sure to win the field:\nIf faith surround your heart,\nSatan shall be subdued,\nRepelled his every fiery dart,\nAnd quenched with Jesus’ blood.",
+      "8. Jesus hath died for you!\nWhat can His love withstand?\nBelieve, hold fast your shield, and who\nShall pluck you from His hand?\nBelieve that Jesus reigns,\nAll power to Him is given:\nBelieve, till freed from sin’s remains;\nBelieve yourselves to Heaven.",
+      "9. Your Rock can never shake:\nHither, He saith, come up!\nThe helmet of salvation take,\nThe confidence of hope:\nHope for His perfect love,\nHope for His people’s rest,\nHope to sit down with Christ above,\nAnd share the marriage feast.",
+      "10. Brandish in faith till then\nThe Spirit’s two-edged sword,\nHew all the snares of fiends and men\nIn pieces with the Word;\n’Tis written; This applied\nBaffles their strength and art;\nSpirit and soul with this divide,\nAnd joints and marrow part.",
+      "11. To keep your armor bright,\nAttend with constant care,\nStill walking in your captain’s sight,\nAnd watching unto prayer.\nReady for all alarms,\nSteadfastly set your face,\nAnd always exercise your arms,\nAnd use your every grace.",
+      "12. Pray without ceasing, pray,\nYour captain gives the word;\nHis summons cheerfully obey\nAnd call upon the Lord;\nTo God your every want\nIn instant prayer display,\nPray always; pray and never faint,\nPray, without ceasing, pray!",
+      "13. In fellowship; alone,\nTo God with faith draw near;\nApproach His courts, besiege His throne\nWith all the powers of prayer:\nGo to His temple, go,\nNor from His altar move;\nLet every house His worship know,\nAnd every heart His love.",
+      "14. To God your spirits dart,\nYour souls in words declare,\nOr groan, to Him who reads the heart,\nThe unutterable prayer.\nHis mercy now implore,\nAnd now show forth His praise,\nIn shouts, or silent awe, adore\nHis miracles of grace.",
+      "15. Pour out your souls to God,\nAnd bow them with your knees,\nAnd spread your hearts and hands abroad,\nAnd pray for Sion’s peace;\nYour guides, and brethren, bear\nFor ever on your mind;\nExtend the arms of mighty prayer,\nIn grasping all mankind.",
+      "16. From strength to strength go on,\nWrestle, and fight, and pray,\nTread all the powers of darkness down,\nAnd win the well-fought day;\nStill let the Spirit cry\nIn all His soldiers, Come!\nTill Christ the Lord descends from high\nAnd takes the conquerors home."
+    ],
+    "credits": "Words: Charles Wesley, in Character of a Methodist, by John Wesley, circa 1741. Music: 'SOLDIERS OF CHRIST' William P. Merrill, 1921. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/o/l/d/soldiers.htm\r). copyright: public domain.",
+    "meter": "6.6.8.6.6.6.8.6"
+  },
+  {
+    "id": 789,
+    "title": "Spirit of God, Descend upon My Heart",
+    "tune": "Morecambe",
+    "Author": "George Croly",
+    "Composer": "Frederick C. Atkinson",
+    "midi_url": "assets/midi/Spirit_of_God_Descend_upon_My_Heart-Morecambe.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Spirit of God, descend upon my heart;\nWean it from earth; through all its pulses move;\nStoop to my weakness, mighty as Thou art;\nAnd make me love Thee as I ought to love.",
+      "2. I ask no dream, no prophet ecstasies,\nNo sudden rending of the veil of clay,\nNo angel visitant, no opening skies;\nBut take the dimness of my soul away.",
+      "3. Teach me to feel that Thou art always nigh;\nTeach me the struggles of the soul to bear.\nTo check the rising doubt, the rebel sigh,\nTeach me the patience of unanswered prayer.",
+      "4. Hast Thou not bid me love Thee, God and King?\nAll, all Thine own, soul, heart and strength and mind.\nI see Thy cross; there teach my heart to cling:\nO let me seek Thee, and O let me find!",
+      "5. Teach me to love Thee as Thine angels love,\nOne holy passion filling all my frame;\nThe kindling of the heaven descended Dove,\nMy heart an altar, and Thy love the flame."
+    ],
+    "credits": "Words: George Croly, Psalms and Hymns for Public Worship (London: 1854). Music: 'MORECAMBE' Frederick C. Atkinson, 1870. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/o/g/d/sogdumyh.htm\r). copyright: public domain."
+  },
+  {
+    "id": 790,
+    "title": "Stand Up, Stand Up for Jesus",
+    "tune": "Webb",
+    "Author": "George Duffield, Jr.",
+    "Composer": "George J. Webb",
+    "midi_url": "assets/midi/Stand_Up_Stand_Up_for_Jesus-Webb.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Stand up, stand up for Jesus,\nYe soldiers of the cross;\nLift high His royal banner,\nIt must not suffer loss.\nFrom victory unto victory\nHis army shall He lead,\nTill every foe is vanquished,\nAnd Christ is Lord indeed.",
+      "2. Stand up, stand up for Jesus,\nThe solemn watchword hear;\nIf while ye sleep He suffers,\nAway with shame and fear;\nWhere’er ye meet with evil,\nWithin you or without,\nCharge for the God of battles,\nAnd put the foe to rout.",
+      "3. Stand up, stand up for Jesus,\nThe trumpet call obey;\nForth to the mighty conflict,\nIn this His glorious day.\nYe that are brave now serve Him\nAgainst unnumbered foes;\nLet courage rise with danger,\nAnd strength to strength oppose.",
+      "4. Stand up, stand up for Jesus,\nStand in His strength alone;\nThe arm of flesh will fail you,\nYe dare not trust your own.\nPut on the Gospel armor,\nEach piece put on with prayer;\nWhere duty calls or danger,\nBe never wanting there.",
+      "5. Stand up, stand up for Jesus,\nEach soldier to his post,\nClose up the broken column,\nAnd shout through all the host:\nMake good the loss so heavy,\nIn those that still remain,\nAnd prove to all around you\nThat death itself is gain.",
+      "6. Stand up, stand up for Jesus,\nThe strife will not be long;\nThis day the noise of battle,\nThe next the victor’s song.\nTo him who overcometh\nA crown of life shall be;\nThey with the King of Glory\nShall reign eternally."
+    ],
+    "credits": "Words: George Duffield, Jr., 1858. Music: 'WEBB' George J. Webb, 1830. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/t/a/n/standufj.htm\r). copyright: public domain."
+  },
+  {
+    "id": 827,
+    "title": "Standing on the Promises",
+    "tune": "Standing on the Promises",
+    "Author": "R. Kelso Carter",
+    "Composer": "R. Kelso Carter",
+    "midi_url": "assets/midi/Standing_on_the_Promises-Standing_on_the_Promises.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Standing on the promises of Christ my king,\nThrough eternal ages let His praises ring,\nGlory in the highest, I will shout and sing,\nStanding on the promises of God.\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI’m standing on the promises of God.",
+      "2. Standing on the promises that cannot fail,\nWhen the howling storms of doubt and fear assail,\nBy the living Word of God I shall prevail,\nStanding on the promises of God.\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI’m standing on the promises of God.",
+      "3. Standing on the promises I now can see\nPerfect, present cleansing in the blood for me;\nStanding in the liberty where Christ makes free,\nStanding on the promises of God.\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI’m standing on the promises of God.",
+      "4. Standing on the promises of Christ the Lord,\nBound to Him eternally by love’s strong cord,\nOvercoming daily with the Spirit’s sword,\nStanding on the promises of God.\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI’m standing on the promises of God.",
+      "5. Standing on the promises I cannot fall,\nListening every moment to the Spirit’s call\nResting in my Savior as my all in all,\nStanding on the promises of God.\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI’m standing on the promises of God."
+    ],
+    "credits": "Words: R. Kelso Carter, Songs of Perfect Love (Philadelphia, Pennsylvania: John J. Hood, 1886). Music: 'STANDING ON THE PROMISES' R. Kelso Carter, 1886. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/t/a/n/standotp.htm). copyright: public domain.",
+    "meter": "11.11.11.9.4.12.4.10"
+  },
+  {
+    "id": 832,
+    "title": "Sun of My Soul",
+    "tune": "Hursley",
+    "Author": "John Keble",
+    "Composer": "",
+    "midi_url": "assets/midi/Sun_of_My_Soul-Hursley.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Sun of my soul, Thou Savior dear,\nIt is not night if Thou be near;\nO may no earthborn cloud arise\nTo hide Thee from Thy servant’s eyes.",
+      "2. When the soft dews of kindly sleep\nMy wearied eyelids gently steep,\nBe my last thought, how sweet to rest\nForever on my Savior’s breast.",
+      "3. Abide with me from morn till eve,\nFor without Thee I cannot live;\nAbide with me when night is nigh,\nFor without Thee I dare not die.",
+      "4. If some poor wandering child of Thine\nHas spurned today the voice divine,\nNow, Lord, the gracious work begin;\nLet him no more lie down in sin.",
+      "5. Watch by the sick, enrich the poor\nWith blessings from Thy boundless store;\nBe every mourner’s sleep tonight,\nLike infants’ slumbers, pure and right.",
+      "6. Come near and bless us when we wake,\nEre through the world our way we take,\nTill in the ocean of Thy love\nWe lose ourselves in Heaven above."
+    ],
+    "credits": "Words: John Keble, 1820. Music: 'HURSLEY', 1774. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/u/n/o/sunosoul.htm). copyright: public domain.",
+    "meter": "8.8.8.8"
+  },
+  {
+    "id": 809,
+    "title": "Sweet Hour of Prayer",
+    "tune": "Sweet Hour",
+    "Author": "William Walford",
+    "Composer": "William B. Bradbury",
+    "midi_url": "assets/midi/Sweet_Hour_of_Prayer-Sweet_Hour.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Sweet hour of prayer! sweet hour of prayer!\nThat calls me from a world of care,\nAnd bids me at my Father’s throne\nMake all my wants and wishes known.\nIn seasons of distress and grief,\nMy soul has often found relief\nAnd oft escaped the tempter’s snare\nBy thy return, sweet hour of prayer!",
+      "2. Sweet hour of prayer! sweet hour of prayer!\nThe joys I feel, the bliss I share,\nOf those whose anxious spirits burn\nWith strong desires for thy return!\nWith such I hasten to the place\nWhere God my Savior shows His face,\nAnd gladly take my station there,\nAnd wait for thee, sweet hour of prayer!",
+      "3. Sweet hour of prayer! sweet hour of prayer!\nThy wings shall my petition bear\nTo Him whose truth and faithfulness\nEngage the waiting soul to bless.\nAnd since He bids me seek His face,\nBelieve His Word and trust His grace,\nI’ll cast on Him my every care,\nAnd wait for thee, sweet hour of prayer!",
+      "4. Sweet hour of prayer! sweet hour of prayer!\nMay I thy consolation share,\nTill, from Mount Pisgah’s lofty height,\nI view my home and take my flight:\nThis robe of flesh I’ll drop and rise\nTo seize the everlasting prize;\nAnd shout, while passing through the air,\nFarewell, farewell, sweet hour of prayer!"
+    ],
+    "credits": "Words: William Walford, 1845. Music: 'SWEET HOUR' William B. Bradbury, 1861. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/s/h/o/p/shop.htm\r). copyright: public domain."
+  },
+  {
+    "id": 811,
+    "title": "Take Time to Be Holy",
+    "tune": "Holiness",
+    "Author": "William D. Longstaff",
+    "Composer": "George C. Stebbins",
+    "midi_url": "assets/midi/Take_Time_to_Be_Holy-Holiness.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Take time to be holy,\nSpeak oft with thy Lord;\nAbide in Him always,\nAnd feed on His Word.\nMake friends of God’s children,\nHelp those who are weak,\nForgetting in nothing\nHis blessing to seek.",
+      "2. Take time to be holy,\nThe world rushes on;\nSpend much time in secret,\nWith Jesus alone.\nBy looking to Jesus,\nLike Him thou shalt be;\nThy friends in thy conduct\nHis likeness shall see.",
+      "3. Take time to be holy,\nLet Him be thy guide;\nAnd run not before Him,\nWhatever betide.\nIn joy or in sorrow,\nStill follow the Lord,\nAnd, looking to Jesus,\nStill trust in His Word.",
+      "4. Take time to be holy,\nBe calm in thy soul,\nEach thought and each motive\nBeneath His control.\nThus led by His Spirit\nTo fountains of love,\nThou soon shalt be fitted\nFor service above."
+    ],
+    "credits": "Words: William D. Longstaff, 1882. Music: 'HOLINESS' George C. Stebbins, 1890. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/t/a/k/e/taketime.htm\r). copyright: public domain."
   },
   {
     "id": 747,
@@ -4282,6 +5485,44 @@
     "midi_url": "assets/midi/psalm_024_arlington.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 24, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'ARLINGTON' (CM), Thomas Arne (1710-1778). Music and score from the svrbc psalter's tune library (Cyber Hymnal NWC score (hymntime.com) - Source: The Hymnbook (Richmond, Virginia: Presbyterian Church in the United States, 1955), # 69.)."
+  },
+  {
+    "id": 791,
+    "title": "The Head That Once Was Crowned",
+    "tune": "St. Magnus",
+    "Author": "Thomas Kelly",
+    "Composer": "Jeremiah Clarke",
+    "midi_url": "assets/midi/The_Head_That_Once_Was_Crowned-St_Magnus.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. The head that once was crowned with thorns\nIs crowned with glory now;\nA royal diadem adorns\nThe mighty victor’s brow.",
+      "2. The highest place that Heav’n affords\nBelongs to Him by right;\nThe King of kings and Lord of lords,\nAnd Heaven’s eternal Light.",
+      "3. The joy of all who dwell above,\nThe joy of all below,\nTo whom He manifests His love,\nAnd grants His name to know.",
+      "4. To them the cross with all its shame,\nWith all its grace, is giv’n;\nTheir name an everlasting name,\nTheir joy the joy of Heav’n.",
+      "5. They suffer with their Lord below;\nThey reign with Him above;\nTheir profit and their joy to know\nThe mystery of His love.",
+      "6. The cross He bore is life and health,\nThough shame and death to Him,\nHis people’s hope, His people’s wealth,\nTheir everlasting theme."
+    ],
+    "credits": "Words: Thomas Kelly, Hymns on Various Passages of Scripture, fifth edition (Dublin, Ireland: 1820). Music: 'ST. MAGNUS' Jeremiah Clarke, 1707. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/h/t/h/a/hthatwoc.htm\r). copyright: public domain.",
+    "meter": "8.6.8.6"
+  },
+  {
+    "id": 792,
+    "title": "The King of Love My Shepherd Is",
+    "tune": "St. Columba",
+    "Author": "Henry W. Baker",
+    "Composer": "",
+    "midi_url": "assets/midi/The_King_of_Love_My_Shepherd_Is-St_Columba.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. The King of love my Shepherd is,\nWhose goodness faileth never,\nI nothing lack if I am His\nAnd He is mine forever.",
+      "2. Where streams of living water flow\nMy ransomed soul He leadeth,\nAnd where the verdant pastures grow,\nWith food celestial feedeth.",
+      "3. Perverse and foolish oft I strayed,\nBut yet in love He sought me,\nAnd on His shoulder gently laid,\nAnd home, rejoicing, brought me.",
+      "4. In death’s dark vale I fear no ill\nWith Thee, dear Lord, beside me;\nThy rod and staff my comfort still,\nThy cross before to guide me.",
+      "5. Thou spread’st a table in my sight;\nThy unction grace bestoweth;\nAnd O what transport of delight\nFrom Thy pure chalice floweth!",
+      "6. And so through all the length of days\nThy goodness faileth never;\nGood Shepherd, may I sing Thy praise\nWithin Thy house forever."
+    ],
+    "credits": "Words: Henry W. Baker, in Hymns Ancient and Modern (London: 1868). Music: 'ST. COLUMBA'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/k/i/n/g/kinglove.htm\r). copyright: public domain.",
+    "meter": "8.7.8.7"
   },
   {
     "id": 466,
@@ -4381,6 +5622,20 @@
     "credits": "Words: Psalm 36, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'CRIMOND' (CM), Jessie Seymour Irvine, 1872; harm. David Grant. Music and score from the svrbc psalter's tune library (Cyber Hymnal NWC score (hymntime.com) - Source: The Hymnbook (Richmond, Virginia: Presbyterian Church in the United States, 1955), # 104.)."
   },
   {
+    "id": 829,
+    "title": "There Is a Balm in Gilead",
+    "tune": "There Is a Balm in Gilead",
+    "Author": "",
+    "Composer": "",
+    "midi_url": "assets/midi/There_Is_a_Balm_in_Gilead-There_Is_a_Balm_in_Gilead.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Some times I feel discouraged,\nAnd think my work’s in vain,\nBut then the Holy Spirit\nRevives my soul again.\nThere is a balm in Gilead\nTo make the wounded whole;\nThere is a balm in Gilead\nTo heal the sin sick soul.",
+      "2. If you can’t preach like Peter,\nIf you can’t pray like Paul,\nJust tell the love of Jesus,\nAnd say He died for all.\nThere is a balm in Gilead\nTo make the wounded whole;\nThere is a balm in Gilead\nTo heal the sin sick soul."
+    ],
+    "credits": "Words: African-American spiritual. Music: 'THERE IS A BALM IN GILEAD'. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/t/i/s/a/tisabalm.htm). copyright: public domain."
+  },
+  {
     "id": 444,
     "psalm_number": 125,
     "title": "They in the Lord That Firmly Trust (Psalm 125)",
@@ -4398,6 +5653,24 @@
     "midi_url": "assets/midi/psalm_125_st_agnes.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 125, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'ST. AGNES' (CM), Setting: \"Hymnal and Canticles of the Protestant Episcopal Church\", 1875.. Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (Lamp of Our Feet))."
+  },
+  {
+    "id": 793,
+    "title": "Thou Didst Leave Thy Throne",
+    "tune": "Margaret",
+    "Author": "Emily E. Elliott",
+    "Composer": "Timothy R. Matthews",
+    "midi_url": "assets/midi/Thou_Didst_Leave_Thy_Throne-Margaret.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Thou didst leave Thy throne\nAnd Thy kingly crown,\nWhen Thou camest to earth for me;\nBut in Bethlehem’s home\nWas there found no room\nFor Thy holy nativity.\nO come to my heart, Lord Jesus,\nThere is room in my heart for Thee.",
+      "2. Heaven’s arches rang\nWhen the angels sang,\nProclaiming Thy royal degree;\nBut of lowly birth didst\nThou come to earth,\nAnd in great humility.\nO come to my heart, Lord Jesus,\nThere is room in my heart for Thee.",
+      "3. The foxes found rest,\nAnd the birds their nest\nIn the shade of the forest tree;\nBut Thy couch was the sod,\nO Thou Son of God,\nIn the deserts of Galilee.\nO come to my heart, Lord Jesus,\nThere is room in my heart for Thee.",
+      "4. Thou camest, O Lord,\nWith the living Word,\nThat should set Thy people free;\nBut with mocking scorn\nAnd with crown of thorn,\nThey bore Thee to Calvary.\nO come to my heart, Lord Jesus,\nThere is room in my heart for Thee.",
+      "5. When the heavens shall ring,\nAnd the angels sing,\nAt Thy coming to victory,\nLet Thy voice call me home,\nSaying Yet there is room,\nThere is room at My side for thee.\nMy heart shall rejoice, Lord Jesus,\nWhen Thou comest\nAnd callest for me."
+    ],
+    "credits": "Words: Emily E. Elliott, 1864. Music: 'MARGARET' Timothy R. Matthews, 1876. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/t/h/o/u/d/thoudltt.htm\r). copyright: public domain.",
+    "meter": "5.5.8.6.5.8.8.8"
   },
   {
     "id": 92,
@@ -11620,6 +12893,22 @@
     "credits": "Words: v.1 ancient German.  verses 2-4 Martin Luther, 1524.  Translation composite. Music: 'Nun Bitten wir den Heiligen Geist' ancient German found in Walter's Geistliche Gesangbüchlein, 1524. Setting: \"Evangelical Lutheran Hymn-Book\", 1931. copyright: public domain.  This score is a part of the Open Hymnal Project, 2009 Revision."
   },
   {
+    "id": 822,
+    "title": "We Plow the Fields",
+    "tune": "Wir pflügen",
+    "Author": "Matthias Claudius",
+    "Composer": "Johann A. P. Schulz",
+    "midi_url": "assets/midi/We_Plow_the_Fields-Wir_pflugen.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. We plow the fields, and scatter\nThe good seed on the land,\nBut it is fed and watered\nBy God’s almighty hand;\nHe sends the snow in winter,\nThe warmth to swell the grain,\nThe breezes and the sunshine,\nAnd soft refreshing rain.\nAll good gifts around us\nAre sent from Heaven above,\nThen thank the Lord, O thank the Lord\nFor all His love.",
+      "2. He only is the Maker\nOf all things near and far;\nHe paints the wayside flower,\nHe lights the evening star;\nThe winds and waves obey Him,\nBy Him the birds are fed;\nMuch more to us, His children,\nHe gives our daily bread.\nAll good gifts around us\nAre sent from Heaven above,\nThen thank the Lord, O thank the Lord\nFor all His love.",
+      "3. We thank Thee, then, O Father,\nFor all things bright and good,\nThe seed time and the harvest,\nOur life, our health, and food;\nNo gifts have we to offer,\nFor all Thy love imparts,\nBut that which Thou desirest,\nOur humble, thankful hearts.\nAll good gifts around us\nAre sent from Heaven above,\nThen thank the Lord, O thank the Lord\nFor all His love."
+    ],
+    "credits": "Words: Matthias Claudius, Paul Erdmann’s Fest, 1782 (Wir pflügen und wir streuen). Music: 'WIR PFLÜGEN' Johann A. P. Schulz, 1800. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/w/e/p/l/weplowtf.htm\r). copyright: public domain.",
+    "meter": "7.6.7.6.7.6.7.6.6.7.8.4"
+  },
+  {
     "id": 522,
     "title": "We Praise You, O God, Our Redeemer, Creator",
     "tune": "KREMSER",
@@ -11651,6 +12940,24 @@
     "version": 2,
     "meter": "12.11.12.11",
     "music_source": "the Trinity Hymnal (1990), no. 97"
+  },
+  {
+    "id": 828,
+    "title": "We Three Kings",
+    "tune": "We Three Kings",
+    "Author": "John H. Hopkins, Jr.",
+    "Composer": "John H. Hopkins, Jr.",
+    "midi_url": "assets/midi/We_Three_Kings-We_Three_Kings.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. We three kings of Orient are;\nBearing gifts we traverse afar,\nField and fountain, moor and mountain,\nFollowing yonder star.\nO star of wonder, star of light,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light.",
+      "2. Born a king on Bethlehem’s plain\nGold I bring to crown Him again,\nKing forever, ceasing never,\nOver us all to reign.\nO star of wonder, star of light,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light.",
+      "3. Frankincense to offer have I;\nIncense owns a deity nigh;\nPrayer and praising, voices raising,\nWorshiping God on high.\nO star of wonder, star of light,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light.",
+      "4. Myrrh is mine, its bitter perfume\nBreathes a life of gathering gloom;\nSorrowing, sighing, bleeding, dying,\nSealed in the stone cold tomb.\nO star of wonder, star of light,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light.",
+      "5. Glorious now behold Him arise;\nKing and God and sacrifice;\nAlleluia, Alleluia,\nSounds through the earth and skies.\nO star of wonder, star of light,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light."
+    ],
+    "credits": "Words: John H. Hopkins, Jr., 1857. Music: 'WE THREE KINGS' John H. Hopkins, Jr., 1857. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/w/e/t/k/we3kings.htm). copyright: public domain.",
+    "meter": "8.8.8.6.8.7.8.7"
   },
   {
     "id": 323,
@@ -11921,6 +13228,34 @@
     "credits": "Words: Psalm 114, The Scottish Psalter, 1650 (public domain), as kept by the svrbc psalter (psalter.svrbc.org). Tune: 'AZMON' (CM), . Music and score from the svrbc psalter's tune library (Open Hymnal Project, 2014.06 (O For A Thousand Tongues))."
   },
   {
+    "id": 794,
+    "title": "When Morning Gilds the Skies",
+    "tune": "Laudes Domini",
+    "Author": "Edward Caswall",
+    "Composer": "Joseph Barnby",
+    "midi_url": "assets/midi/When_Morning_Gilds_the_Skies-Laudes_Domini.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. When morning gilds the skies\nMy heart awaking cries:\nMay Jesus Christ be praised!\nAlike at work and prayer,\nTo Jesus I repair:\nMay Jesus Christ be praised!",
+      "2. When you begin the day,\nO never fail to say,\nMay Jesus Christ be praised!\nAnd at your work rejoice,\nTo sing with heart and voice,\nMay Jesus Christ be praised!",
+      "3. Whene’er the sweet church bell\nPeals over hill and dell,\nMay Jesus Christ be praised!\nO hark to what it sings,\nAs joyously it rings,\nMay Jesus Christ be praised!",
+      "4. My tongue shall never tire\nOf chanting with the choir,\nMay Jesus Christ be praised!\nThis song of sacred joy,\nIt never seems to cloy,\nMay Jesus Christ be praised!",
+      "5. Does sadness fill my mind?\nA solace here I find,\nMay Jesus Christ be praised!\nOr fades my earthly bliss?\nMy comfort still is this,\nMay Jesus Christ be praised!",
+      "6. To God, the Word, on high,\nThe host of angels cry,\nMay Jesus Christ be praised!\nLet mortals, too, upraise\nTheir voice in hymns of praise,\nMay Jesus Christ be praised!",
+      "7. Be this at meals your grace,\nIn every time and place;\nMay Jesus Christ be praised!\nBe this, when day is past,\nOf all your thoughts the last\nMay Jesus Christ be praised!",
+      "8. When mirth for music longs,\nThis is my song of songs:\nMay Jesus Christ be praised!\nWhen evening shadows fall,\nThis rings my curfew call,\nMay Jesus Christ be praised!",
+      "9. When sleep her balm denies,\nMy silent spirit sighs,\nMay Jesus Christ be praised!\nWhen evil thoughts molest,\nWith this I shield my breast,\nMay Jesus Christ be praised!",
+      "10. The night becomes as day\nWhen from the heart we say:\nMay Jesus Christ be praised!\nThe powers of darkness fear\nWhen this sweet chant they hear:\nMay Jesus Christ be praised!",
+      "11. No lovelier antiphon\nIn all high Heav’n is known\nThan, Jesus Christ be praised!\nThere to th’eternal Word\nThe eternal psalm is heard:\nMay Jesus Christ be praised!",
+      "12. Let all the earth around\nRing joyous with the sound:\nMay Jesus Christ be praised!\nIn Heaven’s eternal bliss\nThe loveliest strain is this:\nMay Jesus Christ be praised!",
+      "13. Sing, suns and stars of space,\nSing, ye that see His face,\nSing, Jesus Christ be praised!\nGod’s whole creation o’er,\nFor aye and evermore\nShall Jesus Christ be praised!",
+      "14. In Heav’n’s eternal bliss\nThe loveliest strain is this,\nMay Jesus Christ be praised!\nLet earth, and sea and sky\nFrom depth to height reply,\nMay Jesus Christ be praised!",
+      "15. Be this, while life is mine,\nMy canticle divine:\nMay Jesus Christ be praised!\nSing this eternal song\nThrough all the ages long:\nMay Jesus Christ be praised!"
+    ],
+    "credits": "Words: From the Katholisches Gesangbuch (Würzburg, Germany: circa 1744) (Beim frühen Morgenlicht). Music: 'LAUDES DOMINI' Joseph Barnby, 1868. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/w/h/e/n/m/whenmgts.htm\r). copyright: public domain.",
+    "meter": "6.6.6.6.6.6"
+  },
+  {
     "id": 331,
     "title": "When The Roll Is Called Up Yonder",
     "tune": "When The Roll Is Called Up Yonder",
@@ -12018,6 +13353,22 @@
       "5. These pleas, presented at Thy throne,\nHave brought ten thousand blessings down\nOn guilty lands in helpless woe;\nLet them prevail and help us, too."
     ],
     "credits": "Words: Samuel Davies, 1769. Music: 'Federal Street' Henry K. Oliver, 1832. Setting: \"The Evangelical Lutheran Hymnal\" (Ohio Synod), 1908. copyright: public domain.  This score is a part of the Open Hymnal Project, 2010 Revision."
+  },
+  {
+    "id": 814,
+    "title": "While Shepherds Watched Their Flocks (Fisher)",
+    "tune": "While Shepherds Watched Their Flocks (Fisher)",
+    "Author": "Joseph C. Fisher",
+    "Composer": "H. R. Jeffrey",
+    "midi_url": "assets/midi/While_Shepherds_Watched_Their_Flocks-While_Shepherds_Watched_Their_Flocks_Fisher.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. While shepherds watched their flocks by night,\nFrom dangers that surround;\nThe angel of the Lord shone bright,\nWith glory all around.\nAll glory to God! the angels sing,\nPeace on earth, good will to men;\nGlad tidings of great joy they bring,\nAll hail the star of Bethlehem!",
+      "2. The shepherds they were sore afraid,\nAnd troubled in their mind;\nI bring, said he, in white arrayed,\nGreat joy to all mankind.\nAll glory to God! the angels sing,\nPeace on earth, good will to men;\nGlad tidings of great joy they bring,\nAll hail the star of Bethlehem!",
+      "3. To you in Bethlehem this day\nIs born of royal line,\nA Savior, who is Christ, the Lord,\nAnd this shall be a sign.\nAll glory to God! the angels sing,\nPeace on earth, good will to men;\nGlad tidings of great joy they bring,\nAll hail the star of Bethlehem!",
+      "4. The shepherds glorified their God,\nFor what they saw and heard;\nGood will to all, the angels sang,\nWho love and keep His word.\nAll glory to God! the angels sing,\nPeace on earth, good will to men;\nGlad tidings of great joy they bring,\nAll hail the star of Bethlehem!"
+    ],
+    "credits": "Words: Joseph C. Fisher, Songs of Victory (Grand Junction, Michigan: 1885), number 57. Music: 'WHILE SHEPHERDS WATCHED THEIR FLOCKS (FISHER)' H. R. Jeffrey. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/w/h/i/l/whileswf.htm\r). copyright: public domain."
   },
   {
     "id": 334,
@@ -12294,6 +13645,24 @@
     "midi_url": "http://www.hymntime.com/tch/mid/a/n/n/e/annetta.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 33, The Psalter, 1912 (public domain). Tune: 'ANNETTA' (8.8.6.8.8.6 (Particular Meter))."
+  },
+  {
+    "id": 823,
+    "title": "Ye Servants of God",
+    "tune": "Lyons",
+    "Author": "Charles Wesley",
+    "Composer": "Johann M. Haydn",
+    "midi_url": "assets/midi/Ye_Servants_of_God-Lyons.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Ye servants of God, your master proclaim,\nAnd publish abroad His wonderful name;\nThe name all victorious of Jesus extol,\nHis kingdom is glorious and rules over all.",
+      "2. The waves of the sea have lifted their voice,\nSore troubled that we in Jesus rejoice;\nThe floods they are roaring, but Jesus is here;\nWhile we are adoring, He always is near.",
+      "3. Men, devils engage, the billows arise,\nAnd horribly rage, and threaten the skies:\nTheir fury shall never our steadfastness shock,\nThe weakest believer is built on a rock.",
+      "4. God ruleth on high, almighty to save,\nAnd still He is nigh, His presence we have;\nThe great congregation His triumph shall sing,\nAscribing salvation to Jesus our king.",
+      "5. Salvation to God, who sits on the throne,\nLet all cry aloud and honor the Son!\nThe praises of Jesus the angels proclaim,\nFall down on their faces and worship the Lamb.",
+      "6. Then let us adore, and give Him His right,\nAll glory and power, and wisdom and might;\nAll honor and blessing, with angels above,\nAnd thanks never ceasing, and infinite love."
+    ],
+    "credits": "Words: Charles Wesley, Hymns for Times of Trouble and Persecution (London: Strahan, 1744), page 43, alt. Music: 'LYONS' Johann M. Haydn, 1737. Text and tune as given in the Cyber Hymnal (www.hymntime.com/tch/htm/y/s/e/r/yservofg.htm\r). copyright: public domain."
   },
   {
     "id": 468,

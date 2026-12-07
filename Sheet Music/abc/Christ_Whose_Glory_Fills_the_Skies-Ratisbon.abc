@@ -1,0 +1,24 @@
+% Source: Cyber Hymnal Ratisbon.nwc
+X:1
+T:Ratisbon
+M:4/4
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] A2 A2 B2 c2 | d2 d2 c4 | B2 d2 A2 F2 | G2 E2 D4 |
+[V:A] D2 D2 D2 G2 | F2 F2 E4 | D2 F2 E2 D2 | D2 C2 D4 |
+[V:T] F,2 A,2 G,2 G,2 | A,2 A,2 A,4 | F,2 F,2 A,2 A,2 | B,2 A,2 F,4 |
+[V:B] D,2 F,2 G,2 E,2 | D,2 D,2 A,,4 | B,,2 B,,2 C,2 D,2 | G,,2 A,,2 D,4 |
+[V:S] F2 F2 E2 F2 | G2 G2 F4 | F2 B2 ^A2 B2 | c2 c2 B4 |
+[V:A] D2 D2 C2 D2 | D2 E2 D4 | D2 F2 (F E) D2 | G2 F2 D4 |
+[V:T] A,2 A,2 A,2 A,2 | B,2 A,2 A,4 | A,2 D2 C2 B,2 | B,2 ^A,2 B,4 |
+[V:B] D,2 D,2 A,,2 D,2 | B,,2 C,2 D,4 | D,2 B,,2 F,2 G,2 | E,2 F,2 B,,4 |
+[V:S] d2 B2 A2 F2 | G2 G2 F4 | B2 B2 A2 F2 | E2 E2 D4 |]
+[V:A] D2 D2 C2 D2 | D2 (E D) C4 | F2 D2 E2 D2 | D2 C2 D4 |]
+[V:T] B,2 G,2 E,2 B,2 | B,2 (C B,) ^A,4 | B,2 F,2 A,2 A,2 | B,2 A,2 F,4 |]
+[V:B] G,,2 G,,2 A,,2 B,,2 | E,2 E,2 F,4 | D,2 B,,2 C,2 D,2 | G,,2 A,,2 D,4 |]

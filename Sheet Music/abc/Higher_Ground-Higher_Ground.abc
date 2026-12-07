@@ -1,0 +1,32 @@
+% Source: Cyber Hymnal HigherGround.nwc
+X:1
+T:Higher Ground
+M:3/4
+L:1/8
+Q:1/4=93
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D D G | B3 B A G | E3 A G E | D3 G B G |
+[V:A] B, B, B, | D3 D D D | C3 E E C | B,3 B, D D |
+[V:T] G, G, G, | G,3 G, F, G, | G,3 G, G, G, | G,3 G, G, G, |
+[V:B] G,, G,, G,, | G,,3 G,, A,, B,, | C,3 C, C, C, | G,,3 G,, G,, B,, |
+[V:S] A3 D D G | B3 B A G | E3 A G E | D G B2 A2 |
+[V:A] D3 C B, B, | D3 D D D | C3 E E C | B, B, D2 C2 |
+[V:T] F,3 F, G, G, | G,3 G, F, G, | G,3 G, G, G, | G, G, G,2 F,2 |
+[V:B] D,3 D, G,, G,, | G,,3 G,, A,, B,, | C,3 C, C, C, | D, D, D,2 D,2 |
+[V:S] G3 | D G B d3 d c B | c3 D F A | c3 c B A |
+[V:A] B,3 | B, B, D D3 D D D | D3 D D F | A3 A G F |
+[V:T] G,3 | G, G, G, B,3 B, A, G, | A,3 F, A, D | D3 D D D |
+[V:B] G,,3 | G, G, G, G,3 G, G, G, | D,3 D, D, D, | D,3 D, D, D, |
+[V:S] B3 d d B | G3 B A G | E3 A G E | D G B2 A2 |
+[V:A] G3 D D D | D3 D D D | C3 E E C | B, B, D2 C2 |
+[V:T] D3 B, B, D | B,3 G, F, G, | G,3 G, G, G, | G, G, G,2 F,2 |
+[V:B] G,3 G, G, G, | G,3 G,, A,, B,, | C,3 C, C, C, | D, D, D,2 D,2 |
+[V:S] G3 |]
+[V:A] B,3 |]
+[V:T] D,3 |]
+[V:B] G,,3 |]

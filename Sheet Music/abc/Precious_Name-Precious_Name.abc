@@ -1,0 +1,32 @@
+% Source: Cyber Hymnal PreciousName.nwc
+X:1
+T:Precious Name
+M:4/4
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] E2 A2 c3/2 B1/2 A3/2 B1/2 | A4 E4 | F2 A2 G3/2 F1/2 A3/2 F1/2 | E6 z |
+[V:A] C2 C2 E3/2 D1/2 C3/2 D1/2 | C4 C4 | D2 F2 E3/2 D1/2 F3/2 D1/2 | C6 z |
+[V:T] A,2 A,2 A,3/2 A,1/2 A,3/2 A,1/2 | A,4 A,4 | A,2 A,2 A,3/2 A,1/2 A,3/2 A,1/2 | A,6 z |
+[V:B] A,,2 A,,2 A,,3/2 A,,1/2 A,,3/2 A,,1/2 | A,,4 A,,4 | D,2 D,2 D,3/2 D,1/2 D,3/2 D,1/2 | A,,6 z |
+[V:S] E2 B2 A3/2 G1/2 A3/2 B1/2 | c4 A4 | B2 E2 c3/2 B1/2 A3/2 G1/2 | A6 |
+[V:A] E2 E2 E3/2 E1/2 E3/2 E1/2 | E4 E4 | E2 E2 E3/2 E1/2 E3/2 D1/2 | C6 |
+[V:T] G,2 D2 C3/2 B,1/2 C3/2 G,1/2 | A,4 C4 | D2 G,2 A,3/2 D1/2 C3/2 B,1/2 | A,6 |
+[V:B] E,2 E,2 E,3/2 E,1/2 E,3/2 E,1/2 | A,,4 A,,4 | E,2 E,2 E,3/2 E,1/2 E,3/2 E,1/2 | A,,6 |
+[V:S] A3/2 G1/2 | F6 A3/2 F1/2 | E6 A3/2 B1/2 | c2 E2 A2 c2 |
+[V:A] C3/2 E1/2 | D6 F3/2 D1/2 | C6 E3/2 E1/2 | E2 C2 E2 A2 |
+[V:T] z2 | z2 A,3/2 A,1/2 A,2 z2 | z2 A,3/2 A,1/2 A,2 A,3/2 G,1/2 | A,2 A,2 C2 E2 |
+[V:B] z2 | z2 D,3/2 D,1/2 D,2 z2 | z2 A,,3/2 A,,1/2 A,,2 C,3/2 E,1/2 | A,2 A,2 A,2 A,,2 |
+[V:S] B6 c3/2 B1/2 | A6 A3/2 G1/2 | (F4 A2) A3/2 B1/2 | c2 E2 c2 B2 |
+[V:A] G6 E3/2 D1/2 | C6 C3/2 E1/2 | (D4 F2) F3/2 _F1/2 | E2 E2 E2 D2 |
+[V:T] E6 z2 | z2 A,3/2 A,1/2 A,2 A,3/2 A,1/2 | A,2 A,2 A,2 A,3/2 A,1/2 | A,2 C2 A,2 G,2 |
+[V:B] E,6 z2 | z2 A,,3/2 A,,1/2 A,,2 A,,3/2 C,1/2 | D,2 D,2 D,2 D,3/2 D,1/2 | E,2 E,2 E,2 E,2 |
+[V:S] A8 |]
+[V:A] C8 |]
+[V:T] A,8 |]
+[V:B] A,,8 |]

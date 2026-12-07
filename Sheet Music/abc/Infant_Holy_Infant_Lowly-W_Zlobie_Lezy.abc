@@ -1,0 +1,28 @@
+% Source: Cyber Hymnal WZlobieLezy.nwc
+X:1
+T:W Zlobie Lezy
+M:3/4
+L:1/8
+Q:1/4=105
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D D | G2 G2 F G | A2 A2 B c | d2 c2 B A |
+[V:A] B, C | D2 D2 D E | F2 F2 G G | D2 E2 F F |
+[V:T] G, F, | (G, A,) B,2 D,2 | D2 D2 D C | B,,2 C,2 D C |
+[V:B] G,, A,, | (B,, A,,) G,2 D,2 | D2 D2 G, E, | B,,2 C,2 D,2 |
+[V:S] G4 D D | G2 G2 F G | A2 A2 B c | d2 c2 B A |
+[V:A] D4 D D | D2 D2 D E | F2 F2 G G | D2 E2 D C |
+[V:T] (C2 B,2) D, D, | B,2 B,2 D,2 | D2 D2 D C | B,,2 C,2 D,2 |
+[V:B] G,4 D, D, | G,2 G,2 D,2 | D2 D2 G, E, | B,,2 C,2 D,2 |
+[V:S] G4 G F | E2 E2 A G | F2 F2 B A | G2 G2 c B |
+[V:A] D4 D2 | C2 C2 C2 | D2 D2 D2 | E2 E2 E2 |
+[V:T] B,4 G,2 | G,2 G,2 A,2 | A,2 A,2 B,2 | B,2 B,2 A,2 |
+[V:B] G,4 B,,2 | C,2 C,2 A,,2 | D,2 D,2 B,,2 | E,2 E,2 A,,2 |
+[V:S] A2 A2 B c | d2 c2 B A | G4 |]
+[V:A] F2 F2 E E | D2 E2 D C | D4 |]
+[V:T] A,2 A,2 G, G, | B,,2 C,2 D,2 | B,4 |]
+[V:B] D,2 D,2 E, C, | B,,2 C,2 D,2 | G,,4 |]

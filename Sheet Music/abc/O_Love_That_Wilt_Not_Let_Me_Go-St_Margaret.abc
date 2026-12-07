@@ -1,0 +1,24 @@
+% Source: Cyber Hymnal StMargaret(Peace).nwc
+X:1
+T:St. Margaret (Peace)
+M:4/4
+L:1/8
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] E2 | E3 E E F G A | (A4 G2) G2 | G3 G G A B c |
+[V:A] C2 | E3 E E E =D =D | E6 E2 | E3 E E E G A |
+[V:T] A,2 | C3 C C C A, A, | (C4 B,2) B,2 | D3 D D E E E |
+[V:B] A,,2 | A,3 A, A, A, F, F, | E,6 E,2 | D3 D D C B, A, |
+[V:S] (e4 d2) d2 | c3 c c B A G | (B4 A2) A2 A3 A A A G F | E3 F G2 A2 |
+[V:A] B6 E2 | E3 E =E =E =E =E | F6 C2 =D3 =D =D =D =D =D | E3 E E2 E2 |
+[V:T] E6 B,2 | C3 C C C C C | C6 A,2 F,3 F, F, F, G, A, | C3 A, B,2 C2 |
+[V:B] G,6 G,2 | A,3 A, G, G, C, C, | F,6 F,2 B,,3 B,, B,, B,, B,, B,, | E,3 E, E,2 E,2 |
+[V:S] c4 G2 | A6 |]
+[V:A] A4 G2 | A6 |]
+[V:T] E4 D2 | C6 |]
+[V:B] E,4 E,2 | A,,6 |]

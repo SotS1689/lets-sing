@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (Lead_Me_to_Calvary-Lead_Me_To_Calvary.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:LEAD ME TO CALVARY
+C:William J. Kirkpatrick
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] G G3/4 F1/4 E E | A A G2 | G F3/4 E1/4 B G | F4 | G G3/4 F1/4 E E | c c B2 | E E3/4 F1/4 G F | E4 | F F3/4 G1/4 A c | B3/2 A/ G2 | F F3/4 G1/4 A c | B3/2 A/ G2 | e e3/4 e1/4 d d | c c B2 | E E3/4 F1/4 G F | E4 |]
+[V:A] E E3/4 D1/4 E E | E E E2 | E D3/4 E1/4 E E | D4 | E E3/4 D1/4 E E | E E E2 | E E3/4 E1/4 E D | E4 | D D3/4 E1/4 F A | G3/2 F/ E2 | D D3/4 D1/4 D A | G3/2 F/ E2 | G G3/4 G1/4 F F | E _G =G2 | E E3/4 E1/4 E D | E4 |]
+[V:T] B, B,3/4 A,1/4 G, G, | C C B,2 | B, A,3/4 G,1/4 B, B, | B,, B, B,2 | B, B,3/4 B,1/4 B, G, | A, A, G,2 | B, B,3/4 C1/4 B, A, | G,4 | B, B,3/4 B,1/4 B, B, | B,3/2 B,/ B,2 | B, B,3/4 B,1/4 B, D | E3/2 B,/ B,2 | C C3/4 C1/4 =B, B, | C E E2 | B, B,3/4 C1/4 B, A, | G,4 |]
+[V:B] E, E,3/4 E,1/4 E, E, | A,, A,, E,2 | E, E,3/4 E,1/4 G, E, | B,, G, F,2 | E, E,3/4 F,1/4 G, E, | A,, A,, E,2 | G, G,3/4 A,1/4 B, B,, | E,4 | B,, B,,3/4 B,,1/4 B,, B,, | E,3/2 E,/ E,2 | B,, A,3/4 G,1/4 F, B,, | E,3/2 E,/ E,2 | C, C,3/4 C,1/4 G, G, | A, A, E,2 | G, G,3/4 A,1/4 B, B,, | E,4 |]

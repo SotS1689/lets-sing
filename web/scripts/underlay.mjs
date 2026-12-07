@@ -242,6 +242,33 @@ function meterOf(verses, dict) {
     return Array.from({ length: lineCount }, (_, i) => mode(wants.map((w) => w[i])));
 }
 
+/** The meter with a line or few one syllable shorter or longer, so it holds the
+ *  tune's `total` notes: for a line most verses sing another way than their words
+ *  are first split, as a refrain's "Are sent from heav'n above" in every verse.
+ *  Only when nearly every verse then fits (else a slur is more likely missing);
+ *  null when none does. */
+function elidedMeter(meter, total, verses, dict) {
+    const diff = total - meter.reduce((a, b) => a + b, 0);
+    if (!diff || Math.abs(diff) > 3) return null;
+    const all = verses.map(verseLines).filter((l) => l.length === meter.length);
+    const fits = (m) => all.filter((lines) => lines.every((line, i) => fitLine(line, m[i], dict))).length;
+    let best = null, bestFit = 0;
+    const pick = (from, left, m) => {
+        if (!left) {
+            const f = fits(m);
+            if (f > bestFit) { best = m; bestFit = f; }
+            return;
+        }
+        for (let i = from; i < m.length; i++) {
+            const next = [...m];
+            next[i] += Math.sign(diff);
+            if (next[i] > 0) pick(i + 1, left - 1, next);
+        }
+    };
+    pick(0, Math.abs(diff), meter);
+    return all.length && bestFit >= Math.max(2, Math.ceil(0.75 * all.length)) ? best : null;
+}
+
 /** Ways to share `total` syllables among a verse's lines when the score doesn't
  *  say: as its words are first split, else as the hymn's meter has them. Only
  *  whole lines, never a syllable moved across a line. */
@@ -306,8 +333,8 @@ export function fillVerses(abc, verses, dict) {
         // on, and each line of the tune as long as most verses' lines want
         const slots = notes.map((n) => !n.carried);
         const total = slots.filter(Boolean).length;
-        const perLine = meter;
-        if (perLine.reduce((a, b) => a + b, 0) !== total) return { abc, added: [], missed: verses.map((_, v) => v + 1) };
+        const perLine = meter.reduce((a, b) => a + b, 0) === total ? meter : elidedMeter(meter, total, verses, dict);
+        if (!perLine) return { abc, added: [], missed: verses.map((_, v) => v + 1) };
         patterns.push({ perLine, slots });
     }
 
