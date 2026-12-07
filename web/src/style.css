@@ -326,7 +326,6 @@ main {
 .hymn-title-row h2 { flex: 1; }
 .hymn-title-row .star-btn { margin: -6px -8px 0 0; }
 .hymn-title-row .list-pick .star-btn { margin-left: 4px; }
-.embed .hymn-head .list-pick { display: none; }
 
 /* The singer's own lists: one chip each under "My lists", and the menu beside a hymn's title */
 .list-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 4px 0; }
@@ -679,9 +678,9 @@ input[type="range"] { width: 100%; margin: 0; accent-color: var(--primary); }
 }
 
 /* Shown inside another app's page (?embed, see main.js), in a frame the height
-   of the screen: no top bar, so the controls stick to the top of the frame, and
-   no favorites star (they'd be kept apart from the app's own) */
-.embed .topbar, .embed .hymn-head [data-fav] { display: none; }
+   of the screen: no top bar, so the controls stick to the top of the frame. The
+   hymn's own buttons (tune, version, verses, favorite, lists) are all there */
+.embed .topbar { display: none; }
 .embed .controls { top: 8px; }
 .embed main { padding-bottom: 16px; }
 

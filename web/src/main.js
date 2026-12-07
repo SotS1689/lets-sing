@@ -1584,7 +1584,7 @@ async function showHymn(id) {
     // hymn's verses one pass each, so a pass can be cut out (src/verses.js)
     const perPass = hymn.versesPerPass ?? 1;
     const passCount = Math.ceil((hymn.verses?.length ?? 0) / perPass);
-    const canPickVerses = !EMBED && !!hymn.score && !!hymn.midi && !!hymn.scoreVerses && passCount > 1;
+    const canPickVerses = !!hymn.score && !!hymn.midi && !!hymn.scoreVerses && passCount > 1;
     /** The passes picked to sing, or null for all of them. */
     const pickedPasses = () => {
         const verses = canPickVerses && chosenVerses(hymn);
@@ -1600,12 +1600,12 @@ async function showHymn(id) {
                 ${starButton(hymn)}
                 ${listButton(hymn)}
             </div>
-            ${tunes.length > 1 && !EMBED ? `<div class="tune-pick" role="group" aria-label="Tune">
+            ${tunes.length > 1 ? `<div class="tune-pick" role="group" aria-label="Tune">
                 <span class="tune-pick-label">Tune</span>
                 ${tunes.map((t) => `<button type="button" data-tune="${tuneTarget(t)}"
                     aria-pressed="${versionsOf(t).includes(hymn.id)}" title="Sing it to ${esc(t.tune || "this tune")}">${esc(t.tune || `Tune ${t.id}`)}</button>`).join("")}
             </div>` : hymn.tune ? `<p class="tune">${esc(hymn.tune)}</p>` : ""}
-            ${hymn.versions && !EMBED ? `<div class="tune-pick" role="group" aria-label="Version of ${esc(hymn.tune || "the tune")}">
+            ${hymn.versions ? `<div class="tune-pick" role="group" aria-label="Version of ${esc(hymn.tune || "the tune")}">
                 <span class="tune-pick-label">Version</span>
                 ${versionsOf(hymn).map((id) => byId.get(id)).filter(Boolean).map((t, i) => `<button type="button" data-tune="${t.id}"
                     aria-pressed="${t.id === hymn.id}" title="${esc(versionSource(t))}">v. ${i + 1}</button>`).join("")}

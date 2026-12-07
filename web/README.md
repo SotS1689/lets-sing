@@ -35,7 +35,7 @@ MIDI files, then build.
   localStorage; the `tunes` field in Firestore when signed in). Favorites and
   lists keep the tune a hymn was added with and count it once whichever tune it
   is; links to `#/hymn/<id>` (Family Worship's too) open that tune. To add a tune,
-  add an entry with exactly the same title. The picker isn't shown in embed mode.
+  add an entry with exactly the same title. The picker is shown in embed mode too.
 - **Versions of one tune.** The same tune as printed in another hymnal (notes,
   rhythm or harmony a little different) is another entry with the same title and
   the same tune name, plus `"version": 2` (3, ...); `Missing Hymns/add_version.py`
@@ -70,7 +70,7 @@ MIDI files, then build.
   the score map's `verses` start times, so the seek bar and length match what is
   sung; `loadScore`'s `passes` option cuts the note map the same way and keeps
   each time through on its own verse's words. Offered when the hymn's MIDI plays
-  its verses one per time through (`scoreVerses`), not in embed mode. The pick is
+  its verses one per time through (`scoreVerses`), in embed mode too. The pick is
   remembered per hymn (every tune and version of it) as `s<first tune id>` in
   `tuneChoices`, so it syncs to the account like the tune pick.
 - `sw-template.js` → `dist/sw.js` — the service worker. Caches the app shell on
@@ -167,7 +167,8 @@ switched on. The design follows the #doreancon hymnal player
 
 `?embed` before the hash (`.../lets-sing/?embed&theme=dark#/hymn/12`) shows just the
 hymn's page, for another app to put in a frame: Family Worship does, for each hymn on
-a family's plan. There's no top bar, favorites star or support ask, Google Analytics
+a family's plan. The hymn's page is all there (tune, version and verse pickers,
+favorite and list buttons); there's no top bar or support ask, Google Analytics
 isn't loaded (`index.html`), and `theme=light|dark|system` follows the host app's
 theme without saving it. Any other route shows an empty page; the host keeps one
 hidden to ask which hymns are saved on the device and to save more, through
