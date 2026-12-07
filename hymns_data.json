@@ -188,24 +188,6 @@
     "music_source": "the Open Hymnal Project, set as in the Trinity Hymnal (1990), no. 92"
   },
   {
-    "id": 578,
-    "title": "A Mighty Fortress Is Our God",
-    "tune": "Ein Feste Burg (Isorhythmic)",
-    "composer_arranger": "Luther, M.",
-    "midi_url": "A_Mighty_Fortress_Is_Our_God-Ein_Feste_Burg-v2.mid",
-    "mp3_url": "",
-    "verses": [
-      "1. A mighty fortress is our God,\nA bulwark never failing;\nOur helper He, amid the flood\nOf mortal ills prevailing:\nFor still our ancient foe\nDoth seek to work us woe;\nHis craft and power are great,\nAnd, armed with cruel hate,\nOn earth is not his equal.",
-      "2. Did we in our own strength confide,\nOur striving would be losing;\nWere not the right Man on our side,\nThe Man of God's own choosing:\nDost ask who that may be?\nChrist Jesus, it is He;\nLord Sabaoth, His name,\nFrom age to age the same,\nAnd He must win the battle.",
-      "3. And though this world, with devils filled,\nShould threaten to undo us,\nWe will not fear, for God hath willed\nHis truth to triumph through us:\nThe Prince of Darkness grim,\nWe tremble not for him;\nHis rage we can endure,\nFor lo, his doom is sure,\nOne little word shall fell him.",
-      "4. That word above all earthly powers,\nNo thanks to them, abideth;\nThe Spirit and the gifts are ours\nThrough Him who with us sideth:\nLet goods and kindred go,\nThis mortal life also;\nThe body they may kill:\nGod's truth abideth still,\nHis kingdom is forever."
-    ],
-    "credits": "Words: Martin Luther, 1529. Translated by Frederic H. Hedge, 1853. Music: Ein Feste Burg (Isorhythmic), as printed in the Trinity Hymnal (1990), no. 92.",
-    "version": 2,
-    "meter": "8.7.8.7.6.6.6.6.7",
-    "music_source": "the Trinity Hymnal (1990), no. 92"
-  },
-  {
     "id": 6,
     "title": "A Mighty Fortress Is Our God",
     "tune": "Ein Feste Burg (Rhythmic)",
