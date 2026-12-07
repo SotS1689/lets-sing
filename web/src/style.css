@@ -562,6 +562,15 @@ input[type="range"] { width: 100%; margin: 0; accent-color: var(--primary); }
 /* contain: the long line must not widen the page around it */
 .score-notation.is-scrolling { position: relative; overflow: hidden; width: 100%; min-width: 0; contain: inline-size; }
 .score-strip { width: max-content; position: relative; will-change: transform; }
+/* On a wide screen the scrolling view's card breaks out of the page's 720px column
+   to the window's width (24px in from each edge, leaving room for a scrollbar), so
+   more of the line coming up is in sight. The page view stays hymnal-sized. */
+@media (min-width: 800px) {
+    .card.score:has(> .score-notation.is-scrolling) {
+        width: calc(100vw - 48px);
+        margin-left: calc(50% - 50vw + 24px);
+    }
+}
 /* Learn mode (src/learn.js): the singer's voice as a line over the staff, and the
    note they should be on coloured by how close they are */
 .learn-trace { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
