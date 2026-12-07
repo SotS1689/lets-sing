@@ -95,6 +95,8 @@ for (const h of hymns) {
         // The psalm it sings (psalm_number: the psalm settings, and the two hymns
         // that are true paraphrases, Psalms 100 and 146). For Settings > Psalms only
         ...(h.psalm_number ? { psalm: h.psalm_number } : {}),
+        // Where this copy's music comes from ("music_source"), for a tune with versions
+        ...(h.music_source ? { source: h.music_source } : {}),
     });
 }
 // A hymn sung to more than one tune is in the master once per tune, under the same

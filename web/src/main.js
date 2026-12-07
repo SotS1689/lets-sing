@@ -149,10 +149,10 @@ function chosenVersion(h) {
 }
 /** Each tune of `h` once (its v. 1's id), oldest first. */
 const distinctTunes = (h, byId) => tunesOf(h).filter((id) => !byId.get(id) || versionsOf(byId.get(id))[0] === id);
-/** Where a version comes from, for its button: "As printed in ..." from its credits. */
+/** Where a version's music comes from ("From the Trinity Hymnal (1990), no. 98"), for its button and the line under them. */
 function versionSource(h) {
-    const from = h.credits.match(/as printed in ([^\n]+?)\.?$/im)?.[1];
-    return from ? `As printed in ${from}` : versionsOf(h)[0] === h.id ? "The first version in this app" : "Another version";
+    const from = h.source ?? h.credits.match(/as printed in ([^\n]+?)\.?$/im)?.[1];
+    return from ? `From ${from}` : versionsOf(h)[0] === h.id ? "The version this app first had" : "Another version";
 }
 function chooseTune(h, id) {
     // (`h` is the tune or version picked, so its versions are the ones to remember)
@@ -1579,7 +1579,8 @@ async function showHymn(id) {
                 <span class="tune-pick-label">Version</span>
                 ${versionsOf(hymn).map((id) => byId.get(id)).filter(Boolean).map((t, i) => `<button type="button" data-tune="${t.id}"
                     aria-pressed="${t.id === hymn.id}" title="${esc(versionSource(t))}">v. ${i + 1}</button>`).join("")}
-            </div>` : ""}
+            </div>
+            <p class="version-source">${esc(versionSource(hymn))}</p>` : ""}
             ${hymn.composer ? `<p class="sub">Composer: ${esc(hymn.composer)}</p>` : ""}
         </section>
 

@@ -442,6 +442,8 @@ main {
     text-align: left;
 }
 .tune-pick button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+/* Where the version shown comes from (phones have no hover for the buttons' own) */
+.hymn-head .version-source { margin: 0 0 4px; font-size: 0.8rem; color: var(--text-2); }
 .hymn-head .sub { margin: 2px 0 0; font-size: 0.875rem; color: var(--text-2); }
 
 .card {

@@ -253,7 +253,9 @@ def main():
     entry = {"id": new_id, **entry, "version": n, "midi_url": midi_out.name, "mp3_url": "",
              "verses": v1["verses"],
              "credits": ". ".join(x for x in [words_credit, f"Music: {v1['tune']}, as printed in {args.source}" if args.source else ""] if x) + "."}
-    order = ["id", "title", "tune", "composer_arranger", "midi_url", "mp3_url", "verses", "credits", "Author", "Composer", "meter", "text_source", "psalm_number", "version"]
+    if args.source:
+        entry["music_source"] = args.source  # shown on the version's button (web/src/main.js)
+    order = ["id", "title", "tune", "composer_arranger", "midi_url", "mp3_url", "verses", "credits", "Author", "Composer", "meter", "text_source", "psalm_number", "version", "music_source"]
     entry = {k: entry[k] for k in order if k in entry}
 
     print(f"{v1['title']} ({v1['tune']}): v. {n} as hymn {new_id}")
