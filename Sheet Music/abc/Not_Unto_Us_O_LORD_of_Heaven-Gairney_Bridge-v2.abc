@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Not_Unto_Us_O_LORD_of_Heaven-Gairney_Bridge-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:GAIRNEY BRIDGE
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] F/ E/ D/ G3/2 | G/ F/ E/ A3/2 | A/ B/ c/ d3/2 | A/ G/ F/ E3/2 | F/ E/ D/ G3/2 | G/ F/ E/ A3/2 | A/ A/ B/ c/ c/ d/- | d/ ^G A3/2 | A/ B/ c/ d3/2 | F/ G/ A/ B3/2 | E/ E/ E/ F/ F/ G/- | G/ C D3/2 |]
+w: 1.~Not un- to us, O Lord of heav'n, But un- to Thee be glo- ry giv'n; In love and truth Thou dost ful- fill The coun- sels of Thy sov'r- _ eign will; Though na- tions fail Thy pow'r to own, Yet Thou dost reign, and Thou _ a- lone.
+w: 2.~The i- dol gods of hea- then lands Are but the work of hu- man hands: They can- not see, they can- not speak, Their ears are deaf, their hands _ are weak; Like them shall be all those who hold To gods of sil- ver and _ of gold.
+w: 3.~Let Is- rael trust in God a- lone, The Lord Whose grace and pow'r are known; To Him your full al- le- giance yield, And He will be your help _ and shield; All those who fear Him God will bless, His saints have proved His faith- _ ful- ness.
+w: 4.~All ye that fear Him and a- dore, The Lord in- crease you more and more; Both great and small who Him con- fess, You and your child- ren He _ will bless; Yea, blest are ye of Him Who made The heav'ns, and earth's foun- da- _ tions laid.
+w: 5.~The heav'ns are God's since time be- gan, But He hath giv'n the earth to man; The dead praise not the liv- ing God, But we will sound His praise _ a- broad. Yea, we will ev- er bless His Name; Praise ye the Lord, His praise _ pro- claim.
+[V:A] D/ C/ D/ D3/2 | D/ C/ C/ D3/2 | D/ G/ G/ F3/2 | D/ C/ D/ C3/2 | D/ C/ D/ D3/2 | D/ C/ C/ D3/2 | D/ D/ ^D/ E/ E/ F/- | F/ D C3/2 | E/ E/ E/ D3/2 | D/ E/ F/ D3/2 | D/ D/ D/ D/ D/ C/- | C/ A, A,3/2 |]
+[V:T] A,/ A,/ A,/ B,3/2 | B,/ A,/ A,/ A,3/2 | A,/ A,/ A,/ A,3/2 | A,/ A,/ A,/ A,3/2 | A,/ A,/ A,/ B,3/2 | B,/ A,/ A,/ A,3/2 | A,/ A,/ A,/ A,/ A,/ A,/- | A,/ B, A,3/2 | C/ B,/ ^A,/ =A,3/2 | D/ C/ =C/ B,3/2 | ^A,/ A,/ A,/ =A,/ A,/ E,/- | E,/ G, F,3/2 |]
+[V:B] D,/ G,/ F,/ E,3/2 | E,/ A,/ A,/ F,3/2 | F,/ E,/ E,/ D,3/2 | F,/ E,/ D,/ A,,3/2 | D,/ G,/ F,/ E,3/2 | E,/ A,/ G,/ F,3/2 | F,/ =F,/ F,/ E,/ E,/ E,/- | E,/ E, A,3/2 | A,/ ^G,/ =G,/ F,3/2 | D,/ D,/ D,/ G,3/2 | G,/ G,/ G,/ A,/ A,,/ A,,/- | A,,/ A,, D,3/2 |]

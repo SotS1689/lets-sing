@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Guide_Me_O_Thou_Great_Jehovah-Cwm_Rhondda-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:CWM RHONDDA
+C:Hughes, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D E D3/2 G/ | (G/ F/) (G/ A/) B A | B G E c | B A G2 | D E D3/2 G/ | (G/ F/) (G/ A/) B A | B c d (c/ A/) | G F G2 | A3/2 B/ c A | B3/2 c/ d B | d3/2 d/ c/ B/ A/ G/ | d2 d3/2 c/ | (B/ d/) (c/ A/) G F | G4 |]
+w: 1.~Guide me, O Thou great _ Je- _ ho- vah, Pil- grim through this bar- ren land. I am weak, but Thou _ art _ might- y; Hold me with Thy _ pow'r- ful hand. Bread of Hea- ven, Bread of Hea- ven, Feed me till I want no more; Feed me till _ I _ want no more.
+w: 2.~O- pen now the crys- _ tal _ foun- tain, Whence the heal- ing stream doth flow; Let the fire and clou- _ dy _ pil- lar Lead me all my _ jour- ney through. Strong De- liv'r- er, strong De- liv'r- er, Be Thou still my Strength and Shield; Be Thou still _ my _ Strength and Shield.
+w: 3.~Lord, I trust Thy migh- _ ty _ po- wer, Won- drous are Thy works of old; Thou de- liv- er'st Thine _ from _ thrall- dom, Who for naught them- _ selves had sold: Thou didst con- quer, Thou didst con- quer, Sin, and Sa- tan and the grave, Sin, and Sa- _ tan _ and the grave.
+w: 4.~When I tread the verge _ of _ Jor- dan, Bid my an- xious fears sub- side; Death of deaths, and hell's _ de- _ struc- tion, Land me safe on _ Ca- naan's side. Songs of prai- ses, songs of prai- ses, I will ev- er give to Thee; I will ev- _ er _ give to Thee.
+w: 5.~Mu- sing on my ha- _ bi- _ ta- tion, Mu- sing on my heav'n- ly home, Fills my soul with ho- _ ly _ long- ings: Come, my Je- sus, _ quick- ly come; Va- ni- ty is all I see; _ Lord, I long to be with Thee! Lord, I long _ to _ be with Thee!
+[V:A] B, C D3/2 D/ | D D/ E/ D D | D C E E | D C B,2 | B, C D3/2 D/ | D D/ E/ D D | D E D E | D D D2 | F3/2 G/ A D | G3/2 A/ B/ A/ G | G3/2 G/ F/ G/ D/ G/ | F D/ F/ G3/2 F/ | G E D D | D4 |]
+[V:T] G, G, G,3/2 B,/ | B,/ A,/ G, G, F, | G, G, G, G, | G, F, G,2 | G, G, G,3/2 B,/ | B,/ A,/ G, G, F, | G, G, G, G,/ C/ | B, A, B,2 | C3/2 B,/ A,/ G,/ F,/ A,/ | D3/2 C/ B, D | D3/2 D/ D/ D/ D/ D/ | D2 D3/2 D/ | D/ B,/ G,/ C/ B, A,/ C/ | B,4 |]
+[V:B] G,, C, B,, A,, | G,,/ A,,/ B,,/ C,/ D, D, | G, E, C, A,, | D, D, G,,2 | G,, C, B,, A,, | G,,/ A,,/ B,,/ C,/ D, D, | G, E, B,, C, | D, D, G,,2 | D,3/2 D,/ D,/ E,/ F, | G,3/2 D,/ G,/ A,/ B, | B,3/2 B,/ A,/ G,/ F,/ E,/ | D, F,/ A,/ B,3/2 A,/ | G, C, D, D, | G,4 |]

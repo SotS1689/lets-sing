@@ -1,0 +1,26 @@
+% Source: transcribed from the app's own MIDI (Of_The_Fathers_Love_Begotten-Divinum_Mysterium_or_Corde_Natus-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:DIVINUM MYSTERIUM OR CORDE NATUS
+C:Latin
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] E/ F/ G/ A/ G/ F/ | (G/ F/) E G/ A/ B/ c/ | (B/ G/) A/ B c/ d/ e/ | B/ B/ A/ (G/ F/) E C/ | D/ E/ F/ (E/ C/) D/ E | E/ F/ G/ A/ G/ F/ B/ c/ | (B/ G/) A/ (B E/) D/ C/ | D/ (E/ C/ B,) E/ F/ G/ | B/ G/ E/ (F E3/2) |]
+w: 1.~Of the Fa- ther's love be- got- _ ten Ere the worlds be- gan _ to be, He is Al- pha and O- me- _ ga, He the source, the end- _ ing He, Of the things that are, that have been, And _ that fu- _ ture years shall see, _ _ Ev- er- more and ev- er- more! _
+w: 2.~At His Word they were cre- a- _ ted; He com- mand- ed; it _ was done: Heav'n and earth and depths of o- _ cean In their three- fold or- _ der one; All that grows be- neath the shin- ing Of _ the moon _ and burn- ing sun, _ _ Ev- er- more and ev- er- more! _
+w: 3.~He is found in hu- man fash- _ ion, Death and sor- row here _ to know, That the race of A- dam's child- _ ren, Doomed by law to end- _ less woe, May not hence- forth die and per- ish In _ the dread- _ ful gulf be- low, _ _ Ev- er- more and ev- er- more! _
+w: 4.~Oh that birth for- ev- er bless- _ èd! When the vir- gin, full _ of grace, By the Ho- ly Ghost con- ceiv- _ ing, Bare the Sa- vior of _ our race; And the Babe, the world's Re- deem- er, First _ re- vealed _ His sac- red face, _ _ Ev- er- more and ev- er- more! _
+w: 5.~O ye heights of heav'n a- dore _ Him; An- gel hosts, His prais- _ es sing; Pow'rs, do- min- ions, bow be- fore _ Him, and ex- tol our God _ and King: Let no tongue on earth be si- lent, Ev- _ ery voice _ in con- cert ring, _ _ Ev- er- more and ev- er- more! _
+w: 6.~He is here, Whom seers in old _ time Chant- ed of, while a- _ ges ran; Whom the wri- tings of the pro- _ phets Pro- mised since the world _ be- gan: Then fore- told, now man- i- fest- ed, to _ re- ceive _ the praise of man, _ _ Ev- er- more and ev- er- more! _
+w: 7.~Right- eous Judge of souls de- par- _ ted, Right- eous King of them _ that live, On the Fa- ther's throne ex- alt- _ ed None in might with Thee _ may strive; Who at last in ven- geance com- ing Sin- _ ners from _ Thy face shalt drive, _ _ Ev- er- more and ev- er- more! _
+w: 8.~Thee let old men, Thee let young _ men, Thee let choirs of in- _ fants sing; Thee the ma- trons and the vir- _ gins, And the child- ren an- _ swe- ring: Let their gui- leless songs re\-- e- cho, And _ the heart _ its mu- sic bring, _ _ Ev- er- more and ev- er- more! _
+w: 9.~Christ, to Thee with God the Fa- _ ther, And, O Ho- ly Ghost, _ to Thee, Hymn and chant with high thanks- gi- _ ving, And un- wear- ied prais- _ es be: Hon- or, glo- ry, and do- min- ion, And _ e- ter- _ nal vic- to- ry, _ _ Ev- er- more and ev- er- more! _
+[V:A] E2- E/ D/ | E/ E/ E E2- | E F/ F E/ F/ E/- | E3/2 D E G,/- | G, A,/ G, B,3/2 | E4- | E2- E/ B, A,/- | A,/ G,/ A,/ F, B, E/- | E/ D/ E/ C/ D/ B,3/2 |]
+[V:T] G,/ A,/ B,/ C/ B,- | B,/ A,/ G, B,3/2 A,/ | B, C/ D C/ A,/ B,/- | B, C/ B,/ A,/ G, E,/- | E,/ z3/2 E,/ F,/ G, | G,/ A,/ B,/ C/ B,/ A,/ G,- | G,/ E,/ F,/ G, E, E,/- | E,/ E, D, G, B,/- | B, G,/ F, G,3/2 |]
+[V:B] E,3/2 A,,/ B,, | E,2 E,/ F,/ G,/ A,/ | G, F,/ B,, A,/ F,/ G,/- | G,/ G,,/ A,,/ B,, C, C,/- | C, F,,/ z/ E,/ B,,/ E, | E,3/2 A,,/ E,2 | E,,2- E,,/ G,, A,,/ | B,,/ C,/ A,,/ B,, E,, E,/ | G,,/ B,,/ C,/ A,,/ B,,/ E,3/2 |]

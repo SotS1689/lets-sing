@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (I_Am_Thine_O_Lord-DRAW_ME_NEARER-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:DRAW ME NEARER
+C:William H. Doane
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B3/4 c1/4 | B A A A3/4 B1/4 | A G G G3/4 F1/4 | E E E G3/4 E1/4 | D3 B3/4 c1/4 | B A A A3/4 B1/4 | A G G A/ B/ | c c F F | G3 B3/4 c1/4 | d2 B2 | A/ G/ F/ E/ D G/ F/ | E G c B | A3 B3/4 c1/4 | d d B B | A/ G/ F/ E/ c2 | B3/4 A1/4 G G B- | B/ (A/ G3) |]
+w: 1.~I am Thine, O Lord, I have heard Thy voice, And it told Thy love to me; But I long to rise in the arms of faith And be clo- ser drawn to Thee. Draw me near- er, near- er bless- ed Lord, To the cross where Thou hast died. Draw me near- er, near- er, near- er bless- ed Lord, To Thy pre- cious, blee- ding _ side. _
+w: 2.~Con- se- crate me now to Thy ser- vice, Lord, By the power of grace di- vine; Let my soul look up with a stead- fast hope, And my will be lost in Thine. Draw me near- er, near- er bless- ed Lord, To the cross where Thou hast died. Draw me near- er, near- er, near- er bless- ed Lord, To Thy pre- cious, blee- ding _ side. _
+w: 3.~O the pure de- light of a sing- le hour That be- fore Thy throne I spend, When I kneel in prayer, and with Thee, my God I com- mune as friend with friend! Draw me near- er, near- er bless- ed Lord, To the cross where Thou hast died. Draw me near- er, near- er, near- er bless- ed Lord, To Thy pre- cious, blee- ding _ side. _
+w: 4.~There are depths of love that I can- not know Till I cross the nar- row sea; There are heights of joy that I may not reach Till I rest in peace with Thee. Draw me near- er, near- er bless- ed Lord, To the cross where Thou hast died. Draw me near- er, near- er, near- er bless- ed Lord, To Thy pre- cious, blee- ding _ side. _
+[V:A] D3/4 E1/4 | D C C C3/4 D1/4 | C B, B, D3/4 D1/4 | C C C C | B,3 D3/4 E1/4 | D C C C3/4 D1/4 | C B, B, C/ D/ | E E D D | D3 D3/4 E1/4 | G2 D2 | E/ E/ D/ C/ B, D/ D/ | C D D D | D3 D3/4 D1/4 | G G D D | E/ E/ D/ C/ E2 | E3/4 E1/4 D D D- | D/ C/ B,3 |]
+[V:T] G,3/4 G,1/4 | G, F, F, F,3/4 F,1/4 | F, G, G, G,3/4 G,1/4 | G, G, G, E,3/4 G,1/4 | G,3 G,3/4 G,1/4 | G, F, F, F,3/4 F,1/4 | F, G, G, G,/ G,/ | G, A, A, C | B,3 G,3/4 A,1/4 | B, B, G, G, | G,/ G,/ G,/ G,/ G, G,/ G,/ | G, G, F, G, | F,3 G,3/4 A,1/4 | B, B, G, G, | G,/ G,/ G,/ G,/ A,2 | D3/4 C1/4 B, B, G,- | G,/ F,/ G,3 |]
+[V:B] G,,3/4 G,,1/4 | G,, D, D, D,3/4 D,1/4 | D, G,, G,, B,,3/4 B,,1/4 | C, C, C, C, | G,,3 G,,3/4 G,,1/4 | G,, D, D, D,3/4 D,1/4 | D, G,, G,, G,,/ G,,/ | C, A,, D, D, | G,,3 G,3/4 G,1/4 | G, G, G,, G,, | C,/ C,/ C,/ C,/ G,, B,,/ B,,/ | C, B,, A,, G,, | D,3 G,3/4 G,1/4 | G, G, G,, G,, | C,/ C,/ C,/ C,/ A,,2 | C,3/4 C,1/4 D, D, D,- | D,/ D,/ G,,3 |]

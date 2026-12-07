@@ -1,0 +1,24 @@
+% Source: transcribed from the app's own MIDI (Angels_From_the_Realms_of_Glory-Regent_Square-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:REGENT SQUARE
+C:Smart, H.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] F D | B F d3/2 c/ | B F G G | F B F E | D2 F D | B (F/ E/) d3/2 c/ | B A B A | G (A/ B/) A G | F2 c3/2 c/ | A F d3/2 c/ | B G e d | c B B A | B4 |]
+w: 1.~An- gels from the realms of glo- ry, Wing your flight o'er all the earth; Ye who sang cre- _ a- tion's stor- y Now pro- claim Mes- _ si- ah's birth. Come and wor- ship, come and wor- ship, Wor- ship Christ, the new- born King.
+w: 2.~Shep- herds, in the field a- bid- ing, Watch- ing o'er your flocks by night, God with us is _ now re- sid- ing; Yon- der shines the _ in- fant light: Come and wor- ship, come and wor- ship, Wor- ship Christ, the new- born King.
+w: 3.~Sa- ges, leave your con- tem- pla- tions, Bright- er vi- sions beam a- far; Seek the great De- _ sire of na- tions; Ye have seen His _ na- tal star. Come and wor- ship, come and wor- ship, Wor- ship Christ, the new- born King.
+w: 4.~Saints, be- fore the al- tar bend- ing, Watch- ing long in hope and fear; Sud- den- ly the _ Lord, de- scend- ing, In His tem- ple _ shall ap- pear. Come and wor- ship, come and wor- ship, Wor- ship Christ, the new- born King.
+w: 5.~Sin- ners, wrung with true re- pen- tance, Doomed for guilt to end- less pains, Jus- tice now re- _ vokes the sen- tence, Mer- cy calls you; _ break your chains. Come and wor- ship, come and wor- ship, Wor- ship Christ, the new- born King.
+w: 6.~Though an In- fant now we view Him, He shall fill His Fa- ther's throne, Ga- ther all the _ na- tions to Him; Ev- ery knee shall _ then bow down: Come and wor- ship, come and wor- ship, Wor- ship Christ, the new- born King.
+w: 7.~All cre- a- tion, join in prais- ing God, the Fa- ther, Spi- rit, Son, Ev- er- more your _ voi- ces rais- ing To th'e- ter- nal _ Three in One. Come and wor- ship, come and wor- ship, Wor- ship Christ, the new- born King.
+[V:A] D B, | F D F3/2 F/ | F F B, B, | B, B, C A, | B,2 D B, | F F/ E/ D3/2 E/ | D D D D | D D F =E | F2 F3/2 F/ | F F D3/2 D/ | E E G F | E D/ E/ F3/2 E/ | D4 |]
+[V:T] B, F, | F, B, B,3/2 A,/ | B, B, G, B, | F, G, F, F, | F,2 B, B, | F, F, B,3/2 A,/ | G, _G, =G, _G, | D C/ B,/ C B, | A,2 A,3/2 A,/ | C A, B,3/2 _A,/ | G, B, C F, | G,/ A,/ B, C C | B,4 |]
+[V:B] B,, B,, | D, B,, F,3/2 E,/ | D, D, E, E, | D, G,, A,, F,, | B,,2 B, F, | D, D,/ C,/ B,,3/2 C,/ | D, D, G, D, | B,, G,, C, C, | F,,2 F,3/2 F,/ | F, F, B,,3/2 B,,/ | E, E, C, D, | E,/ F,/ G, F, F,, | B,,4 |]

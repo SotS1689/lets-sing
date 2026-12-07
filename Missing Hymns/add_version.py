@@ -58,27 +58,40 @@ def parts_of(path):
     return mid.ticks_per_beat, [parts[c] for c in range(4)], sorted(metas, key=lambda m: m[0])
 
 
-def period(pitches):
-    """Soprano notes in one time through the tune (the file may play it several times)."""
-    n = len(pitches)
-    for p in range(8, n // 2 + 1):
-        ov = n - p
-        if sum(pitches[i] == pitches[i + p] for i in range(ov)) >= 0.93 * ov and pitches[:p] == pitches[p:2 * p]:
-            return p
-    return n
-
-
-def one_verse(parts):
-    """(start, length) in ticks of the first time through the tune."""
+def one_verse(parts, tpb):
+    """(start, length) in ticks of one time through the tune: the time through
+    with the most melody notes. A hymnal prints a note split in two where one
+    stanza has a syllable more there, and the MIDI plays each stanza as printed;
+    the score shows the split notes (slurred for the stanzas that don't need
+    them), as hymnals do."""
     sop = parts[0]
-    p = period([n[2] for n in sop])
-    start = min(n[0] for ns in parts for n in ns if n[0] <= sop[0][0] + 5)
-    if p < len(sop):
-        nxt = sop[p][0]
-        nxt = min([nxt] + [n[0] for ns in parts for n in ns if nxt - 5 <= n[0] <= nxt])
-        return start, nxt - start
+    P = [n[2] for n in sop]
+    k = min(6, len(P) // 4)
+    first = min(n[0] for ns in parts for n in ns)
     end = max(n[1] for ns in parts for n in ns)
-    return start, end - start
+    # Where the tune might start again: its first few notes again
+    cands = [sop[i][0] for i in range(8, len(P) - k + 1) if P[i:i + k] == P[:k]]
+    # The time through: the shortest whose every repeat starts at such a place
+    # (within a beat; scanned MIDI drifts a little) and that fills the file
+    starts = [sop[0][0]]
+    for T in (c - sop[0][0] for c in cands):
+        n = round((end - sop[0][0]) / T)
+        if n < 2 or abs((end - sop[0][0]) - n * T) > n * tpb:
+            continue
+        found = [min(cands, key=lambda c: abs(c - (sop[0][0] + m * T))) for m in range(1, n)]
+        if all(abs(c - (sop[0][0] + m * T)) <= tpb for m, c in zip(range(1, n), found)):
+            starts = [sop[0][0]] + found
+            break
+    bounds = starts + [end]
+    count = lambda a, b: sum(a - 5 <= x[0] < b - 5 for x in sop)
+    a, b = max(zip(bounds, bounds[1:]), key=lambda ab: (count(*ab), -ab[0]))
+    # A verse begins with the earliest note of any part there
+    a = min([a] + [n[0] for ns in parts for n in ns if a - 5 <= n[0] <= a])
+    if b < end:
+        b = min([b] + [n[0] for ns in parts for n in ns if b - 5 <= n[0] <= b])
+    if a == sop[0][0]:
+        a = min(a, first)
+    return a, b - a
 
 
 def regrid(parts, start, length, tpb):
@@ -196,7 +209,7 @@ def main():
     verses = len(v1["verses"])
 
     tpb, parts, metas = parts_of(args.midi)
-    start, length = one_verse(parts)
+    start, length = one_verse(parts, tpb)
     verse, length = regrid(parts, start, length, tpb)
 
     # Introduction: the melody of the tune's last line, as long as the app's own copy has it
@@ -249,6 +262,10 @@ def main():
         from add_from_cyber_hymnal import set_meter
         set_meter(new_id, entry["verses"])
     r = subprocess.run([sys.executable, str(ROOT / "Sheet Music/transcribe_midi.py"), str(new_id), "--force"],
+                       cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    print("  " + (r.stdout + r.stderr).strip())
+    # Each verse's words under the notes as v. 1 sets them (Sheet Music/transfer_words.mjs)
+    r = subprocess.run(["node", str(ROOT / "Sheet Music/transfer_words.mjs"), str(new_id), str(v1["id"])],
                        cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
     print("  " + (r.stdout + r.stderr).strip())
     out = write_midi(midi_out, tpb, metas, start, intro, verse, verses, length, lead)

@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (O_Worship_the_King-LYONS-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:LYONS
+C:Johann Michael Haydn (attr.)
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] E | A A B | c2 A | d d c | B2 E | A A B | c2 d | (e3/4 d1/4) c B | A2 E | E E F | G G A | B B c | d2 E | A A B | c c d | (e3/4 d1/4) c B | A3 |]
+w: 1.~O wor- ship the king all glor- ious a- bove, O gra- te- fully sing his power _ and his love; Our shield and de- fen- der, the an- cient of days, Pa- vi- lioned in splen- dor, and gir- _ ded with praise.
+w: 2.~O tell of his might, O sing of his grace, Whose robe is the light, whose ca- _ no- py space. His cha- ri- ots of wrath the deep thun- derclouds form, And dark is his path on the wings _ of the storm.
+w: 3.~The earth with its store of won- ders un- told, Al- might- y, thy pow'r hath found- _ ed of old; Hath sta- blished it fast by a change- less de- cree, And round it hath cast, like a mant- _ le, the sea.
+w: 4.~Thy boun- ti- ful care what tongue can re- cite? It breathes in the air; it shines _ in the light; It streams from the hills; it de- scends to the plain; And sweet- ly di- stils in the dew _ and the rain.
+w: 5.~Frail child- ren of dust, and fee- ble as frail, In thee do we trust, nor find _ thee to fail; Thy mer- cies how ten- der, how firm to the end, Our Ma- ker, De- fen- der, Re- deem- _ er, and Friend!
+w: 6.~O meas- ure- less might! i- nef- fa- ble love! While an- gels de- light to hymn _ thee a- bove, The hum- bler cre- a- tion, though fee- ble their lays, With true a- dor- a- tion shall lisp _ to thy praise.
+[V:A] C | C E E | E2 E | F E E | E2 E | C E E | E2 F | E3/4 F1/4 E D | C2 E | E E =D | D D C | E E A | G2 E | E E E | E E F | E3/4 F1/4 E D | C3 |]
+[V:T] A, | A, A, G, | A,2 A, | A, B, A, | G,2 E, | E, A, G, | A,2 A, | A, A, G, | A,2 G, | G, G, A, | B, B, A, | G, G, A, | B,2 E, | A, C G, | A, A, A, | A, A, G, | A,3 |]
+[V:B] A,, | A,, C, E, | A,2 C, | F, G, A, | E,2 E, | A,, C, E, | A,2 F, | C,3/4 D,1/4 E, E, | A,,2 E, | E, E, E, | E, E, E, | E, E, E, | E,2 E, | C, A,, E, | A, A, F, | C,3/4 D,1/4 E, E, | A,,3 |]

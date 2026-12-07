@@ -1,0 +1,24 @@
+% Source: transcribed from the app's own MIDI (Christ_Jesus_Lay_In_Deaths_Strong_Bands-Christ_lag_in_Tobes_Banden_or_Torgau-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:CHRIST LAG IN TOBES BANDEN OR TORGAU
+C:from Walter's Geistliche Gesangbüchlein, 1524
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] A | G A c d | c B A A | F G A F | E2 D A | G A c d | c B A A | F G A F | E2 D2 | D F G D | F G A A | d c d e | c B A A | c A c G | (F E) D2 | A (G/ F/) E2 | D4 |]
+w: 1.~Christ Je- sus lay in death's strong bands, For our of- fen- ses giv- en; But now at God's right hand He stands, And brings us life from Hea- ven. Where- fore let us joy- ful be, And sing to God right thank- ful- ly Loud songs of Al- le- lu- _ ia! Al- le- _ lu- ia!
+w: 2.~No son of man could con- quer Death, Such mis- chief sin had wrought us, For in- no- cence dwelt not on earth, And there- fore Death had brought us In- to thrall- dom from of old And ev- er grew more strong and bold And kept us in his bon- _ dage. Al- le- _ lu- ia!
+w: 3.~But Je- sus Christ, God's on- ly Son, To our low state de- scend- ed, The cause of Death He has un- done, His power for- ev- er end- ed, Ru- ined all his right and claim And left him no- thing but the name, His sting is lost for- ev- _ er. Al- le- _ lu- ia!
+w: 4.~It was a strange and dread- ful strife When life and death con- ten- ded; The vic- to- ry re- mained with life; The reign of death was end- ed. Stripped of power, no more it reigns, An emp- ty form a- lone re- mains Death's sting is lost for- ev- _ er! Al- le- _ lu- ia!
+w: 5.~Here the true Pas- chal Lamb we see, Whom God so free- ly gave us; He died on the ac- cur- sed tree So strong His love! to save us. See, His blood doth mark our door; Faith points to it, Death pas- ses o'er, And Sa- tan can- not harm _ us. Al- le- _ lu- ia!
+w: 6.~So let us keep the fe- sti- val Where to the Lord in- vites us; Christ is Him- self the joy of all, The Sun that warms and lights us. By His grace He doth im- part E- ter- nal sun- shine to the heart; The night of sin is end- _ ed! Al- le- _ lu- ia!
+w: 7.~Then let us feast this Ea- ster day On the true Bread of Hea- ven; The Word of grace hath purged a- way The old and wi- cked lea- ven. Christ a- lone our souls will feed; He is our Meat and Drink in- deed; Faith lives up- on no o- _ ther! Al- le- _ lu- ia!
+[V:A] E | E E F F | E E C C | D E F D | D ^C D E | E E F F | E E C C | D E F D | D ^C D2 | A, D D D | A, C C D | F E A ^G | E E C C | C C E D | D ^C D2 | D D ^C2 | D4 |]
+[V:T] C | B, C A, A, | A, ^G, A, A, | ^A, A, C =A, | A,2 F, C | B, C A, A, | A, ^G, A, A, | ^A, A, C =A, | A,2 F,2 | F, F, ^A, G, | F, F,/ E,/ F, F, | A, A, A, B, | A, ^G, A, A, | G, A, G, G, | A,3/2 G,/ F,2 | F, ^A, A, =A,/ G,/ | ^F,4 |]
+[V:B] A, | E, A, F, D, | A, E, A,, F, | ^A,, G,, F,,3/2 G,,/ | A,,2 D, A,, | E, A, F, D, | A, E, A,, F, | ^A,, G,, F,,3/2 G,,/ | A,,2 D,2 | D, ^A,, G,, A,, | D, C, F,, D, | D, A, F, E, | A, E, A,, F, | E, F, C, ^A,, | A,,2 D,2 | F,, G,, A,,2 | D,4 |]

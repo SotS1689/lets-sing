@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Holy_God_We_Praise_Thy_Name-Te_Deum_or_Hursley_or_Grosser_Gott_wir_Loben_Dich-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:TE DEUM OR HURSLEY OR GROSSER GOTT, WIR LOBEN DICH
+C:from Katholisches Gesangbuch, Maria Theresa, 1774
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] F2 F | (F E) F | (G A) G | F3 | A2 A | (A G) F | (c B) A | A G2 | F2 F | (F E) F | (G A) G | F3 | A2 A | A G F | (c B) A | A G2 | G2 A | (B A) G | A2 B | c3 | d2 d | (c B) A | (B A) G | F3 |]
+w: 1.~Ho- ly God, _ we praise _ Thy Name; Lord of all, _ we bow _ be- fore Thee! All on earth _ Thy scep- _ ter claim, All in Hea- ven a- bove _ a- dore Thee; In- fi- nite _ Thy vast do main, Ev- er- last- _ ing is _ Thy reign.
+w: 2.~Hark! the loud _ ce- les- _ tial hymn An- gel choirs _ a- bove _ are rais- ing, Cher- u- bim _ and ser- _ a- phim, In un- ceas- _ ing cho- _ rus prais- ing; Fill the heavens _ with sweet ac cord: Ho- ly, ho- _ ly, ho- _ ly, Lord.
+w: 3.~Lo! the a- _ post- o- _ lic train Join the sa- _ cred Name _ to hal- low; Pro- phets swell _ the loud _ re- frain, And the white _ robed mar- _ tyrs fol- low; And from morn _ to set of sun, Through the Church _ the song _ goes on.
+w: 4.~Ho- ly Fa- _ ther, Ho- _ ly Son, Ho- ly Spi- _ rit, Three _ we name Thee; While in es- _ sence on- _ ly One, Un- div- id- _ ed God _ we claim Thee; And a do- _ ring bend the knee, While we own _ the my- _ ster- y.
+[V:A] C2 C | C2 C | E2 E | C3 | F2 F | F E F | G2 F | F E2 | C2 C | C2 C | E2 E | C3 | F2 F | F E F | G2 F | F E2 | E2 F | G F E | F2 F | F3 | F2 F | F E F | F2 E | C3 |]
+[V:T] A,2 A, | A, G, A, | B, C B, | A,3 | C2 C | F, C, A, | C2 C | C C2 | A,2 A, | A, G, A, | B, C B, | A,3 | C2 C | C2 A, | C2 C | C C2 | C2 C | C2 C | C2 D | C3 | B,2 B, | A, G, F, | D C B, | A,3 |]
+[V:B] F,2 F, | F,2 F, | C,2 C, | F,3 | F,2 F, | F, C, F, | E,2 F, | C, C,2 | F,2 F, | F,2 F, | C,2 C, | F,3 | F,2 F, | F, C, F, | E,2 F, | C, C,2 | C,2 F, | E, F, C, | F,2 D, | A,,3 | B,,2 D, | F, C, D, | B,, C, C, | F,3 |]

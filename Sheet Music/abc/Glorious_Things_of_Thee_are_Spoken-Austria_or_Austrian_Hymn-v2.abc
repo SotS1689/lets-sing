@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Glorious_Things_of_Thee_are_Spoken-Austria_or_Austrian_Hymn-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:AUSTRIA (HAYDN) OR AUSTRIAN HYMN
+C:Haydn, F.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] E3/2 F/ | G F A G | (F/ D/) E c B | A G F (G/ E/) | B2 E3/2 F/ | G F A G | (F/ D/) E c B | A G F (G/ E/) | B2 F G | (F/ D/) B, A G | (F/ D/) B, B A | G3/2 G/ =A3/2 A/ | B2 e3/2 d/ | c B c3/2 B/ | (B/ A/) G F (G/ A/) | (B/ c/) (A/ F/) E F | E4 |]
+w: 1.~Glo- rious things of thee are spo- _ ken, Zi- on ci- ty of our _ God; He, Whose Word can- not be bro- _ ken Formed thee for His Own a- _ bode: On the Rock _ of A- ges found- _ ed, What can shake thy sure re- pose? With sal- va- tion's walls sur- round- _ ed, Thou mayst _ smile _ at _ all thy foes.
+w: 2.~See, the streams of liv- ing wa- _ ters, Spring- ing from E- ter- nal _ Love, Well supp- ly thy sons and daugh- _ ters, And all fear of want re- _ move: Who can faint, _ while such a riv- _ er Ev- er will their thirst as- suage? Grace, which, like the Lord the Giv- _ er, Nev- er _ fails _ from _ age to age.
+w: 3.~Round each hab- i- ta- tion ho- _ v'ring, See the cloud and fire ap- _ pear, For a glo- ry and a co- _ v'ring: Show- ing that the Lord is _ near. Thus de- riv- _ ing from their ban- _ ner Light by night, and shade by day, Safe they feed up- on the man- _ na, Which He _ gives _ them _ on their way.
+w: 4.~Sav- ior, if of Zi- on's ci- _ ty I, through grace, a mem- ber _ am, Let the world de- ride or pi- _ ty, I will glo- ry in Thy _ Name: Fa- ding is _ the world- ling's pleas- _ ure, All his boast- ed pomp and show: Sol- id joys and last- ing trea- _ sure None but _ Zi- _ on's _ child- ren know.
+[V:A] B,3/2 B,/ | E D B, B, | B, B, E E | F E C E/ E/ | D2 B,3/2 B,/ | E D B, B, | B, B, E E | F E C E/ E/ | D2 B, B, | B, B, B, B, | B, B, B, C/ D/ | E3/2 E/ E3/2 E/ | D2 E3/2 E/ | E E E3/2 E/ | D E D D | E C B, D | E4 |]
+[V:T] G,3/2 A,/ | B, B, F, G, | A, G, A, B, | B, B, C C | B,2 G,3/2 A,/ | B, B, F, G, | A, G, A, B, | B, B, C C | B,2 D, E, | D, D, F, G, | D, D, G, F, | E,3/2 C/ C3/2 C/ | B,2 B,3/2 B,/ | A, G, A,3/2 B,/ | B, B, B, B, | B,/ E,/ C/ A,/ G, A, | G,4 |]
+[V:B] E,3/2 E,/ | E, B,, D, E, | B,, E, A, G, | D, E, A,, =A,, | B,,2 E,3/2 E,/ | E, B,, D, E, | B,, E, A, G, | D, E, A,, =A,, | B,,2 B,, B,, | B,, B,, D, E, | B,, B,,/ A,,/ G,, A,,/ B,,/ | C,3/2 C,/ F,3/2 F,/ | B,,2 G,3/2 G,/ | A, E, A,3/2 G,/ | F, E, B,, A,, | G,, A,, B,, B,, | E,4 |]

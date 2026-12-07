@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (A_Child_of_The_King-Binghamton-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:BINGHAMTON
+C:Sumner, J.
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] G | B3/2 B/ B | G2 G | G3/2 G/ G | E2 E | F3/2 F/ F | F G A | A G F | G2 G | B3/2 B/ B | G G G | A3/2 A/ A | c2 c/ c/ | B3/2 B/ B | G2 E/ F/ | G G3/2 F/ | E2 E3/4 G1/4 | B2 B3/4 B1/4 | G2 G | G2 G3/4 G1/4 | B2 B | e3/2 d/ c | B/ G3/2 c | A/ G G3/2 | F/ E2- E/ |]
+w: 1.~My Fath- er is rich in hous- es and lands, He hold- eth the wealth of the world in His hands! Of ru- bies and dia- monds of sil- ver and gold His _ cof- fers are full,\- He has rich- es un- told. I'm a child of the King, a child of the King: With Je- sus my Sav- ior I'm a child of the King. _
+w: 2.~My Fa- ther's own Son, the Sa- vior of men, Once wand- er'd o'er earth as the poor- est of men, But now He is reign- ing for- ev- er on high, And will give me a home in hea- ven by and by. I'm a child of the King, a child of the King: With Je- sus my Sa- vior I'm a child of the King. _
+w: 3.~I once was an out- cast stran- ger on earth, A sin- ner by choice, and an al- ien by birth! But I've been a- dopt- ed, my name's writ- ten down,— An _ heir to a man- sion, a robe, and a crown. I'm a child of the King, a child of the King: With Je- sus my Sa- vior I'm a child of the King. _
+w: 4.~A tent or a cott- age, why should I care? They're build- ing a pal- ace for me o- ver there! Tho' ex- il- ed from home, yet, still I may sing: All _ glo- ry to God, I'm the child of a King. I'm a child of the King, a child of the King: With Je- sus my Sa- vior I'm a child of the King. _
+[V:A] E | E3/2 E/ E | E2 E | E3/2 E/ E | B,2 B, | D3/2 D/ D | D E F | F E D | E2 E | G3/2 G/ G | E2 E | E3/2 E/ E | E2 E | E3/2 E/ E | E2 E | E D3/2 B,/ | B,2 B,3/4 E1/4 | G2 G3/4 G1/4 | E2 E | E2 E3/4 E1/4 | G2 G | G3/2 B/ A | G/ E3/2 E | F/ E D3/2 | B,/ B,2- B,/ |]
+[V:T] B, | G,3/2 G,/ G, | B,2 B, | B,3/2 B,/ B, | G,2 G, | B,3/2 B,/ B, | B, B, B, | B, B, B, | B,2 B, | E3/2 E/ E | B,2 B, | C3/2 C/ C | A,2 A, | G,3/2 G,/ G, | B,2 =A, | B, B,3/2 A,/ | G,2 G,3/4 B,1/4 | E2 E3/4 E1/4 | B,2 B, | B,2 B,3/4 B,1/4 | E2 B, | B,3/2 B,/ E | E/ B,3/2 E | C/ B, B,3/2 | A,/ G,2- G,/ |]
+[V:B] E, | E,3/2 E,/ E, | E,2 E, | E,3/2 E,/ E, | E,2 E, | B,,3/2 B,,/ B,, | B,, B,, B,, | B,, B,, B,, | E,2 E, | E,3/2 E,/ E, | E,2 E, | A,,3/2 A,,/ A,, | A,,2 A,, | E,3/2 E,/ E, | E,2 C, | B,, B,,3/2 B,,/ | E,2 E,3/4 E,1/4 | E,2 E,3/4 E,1/4 | E,2 E, | E,2 E,3/4 E,1/4 | E,2 E, | E,3/2 E,/ E, | E,/ E,3/2 A,, | A,,/ B,, B,,3/2 | B,,/ E,2- E,/ |]

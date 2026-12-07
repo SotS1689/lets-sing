@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (Come_Ye_Disconsolate-Consolator-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:CONSOLATOR (WEBBE)
+C:Webbe, S.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] F2 D B, | G3/2 F/ F2 | (E3/2 F/) G A | B2 F2 | F2 D D | E3/2 E/ G2 | F2 =E E | F4 | B2 A G | F3/2 E/ D2 | B2 (c/ B/) (A/ G/) | (F3/2 E/) D2 | (F d) d B | B G2 E | D2 C3/2 C/ | B,4 |]
+w: 1.~Come, ye dis- con- so- late, wher- _ 'er ye lan- guish; Come to the mer- cy seat, fer- vent- ly kneel. Here bring your woun- ded hearts, here tell _ your _ an- _ guish; Earth _ has no sor- row that Heav'n can- not heal.
+w: 2.~Joy of the des- o- late, light _ of the stray- ing, Hope of the pen- i- tent, fade- less and pure, Here speaks the Com- fort- er, ten- der- _ ly _ say- _ ing, "Earth _ has no sor- row that Heav'n can- not cure."
+w: 3.~Here see the Bread of Life; see _ wa- ters flow- ing Forth from the throne of God, pure from a- bove; Come to the feast of love; come, ev- _ er _ know- _ ing Earth _ has no sor- row but Heav'n can re- move.
+[V:A] B,2 B, B, | B,3/2 B,/ B,2 | B,2 B, E | D2 B,2 | D2 B, B, | B,3/2 B,/ E2 | C2 B, B, | A,4 | D2 E E | D3/2 C/ B,2 | D2 E E | D3/2 C/ B,2 | D F F D | E E2 C | B,2 A,3/2 A,/ | B,4 |]
+[V:T] D,2 F, D, | E,3/2 D,/ D,2 | B,2 B, F, | F,2 D,2 | F,2 F, F, | E,3/2 E,/ B,2 | A,2 G, G, | F,4 | F,2 F, G,/ A,/ | B,3/2 F,/ F,2 | F,2 G, G, | B,3/2 F,/ F,2 | F, B, B, F, | G, B,2 G, | F,2 E,3/2 E,/ | D,4 |]
+[V:B] B,,2 B,, B,, | B,,3/2 B,,/ B,,2 | G,3/2 D,/ E, C, | B,,2 B,,2 | B,,2 B,, _A,, | G,,3/2 G,,/ E,,2 | C,2 C, C, | F,,4 | B,,2 B,, B,, | B,,3/2 B,,/ B,,2 | B,,2 E, E, | B,,2 B,,2 | B,,2 B,, B,, | E, E,2 E, | F,2 F,,3/2 F,,/ | B,,4 |]

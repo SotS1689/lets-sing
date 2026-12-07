@@ -1,0 +1,24 @@
+% Source: transcribed from the app's own MIDI (Praise_To_The_Lord_The_Almighty-Lobe_den_Herren-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:LOBE DEN HERREN
+C:from Ander Theil des Erneuerten Gesangbuch, 1665 &Bennett
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G G d | B3/2 A/ G | F E D | E F G | A3 | G3 | G G d | B3/2 A/ G | F E D | E F G | A3 | G3 | d d d | e3 | B c d | d c B | A3 | D E F | G A B | A3 | G3 |]
+w: 1.~Praise to the Lord, the Al- might- y, the King of cre- a- tion! O my soul, praise Him, for He is thy health and sal- va- tion! All ye who hear, now to His tem- ple draw near; Praise Him in glad a- dor- a- tion.
+w: 2.~Praise to the Lord, Who o'er all things so won- drous- ly reign- eth, Shel- ters thee un- der His wings, yea, so gent- ly sus- tain- eth! Hast thou not seen how thy de- si- res have been Grant- ed in what He or- dain- eth
+w: 3.~Praise to the Lord, Who hath fear- ful- ly, won- drous- ly, made thee; Health hath vouch- safed and, when heed- less- ly fall- ing, hath stayed thee. What need or grief ev- er hath failed of re- lief? Wings of His mer- cy did shade thee.
+w: 4.~Praise to the Lord, Who doth pros- per thy work and de- fend thee; Sure- ly His good- ness and mer- cy here dai- ly at- tend thee. Pon- der a- new what the Al- might- y can do, If with His love He be- friend thee.
+w: 5.~Praise to the Lord, Who, when tem- pests their war- fare are wa- ging, Who, when the e- le- ments mad- ly a- round thee are ra- ging, Bid- deth them cease, turn- eth their fu- ry to peace, Whirl- winds and wa- ters as- suag- ing.
+w: 6.~Praise to the Lord, Who, when dark- ness of sin is a- bound- ing, Who, when the god- less do tri- umph, all vir- tue con- foun- ding, Shed- deth His light, cha- seth the hor- rors of night, Saints with His mer- cy sur- round- ing.
+w: 7.~Praise to the Lord, O let all that is in me a- dore Him! All that hath life and breath, come now with prais- es be- fore Him. Let the A- men sound from His peo- ple a- gain, Glad- ly for aye we a- dore Him.
+[V:A] D E D | G3/2 F/ E | D C B, | C C B, | E D C | B,3 | D E D | G3/2 F/ E | D C B, | C C B, | E D C | B,3 | G A G | G3 | G G A | G E/ F/ G | F3 | D C C | B, E ^D | E2 D/ C/ | B,3 |]
+[V:T] B, B, A, | D3/2 D/ B, | B, G, G, | G, A, G, | G, F,2 | G,3 | B, B, A, | D3/2 D/ B, | B, G, G, | G, A, G, | G, F,2 | G,3 | B, A, B, | C3 | D C A, | B, D D/ G,/ | D3 | D G, A, | G, E, F, | E, A,/ G,/ F, | G,3 |]
+[V:B] G, E, F, | G,3/2 D,/ E, | B,, C, G,, | C, A,, E, | C, D,2 | G,,3 | G, E, F, | G,3/2 D,/ E, | B,, C, G,, | C, A,, E, | C, D,2 | G,,3 | G, F, G, | C,3 | G, E, F, | G, A, B,/ G,/ | D,3 | B,, C, A,, | E, C, B,, | C,2 D, | G,,3 |]

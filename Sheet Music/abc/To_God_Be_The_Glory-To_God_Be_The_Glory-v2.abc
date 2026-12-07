@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (To_God_Be_The_Glory-To_God_Be_The_Glory-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:TO GOD BE THE GLORY
+C:Doane, W.
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D | D2 E/ F/ | G D G | A D A | B2 B | c E c | B G B | B A E | A2 D | D2 E/ F/ | G D G | A D A | B2 B | d c A | G F G | B B A | G2 B3/4 c1/4 | d2 B3/4 c1/4 | d2 d3/4 B1/4 | G A B | A2 A3/4 B1/4 | c2 A3/4 B1/4 | c2 c/ A/ | d d c | B2 D | D2 E/ F/ | G D G | A D A | B2 B | d c A | G F G | B B A | G3 |]
+w: 1.~To God be the glor- y, great things He has done; So loved He the world that He gave us His Son Who yield- ed His life an a- tone- ment for sin, And o- pened the life gate that all may go in. Praise the Lord, praise the Lord, Let the earth hear His voice! Praise the Lord, praise the Lord, Let the peo- ple re- joice! O come to the Fa- ther, through Je- sus the Son, And give Him the glor- y, great things He has done.
+w: 2.~O per- fect re- demp- tion, the pur- chase of blood, To ev- ery be- lie- ver the pro- mise of God; The vil- est of- fend- er who tru- ly be- lieves, That mo- ment from Je- sus a par- don re- ceives. Praise the Lord, praise the Lord, Let the earth hear His voice! Praise the Lord, praise the Lord, Let the peo- ple re- joice! O come to the Fa- ther, through Je- sus the Son, And give Him the glo- ry, great things He has done.
+w: 3.~Great things He has taught us, great things He has done, And great our re- joic- ing through Je- sus the Son; But pur- er, and high- er, and great- er will be Our won- der, our trans- port, when Je- sus we see. Praise the Lord, praise the Lord, Let the earth hear His voice! Praise the Lord, praise the Lord, Let the peo- ple re- joice! O come to the Fa- ther, through Je- sus the Son, And give Him the glo- ry, great things He has done.
+[V:A] B, | B, z C/ C/ | B, B, D | D D D | D2 D | E C E | D D D | ^C C E | D2 C | B, z C/ C/ | B, B, D | D D D | D2 =F | E E E | D D D | D D C | B,2 D3/4 D1/4 | G2 D3/4 D1/4 | G2 D3/4 D1/4 | D D D | D2 D3/4 D1/4 | D2 D3/4 D1/4 | D2 D/ D/ | D D D | D2 B, | B, z C/ C/ | B, B, D | D D D | D2 =F | E E E | D D D | D D C | B,3 |]
+[V:T] G, | G,2 F,/ D,/ | D, G, G, | F, F, F, | G,2 G, | G, G, G, | G, G, G, | E, E, A,/ G,/ | F,2 F, | G,2 F,/ D,/ | D, G, G, | F, F, F, | G,2 G, | G, A, C | B, A, B, | G, G, F, | G,2 G,3/4 A,1/4 | B,2 G,3/4 A,1/4 | B,2 B,3/4 G,1/4 | G, F, G, | F,2 F,3/4 G,1/4 | A,2 F,3/4 G,1/4 | A,2 A,/ F,/ | G, G, F, | G,2 G, | G,2 F,/ D,/ | D, G, G, | F, F, F, | G,2 G, | G, A, C | B, A, B, | G, G, F, | G,3 |]
+[V:B] G,, | G,, B,, D,/ D,/ | G,, G,, B,, | D, D, D, | G,2 G, | C, C, C, | G,, B,, G,, | A,, A,, ^C, | D,2 D, | G,, B,, D,/ D,/ | G,, G,, B,, | D, D, D, | G,2 G, | C, C, C, | D, D, D, | D, D, D, | G,,2 G,3/4 G,1/4 | G,2 G,3/4 G,1/4 | G,2 G,3/4 G,,1/4 | B,, A,, G,, | D,2 D,3/4 D,1/4 | D,2 D,3/4 D,1/4 | D,2 D,/ C,/ | B,, B,, A,, | G,,2 G,, | G,, B,, D,/ D,/ | G,, G,, B,, | D, D, D, | G,2 G, | C, C, C, | D, D, D, | D, D, D, | G,,3 |]

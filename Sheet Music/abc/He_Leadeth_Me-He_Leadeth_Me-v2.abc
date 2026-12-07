@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (He_Leadeth_Me-He_Leadeth_Me-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:HE LEADETH ME
+C:Bradbury, W.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G | E3/2 D/ C G | A F F A | G3/2 E/ E (D/ C/) | E E D2 | G E3/2 D/ C | G A F c | (B/ A/) G E (E/ D/) | (C/ D/) E3/2 D/ C | G G c B | d c (B/ A/) G | A G E (E/ D/) | (C/ D/) E E D- | D G G c | B d c (B/ A/) | G A G E | (E/ D/) (C/ D/) E3/2 D/ | C4 |]
+w: 1.~He lead- eth me, O bless- èd thought! O words with heav'n- ly _ com- fort fraught! What- e'er I do, wher- e'er I be Still _ 'tis God's hand _ that _ lead- eth me. He lead- eth me, He lead- eth _ me, By His own hand _ He _ lead- eth me; _ His faith- ful fol- low'r I would _ be, For by His hand _ He _ lead- eth me.
+w: 2.~Some- times mid scenes of deep- est gloom, Some- times where E- den's _ bow- ers bloom, By wa- ters still, ov'r troub- led sea, Still _ 'tis His hand _ that _ lead- eth me. He lead- eth me, He lead- eth _ me, By His own hand _ He _ lead- eth me; _ His faith- ful fol- low'r I would _ be, For by His hand _ He _ lead- eth me.
+w: 3.~Lord, I would place my hand in Thine, Nor ev- er mur- mur _ nor re- pine; Con- tent, what- ev- er lot I see, Since _ 'tis my God _ that _ lead- eth me. He lead- eth me, He lead- eth _ me, By His own hand _ He _ lead- eth me; _ His faith- ful fol- low'r I would _ be, For by His hand _ He _ lead- eth me.
+w: 4.~And when my task on earth is done, When by Thy grace the _ vic- t'ry's won, E'en death's cold wave I will not flee, Since _ God through Jor- _ dan _ lead- eth me. He lead- eth me, He lead- eth _ me, By His own hand _ He _ lead- eth me; _ His faith- ful fol- low'r I would _ be, For by His hand _ He _ lead- eth me.
+[V:A] E | C3/2 G,/ G, C | C C C F | E3/2 C/ C G, | C C B,2 | B, C3/2 G,/ G, | C C F F | F E C C/ B,/ | A,/ B,/ C3/2 B,/ C | E E C D | G G F E | F E C C/ B,/ | A,/ B,/ C C B,- | B, B, C C | D G G F | E F E C | C/ B,/ A,/ B,/ C3/2 B,/ | C4 |]
+[V:T] G, | G,3/2 F,/ E, E, | F, A, A, C | C3/2 G,/ G, F,/ E,/ | G, G, G,2 | G, G,3/2 F,/ E, | E, F, A, A, | C C G, A, | E, G,3/2 F,/ E, | G, C G, G, | B, C C C | C C G, A, | E, G, G, G,- | G, F, E, G, | G, B, C C | C C C G, | A, E, G,3/2 F,/ | E,4 |]
+[V:B] C, | C,3/2 C,/ C, C, | F, F, F, F, | C,3/2 C,/ C, C, | G,, G,, G,,2 | G,, C,3/2 C,/ C, | C, F, F, F, | F, C, C, A,, | A,, G,,3/2 G,,/ C, | C, C, E, G, | F, E, F, C, | C, C, C, A,, | A,, G,, G,, G,,- | G,, G,, C, E, | G, F, E, F, | C, C, C, C, | A,, A,, G,,3/2 G,,/ | C,4 |]

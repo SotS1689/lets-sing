@@ -1,0 +1,19 @@
+% Source: transcribed from the app's own MIDI (The_Day_of_Resurrection-LANCASHIRE-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:LANCASHIRE
+C:Henry T. Smart
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G | G E F A | G2 E c | c F G A | D3 G | G E F A | G2 E E | D B A ^F | G3 G | G E C c | (c3/2 A/) F A | A ^F D d | (d2 B) G | c c c c | c2 B A | G E D B, | C4 |]
+w: 1.~The day of res- ur- rec- tion! Earth, tell it out a- broad; The Pas- so- ver of glad- ness, The Pas- so- ver of God. From death to life e- ter- _ nal, From this world to the sky, _ Our Christ hath brought us o- ver With hymns of vic- to- ry.
+w: 2.~Our hearts be pure from e- vil, That we may see a- right The Lord in rays e- ter- nal Of re- sur- rec- tion\-- light; And, lis- tening to his ac- _ cents, May hear, so calm and plain, _ His own "All hail!" and hear- ing, May raise the vic- tor strain.
+[V:A] C | C C C C | C2 C E | F C C C | B,3 B, | C C C C | C2 C C | B, D C C | B,3 B, | C C G, E | F2 C ^C | D D A, ^F | G3 D | C C D E | F2 C C | C C G, G, | G,4 |]
+[V:T] E, | E, G, A, F, | E,2 G, G, | F, C B, A, | G,3 F, | E, ^A, =A, F, | E,2 G, G, | G, G, ^F, A, | G,3 F, | E, ^A, A, A, | A,3/2 C/ A, G, | ^F, C C C | B,2 D B, | C G, A, ^A, | C2 C F, | E, G, F, D, | E,4 |]
+[V:B] C, | C, C, C, C, | C,2 C, ^A,, | A,, A,, G,, F,, | G,,3 G,, | C, C, C, C, | C,2 C, C, | D, D, D, D, | G,,3 G,, | C, G, E, C, | F,,2 F, E, | D, A, ^F, D, | G,,2 G, F, | E, E, F, G, | A,2 F, F,, | G,, G,, G,, G,, | C,4 |]

@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (All_Glory_Laud_and_Honor-Valet_Will_Ich_Dir_Geben_or_St_Theodulph-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:VALET WILL ICH DIR GEBEN OR ST. THEODULPH
+C:Teschner, M.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] B, | F F G A | B2 B d | c B B A | B3 B, | F F G A | B2 B d | c B B A | B3 B | d d c B | (A G) F A | B A G G | F3 F | D F G F | (F E) D F | E D C C | B,4 |]
+w: 1.~All glo- ry, laud and hon- or, To Thee, Re- deem- er, King, To Whom the lips of child- ren Made sweet ho- san- nas ring. Thou art the King of Is- _ rael, Thou Da- vid's ro- yal Son, Who in the Lord's Name com _ est, The King and Bless- ed One.
+w: 2.~All glo- ry, laud and hon- or, To Thee, Re- deem- er, King, To Whom the lips of child- ren Made sweet ho- san- nas ring. The com- pa- ny of an- _ gels Are prais- ing Thee on High, And mor- tal men and all _ things Cre- a- ted make re- ply.
+w: 3.~All glo- ry, laud and hon- or, To Thee, Re- deem- er, King, To Whom the lips of child- ren Made sweet ho- san- nas ring. The peo- ple of the He- _ brews With palms be- fore Thee went; Our prayer and praise and an- _ thems Be- fore Thee we pre- sent.
+w: 4.~All glo- ry, laud and hon- or, To Thee, Re- deem- er, King, To Whom the lips of child- ren Made sweet ho- san- nas ring. To Thee, be- fore Thy pas- _ sion, They sang their hymns of praise; To Thee, now high e- xalt _ ed, Our me- lo- dy we raise.
+w: 5.~All glo- ry, laud and hon- or, To Thee, Re- deem- er, King, To Whom the lips of child- ren Made sweet ho- san- nas ring. Thou didst ac- cept their prais- _ es; Ac- cept the prayers we bring, Who in all good de- light _ est, Thou good and gra- cious King.
+[V:A] B, | C B, B, E | E D/ C/ D F | F/ E/ D C C | D3 B, | C B, B, E | E D/ C/ D F | F/ E/ D C C | D3 D | F G/ F/ =E F/ G/ | F =E F F | D/ =E/ F F E | F3 C | B, B, E D | C A, B, B, | B, B, B, A, | B,4 |]
+[V:T] D, | F, D, E, F, | F,2 F, B, | A, B, G, F, | F,3 D, | F, D, E, F, | F,2 F, B, | A, B, G, F, | F,3 F, | B, B,/ A,/ G, D | C B, A, D | B, C D C/ B,/ | A,3 F, | F, B, B, B, | F,2 F, F, | G, F, F,3/2 E,/ | D,4 |]
+[V:B] B,, | A,, B,, E, C, | B,,2 B,, B,, | F, G, E, F, | B,,3 B,, | A,, B,, E, C, | B,,2 B,, B,, | F, G, E, F, | B,,3 B,, | B,, B,, C, D,/ =E,/ | F, C, D, D, | G,, A,, B,, C, | F,3 A,, | B,, D, E, B,, | A,, F,, B,, D, | E, B,, F,, F,, | B,,4 |]

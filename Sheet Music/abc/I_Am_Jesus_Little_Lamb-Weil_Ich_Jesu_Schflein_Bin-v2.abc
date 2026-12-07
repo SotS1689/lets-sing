@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (I_Am_Jesus_Little_Lamb-Weil_Ich_Jesu_Schflein_Bin-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:WEIL ICH JESU SCHÄFLEIN BIN
+C:from Bruder Choral-Buch, 1784
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G c | A A G F | E2 G c | A A G F | E2 G c | A A A d | B G G c | A A A d | B G c G | A G F E | D2 G c | A d c B | c4 |]
+w: 1.~I am Je- sus' lit- tle lamb, Ev- er glad at heart I am; For my Shep- herd gen- tly guides me, Knows my need, and well pro- vides me, Loves me ev- 'ry day the same, Ev- en calls me by my name.
+w: 2.~Day by day, at home, a- way, Je- sus is my Staff and Stay. When I hun- ger, Je- sus feeds me, In- to pleas- ant pas- tures leads me; When I thirst, He bids me go Where the qui- et wa- ters flow.
+w: 3.~Who so hap- py as I am, Ev- en now the Shep- herd's lamb? And when my short life is end- ed, By His an- gel host at- tend- ed, He shall fold me to His breast, There with- in His arms to rest.
+[V:A] E E | C C B, D | C2 E E | C C B, D | C2 E C | C C D D | D D E C | C C D D | D D E C | C B, A, C | B,2 C C | C F E D | E4 |]
+[V:T] C G, | F, F, D, G, | G,2 C G, | F, F, D, G, | G,2 C G, | F, F, ^F, A, | G, B, C G, | F, F, ^F, A, | G, B, G, E, | F, D, D, G, | G,2 E, G, | F, A, G, G, | G,4 |]
+[V:B] C, C, | F,, F,, G,, B,, | C,2 C, C, | F,, F,, G,, B,, | C,2 C, E, | F, F, D, ^F, | G, G, C, E, | F, F, D, ^F, | G, G, C, C, | F,, G,, D, E, | G,2 C, E, | F, D, G, G,, | C,4 |]

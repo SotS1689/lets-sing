@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (God_That_Madest_Earth_and_Heaven-Ar_Hyd_Y_Nos-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:AR HYD Y NOS
+C:Welsh
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] F3/2 E/ D F | G3/2 F/ E C | D2 E3/2 E/ | F4 | F3/2 E/ D F | G3/2 F/ E C | D2 E3/2 E/ | F4 | B A B c | d c B A | B3/2 A/ G F | A G F E | F3/2 E/ D F | G3/2 F/ E C | D2 E3/2 E/ | F4 |]
+w: 1.~God, that ma- dest earth and Hea- ven, dark- ness and light; Who the day for toil hast giv- en, for rest the night; May Thine an- gel guards de- fend us, Slum- ber sweet Thy mer- cy send us; Ho- ly dreams and hopes at- tend us, all through the night.
+w: 2.~And when morn a- gain shall call us, to run life's way, May we still, what- e'er be- fall us, Thy will o- bey. From the pow'r of e- vil hide us, In the nar- row path- way guide us, Nor Thy smile be e'er de- nied us all through the day.
+w: 3.~Guard us wa- king, guard us sleep- ing, and when we die, May we in Thy might- y keep- ing all peace- ful lie; When the last dread call shall wake us, Do not Thou, our God, for- sake us, But to reign in glo- ry take us with Thee on high.
+[V:A] A,3/2 C/ B, B, | =B,3/2 D/ C C | B,2 B,3/2 B,/ | A,4 | A,3/2 C/ B, B, | =B,3/2 D/ C C | B,2 B,3/2 B,/ | A,4 | F F F F | F F E F | E3/2 F/ E D | D D C C | C3/2 C/ B, B, | =B,3/2 D/ C C | B,2 B,3/2 B,/ | A,4 |]
+[V:T] F,3/2 F,/ F, F, | D, G, G, F, | F, G, G,3/2 G,/ | F,4 | F,3/2 F,/ F, F, | D, G, G, F, | F,2 G,3/2 G,/ | F,4 | B, C B, A, | B, C C C | C3/2 C/ B, A, | B, B, A, G, | F,3/2 F,/ F, F, | D, G, G, F, | F, G, G,3/2 G,/ | F,4 |]
+[V:B] F,,3/2 A,,/ B,, D, | G,,3/2 =B,,/ C, A,, | B,, G,, C,3/2 C,/ | F,,4 | F,,3/2 A,,/ B,, D, | G,,3/2 =B,,/ C, A,, | B,, A,,/ G,,/ C,3/2 C,/ | F,,4 | D, C, D, F, | B, A, G, F, | G,3/2 F,/ C, D, | B,, B,, C, C,/ B,,/ | A,,3/2 A,,/ B,, D, | G,,3/2 =B,,/ C, A,, | B,, G,, C,3/2 C,/ | F,,4 |]

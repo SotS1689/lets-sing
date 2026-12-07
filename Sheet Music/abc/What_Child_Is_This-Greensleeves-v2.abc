@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (What_Child_Is_This-Greensleeves-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:GREENSLEEVES
+C:English
+M:6/8
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Em
+[V:S] E/ G A/ | (B3/4 c1/4) B/ A F/ | (D3/4 E1/4) F/ G E/ | (E3/4 ^D1/4) E/ F3/2 | B, E/ G A/ | (B3/4 c1/4) B/ A F/ | (D3/4 E1/4) F/ (G3/4 F1/4) E/ | (^D3/4 ^C1/4) D/ E3/2 | E3/2 d3/2 | (d3/4 ^c1/4) B/ A F/ | (D3/4 E1/4) F/ G E/ | (E3/4 ^D1/4) E/ F D/ | B,3/2 d3/2 | (d3/4 ^c1/4) B/ A F/ | (D3/4 E1/4) F/ (G3/4 F1/4) E/ | (^D3/4 ^C1/4) D/ E3/2 | E3 |]
+w: 1.~What Child is this _ who, laid to rest _ On Ma- ry's lap _ is sleep- ing? Whom an- gels greet _ with an- thems sweet, _ While shep- _ herds watch _ are keep- ing? This, this _ is Christ the King, _ Whom shep- herds guard _ and an- gels sing; Haste, haste, _ to bring Him laud, _ The Babe, _ the Son _ of Ma- ry.
+w: 2.~Why lies He in _ such mean e- state, _ Where ox and ass _ are feed- ing? Good Christ- ians, fear, _ for sin- ners here _ The si- _ lent Word _ is plead- ing. Nails, spear _ shall pierce Him through, _ The cross be borne _ for me, for you. Hail, hail _ the Word made flesh, _ The Babe, _ the Son _ of Ma- ry.
+w: 3.~So bring Him in- _ cense, gold and myrrh, _ Come pea- sant, king _ to own Him; The King of kings _ sal- va- tion brings, _ Let lov- _ ing hearts _ en- throne Him. Raise, raise _ a song on high, _ The vir- gin sings _ her lul- la- by. Joy, joy _ for Christ is born, _ The Babe, _ the Son _ of Ma- ry.
+[V:A] B,/ E D/ | D G/ F D/ | D3/4 E1/4 C/ B, B,/ | A, E/ ^D3/2 | B, B,/ E D/ | D G/ F D/ | D3/4 E1/4 C/ B, C/ | B, B,/ B,3/2 | B,3/2 F3/2 | B3/4 A1/4 G/ F D/ | D3/4 E1/4 C/ B, B,/ | A, A,/ ^D B,/ | B,3/2 F3/2 | B3/4 A1/4 G/ F D/ | D3/4 E1/4 C/ B, C/ | B, B,/ B,3/2 | B,3 |]
+[V:T] G,/ B, A,/ | G, B,/ D A,/ | F, A,/ G, G,/ | E, E,/ B,3/2 | B, G,/ B, A,/ | G, B,/ D A,/ | F, A,/ G, A,/ | F, F,/ G,3/2 | G,3/2 B,3/2 | D D/ D A,/ | F, A,/ G, G,/ | A, E,/ B, F,/ | B,3/2 B,3/2 | D D/ D A,/ | F, A,/ G, A,/ | F, F,/ A,3/2 | G,3 |]
+[V:B] E,/ E, F,/ | G, G,/ D, D,/ | D, ^D,/ E, E,/ | C, C,/ B,,3/2 | B, E,/ E, F,/ | G, G,/ D, D,/ | D, ^D,/ E, A,,/ | B,, B,,/ E,3/2 | E,3/2 B,3/2 | G, G,/ D, D,/ | D, ^D,/ E, E,/ | C, C,/ B,, B,,/ | B,,3/2 B,3/2 | G, G,/ D, D,/ | D, ^D,/ E, A,,/ | B,, B,,/ E,3/2 | E,3 |]

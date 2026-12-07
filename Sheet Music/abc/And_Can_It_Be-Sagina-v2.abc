@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (And_Can_It_Be-Sagina-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:SAGINA
+C:Thomas Campbell
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G2 G3/2 A/ | B3 d | (c E) (F A) | G3 D | (E A) (F D) | G2 (A G) | F2 E2 | D4 | D2 F G | (G2 F) D | G2 B2 | A3 D | (E G2) E | (D G2) A | B2 A2 | G4 | B2 A D | G2 (A B) | (c E) (A G) | (F3/2 E/ D) D | (B, D G) D | (E G c) E | (F A d) F | G3 G | B2 B2 | A3 A | c2 c2 | B3 B | e2 e2 | d2 (c A) | G2 F2 | G4 |]
+w: 1.~And can it be that I _ should _ gain An in- _ terest _ in the _ Sa- vior’s blood? Died He for me, _ who caused His pain— For me, _ who Him _ to death pur- sued? A- ma- zing love! How _ can _ it _ be, _ _ That Thou, _ _ my God, _ _ shouldst die _ _ for me? A- ma- zing love! How can it be, That Thou, my God, shouldst _ die for me?
+w: 2.~’Tis mys- tery all: th’Im- mor- _ tal _ dies: Who can _ ex- _ plore His _ strange de- sign? In vain the first- _ born ser- aph tries To sound _ the depths _ of love di- vine. ’Tis mer- cy all! Let _ earth _ a- _ dore, _ _ Let an- _ _ gel minds _ _ in- quire _ _ no more. ’Tis mer- cy all! Let earth a- dore; Let an- gel minds in- _ quire no more.
+w: 3.~He left His Fa- ther’s throne _ a- _ bove So free, _ so _ in- fi- _ nite His grace— Emp- tied Him- self _ of all but love, And bled _ for A- _ dam’s help- less race: ’Tis mer- cy all, im- _ mense _ and _ free, _ _ For O _ _ my God, _ _ it found _ _ out me! ’Tis mer- cy all, im- mense and free, For O my God, it _ found out me!
+w: 4.~Long my im- pris- oned spi- _ rit _ lay, Fast bound _ in _ sin and _ na- ture’s night; Thine eye diff- used _ a quick- ening ray— I woke, _ the dun- _ geon flamed with light; My chains fell off, my _ heart _ was _ free, _ _ I rose, _ _ went forth, _ _ and fol- _ _ lowed Thee. My chains fell off, my heart was free, I rose, went forth, and _ fol- lowed Thee.
+w: 5.~Still the small in- ward voice _ I _ hear, That whis- _ pers _ all my _ sins for- given; Still the a- ton- _ ing blood is near, That quenched _ the wrath _ of hos- tile Heaven. I feel the life His _ wounds _ im- _ part; _ _ I feel _ _ the Sa- _ _ vior in _ _ my heart. I feel the life His wounds im- part; I feel the Sa- vior _ in my heart.
+w: 6.~No con- dem- na- tion now _ I _ dread; Je- sus, _ and _ all in _ Him, is mine; A- live in Him, _ my liv- ing head, And clothed _ in right- _ eous- ness di- vine, Bold I ap- proach th’e- _ ter- _ nal _ throne, _ _ And claim _ _ the crown, _ _ through Christ _ _ my own. Bold I ap- proach th’e- ter- nal throne, And claim the crown, through _ Christ my own.
+[V:A] B,2 D3/2 D/ | D3 D | E C C2 | B,3 B, | C2 A,2 | D2 D2 | D2 ^C2 | D4 | D2 D D | D3 D | D2 D2 | D3 D | C E2 C | D3 E | D2 C2 | B,4 | D2 D D | D2 D2 | E E E2 | D2 D A, | B,3 B, | C E2 E | D3 C | B,3 G | B2 D2 | D D D A | c2 D2 | D D D B | e G G G | G2 E2 | D2 C2 | B,4 |]
+[V:T] D,2 G,3/2 F,/ | G,3 B, | A,2 A, F, | G,3 G, | G, E, A, F, | G,2 C B, | A,2 G,2 | F,4 | F,2 A, B, | B,2 A, F, | G,2 G,2 | F,3 G, | G,3 G, | G,3 G, | G,2 F,2 | G,4 | G,2 F, F, | G,2 F, G, | G,2 E, A, | A,3/2 G,/ F, F, | G,3 G, | G,3 A, | A, F,2 A, | G,3 z | z2 G,2 | F, F, F, z | z2 F,2 | G, B, B, z | z C C C | B,2 A, C | B,2 A,2 | G,4 |]
+[V:B] G,,2 B,,3/2 D,/ | G, D, B,, G,, | C,2 D,2 | G,,3 G,, | C,2 D, C, | B,,2 F,, G,, | A,,2 A,,2 | D,4 | D,2 D, D, | D,3 C, | B,,2 G,,2 | D,3 B,, | C,3 C, | B,,3 C, | D,2 D,2 | G,,4 | G,,2 D, C, | B,,2 A,, G,, | C,2 ^C,2 | D,3 D, | G,,3 G,, | C,3 C, | D,3 D, | G,,3 z | z2 G,,2 | D, D, D, z | z2 D,2 | G, G, G, z | z C, E, C, | G,2 C,2 | D,2 D,2 | G,,4 |]

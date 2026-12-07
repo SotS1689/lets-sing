@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Open_Now_Thy_Gates_of_Beauty-Unser_Herrscher_or_Neander-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:UNSER HERRSCHER OR NEANDER
+C:Neander, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] B,3/2 C/ | D B, D E | F F B (A/ G/) | F d c c | B2 B,3/2 C/ | D B, D E | F F B (A/ G/) | F d c c | B2 d d | c c B (B | A) A G3/2 G/ | F B c A | B4 |]
+w: 1.~Op- en now thy gates of beau- ty, Zi- on, _ let me en- ter there, Where my soul in joy- ful du- ty Waits for _ Him Who an- swers prayer. Oh, how bless- èd is this _ place, Filled with so- lace, light and grace!
+w: 2.~Lord, my God, I come be- fore Thee, Come Thou _ al- so un- to me; Where we find Thee and a- dore Thee, There a _ heav'n on earth must be. To my heart, oh, en- ter _ Thou, Let it be Thy tem- ple now!
+w: 3.~Here Thy praise is glad- ly chant- ed, Here Thy _ seed is du- ly sown; Let my soul, where it is plant- ed, Bring forth _ pre- cious sheaves a- lone, So that all I hear may _ be Fruit- ful un- to life in me.
+w: 4.~Thou my faith in- crease and quick- en, Let me _ keep Thy gift di- vine, How- so- e'er temp- ta- tions thick- en; May Thy _ Word still o'er me shine As my guid- ing star through _ life, As my com- fort in my strife.
+w: 5.~Speak, O God, and I will hear Thee, Let Thy _ will be done in- deed; May I un- dist- urbed draw near Thee While Thou _ dost Thy peo- ple feed. Here of life the foun- tain _ flows, Here is balm for all our woes.
+[V:A] B,3/2 C/ | B, B, B, B, | C C B, B, | B, F G F | D2 B,3/2 C/ | B, B, B, B, | C C B, B, | B, F G F | D2 F F | F F D D | D D B,3/2 E/ | D D C C | D4 |]
+[V:T] D,3/2 F,/ | F, F, F, G, | A, A, B, B, | B, B, B, A, | F,2 D,3/2 F,/ | F, F, F, G, | A, A, B, B, | B, B, B, A, | F,2 B, B, | B, A, G, G, | G, _G, =G,3/2 B,/ | B, B, G, F, | F,4 |]
+[V:B] B,,3/2 A,,/ | B,, D, B,, G,, | F,, F, G, F,/ E,/ | D, B,, E, F, | B,,2 B,,3/2 A,,/ | B,, D, B,, G,, | F,, F, G, F,/ E,/ | D, B,, E, F, | B,,2 B,, D,/ E,/ | F, F, G, B,,/ C,/ | D, D, E,3/2 E,/ | B,, G, E, F, | B,,4 |]

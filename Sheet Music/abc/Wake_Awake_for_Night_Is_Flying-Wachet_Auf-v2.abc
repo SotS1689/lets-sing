@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (Wake_Awake_for_Night_Is_Flying-Wachet_Auf-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:WACHET AUF
+C:Nicolai, P.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] C E G3/2 G/ | G G A2 | G3 G | c G c/ d/ e | d (c B A) | G3 G | c G A E | (F/ E/) D C2 | C E G3/2 G/ | G G A2 | G3 G | c G c/ d/ e | d (c B A) | G3 G | c G A E | (F/ E/) D C2 | G G3/2 F/ E | D C3 | G G3/2 F/ E | D C D E | F E3 | G A B c | (c/ d/) e d c | G (c G/) G/ A | E (F/ E/) D C |]
+w: 1.~Wake, a- wake, for night fly- is ing; The watch- men on the heights are cry- _ _ ing: A- wake, Je- ru- sa- lem, _ at last! Mid- night hears the wel- voi- come ces And at the thril- ling cry re- joi- _ _ ces; Come forth, ye vir- gins, night _ is past; The Bride- groom comes, a- wake; Your lamps with glad- ness take; A- lle- lu- ia! And for His mar- riage _ feast pre- pare For ye _ must go and meet _ Him there.
+w: 2.~Zi- on hears the watch- sing- men ing, And all her heart with joy is spring- _ _ ing; She wakes, she ri- ses from _ her gloom; For her Lord comes down glo- all rious, The strong in grace, in truth vic- tor- _ _ ious. Her Star is ris'n, her Light _ is come. Ah come, Thou bless- ed One, God's own be- lo- ved Son: A- lle- lu- ia! We fol- low till the _ halls we see Where Thou _ hast bid us sup _ with Thee
+w: 3.~Now let all the heav'ns dore a- Thee, And saints and an- gels sing be- fore _ _ Thee, With harp and cym- bal's clear- _ est tone; Of one pearl each shin- por- ing tal, Where we are with the choir im- mor- _ _ tal Of an- gels round Thy dazz- _ ling throne; Nor eye hath seen, nor ear hath yet a- ttained to hear What there is ours, but we re- joice and _ sing to Thee Our hymn _ of joy e- ter- _ nal- ly.
+[V:A] G, C E D | E D E D | D3 D | G G/ F/ E/ F/ G | G A A/ G ^F/ | D3 E | F E C C | C B, G,2 | G, C E D | E D E D | D3 D | G G/ F/ E/ F/ G | G A A/ G ^F/ | D3 E | F E C C | C B, G,2 | D E3/2 D/ G,/ A,/ | B, A,3 | B,/ C/ D D D/ C/- | C/ B,/ G, B, C | C/ B,/ C3 | E E/ D/ D/ E/ E | E/ F/ G3/2 F/ E | E/ F/ G/ F/ G/ E/ F | C C B, G, |]
+[V:T] E, G, C B, | C G, G, ^F, | B,3 B, | C C G, C | D D D3/2 A,/ | B,3 C | C C/ ^A,/ =A, A, | A,/ G,/ F, E,2 | E, G, C B, | C G, G, ^F, | B,3 B, | C C G, C | D/ D/ D D3/2 A,/ | B,3 C | C C/ ^A,/ =A, A, | A,/ G,/ F, E,2 | G, C/ B,/ A,/ B,/ C | G,/ F,/ E,3 | G, G,/ A,/ B, G,/ A,/- | A,/ G,/ E, G,/ G,/ G, | A,/ F,/ G,3 | C C B, A, | C C B, C | C G, C C- | C/ B,/ A,/ G,/ F, E, |]
+[V:B] C, C, C,/ E,/ G,/ F,/ | E,/ D,/ C,/ B,,/ C,/ A,,/ D, | G,,3 G,/ F,/ | E,/ F,/ E,/ D,/ C, C | B,/ A,/ G,/ ^F,/ G, D, | G,,3 C,/ ^A,,/ | A,,/ B,,/ C, F,/ G,/ A, | D, G,, C,2 | C, C, C,/ E,/ G,/ F,/ | E,/ D,/ C,/ B,,/ C,/ A,,/ D, | G,,3 G,/ F,/ | E,/ F,/ E,/ D,/ C, C | B,/ A,/ G,/ ^F,/ G, D, | G,,3 C,/ ^A,,/ | A,,/ B,,/ C, F,/ G,/ A, | D, G,, C,2 | B,, C, D, E,/ F,/ | G,/ G,,/ A,,3 | E, B,,/ A,,/ G,, C,/ A,,/ | F,,/ G,,/ C, G,/ F,/ E, | D, C,3 | C ^F, ^G, A, | A, E,/ F,/ G, A,, | C,/ D,/ E,/ D,/ E,/ C,/ F,/ G,/ | A, D, G,, C, |]

@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Holy_Holy_Holy-Nicaea-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:NICAEA
+C:Dykes, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D D F F | A2 A2 | B B B B | A2 F2 | A3/2 A/ A A | d d c A | E A B3/2 A/ | A4 | D D F F | A A A2 | B3/2 B/ B B | A2 F2 | d2 A A | B2 F2 | G E E3/2 D/ | D4 |]
+w: 1.~Ho- ly, ho- ly, ho- ly! Lord _ God Al- migh- ty! Ear- ly in the morn- _ ing our song shall rise to Thee; Ho- ly, ho- ly, ho- _ ly, mer- ci- ful and might- y! God in three Per- sons, bless- ed Tri- ni- ty!
+w: 2.~Ho- ly, ho- ly, ho- ly! All the saints a- dore Thee, Cast- ing down their gold- en crowns a- round the glass- y sea; Che- ru- bim and ser- a- phim fall- ing down be- fore Thee, Who was, and is, and ev- er- more shall be.
+w: 3.~Ho- ly, ho- ly, ho- ly! though the dark- ness hide Thee, Though the eye of sin- ful man Thy glor- y may not see; On- ly Thou art ho- _ ly; there is none be- side Thee, Per- fect in pow'r, in love, and pur- it- y.
+w: 4.~Ho- ly, ho- ly, ho- ly! Lord _ God Al- might- y! All Thy works shall praise Thy Name, in earth, and sky, and sea; Ho- ly, ho- ly, ho- _ ly; mer- ci- ful and might- y! God in three Per- sons, bless- ed Tri- ni- ty!
+[V:A] A, A, D D | C E D C | B, C D E | F2 D2 | E E F E | D E E F | E C D3/2 C/ | C4 | A, A, D D | C E D C | B, C D E | F2 D2 | D2 D D | D2 D =C | B, B, C3/2 D/ | D4 |]
+[V:T] F, F, D, D, | E, G, F, A, | G, A, B, C | D A, A,2 | A, A, A, A, | F, ^G, A, A, | C A, ^G,3/2 A,/ | A,2 G,2 | F, F, D, D, | E, G, F, A, | G, A, B, C | D A, F,2 | F, G, A, =C | B,2 A,2 | G, G, G,3/2 F,/ | F,4 |]
+[V:B] D, D, B,, B,, | A,,2 D,2 | G,, G,, G, G, | D,2 D,2 | C, C, D, C, | B,, B,, C, D, | E, E, E,3/2 A,,/ | A,,4 | D, D, B,, B,, | A,, A,, D,2 | G,,3/2 G,,/ G, G, | D,2 D,2 | B,,2 F,, F,, | G,,2 D,2 | G,, G,, A,,3/2 D,/ | D,4 |]

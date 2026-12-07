@@ -1,0 +1,27 @@
+% Source: transcribed from the app's own MIDI (By_Grace_Im_Saved-O_Dass_Ich_Tansend_Zungen-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:O DASS ICH TANSEND ZUNGEN
+C:König, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] B G B | c B A G | F2 E G | F E F G | A G F2- | F B G B | c B A G | F2 E G | F E F G | A G F2- | F F F F | G B B =A | B B G E | c A G F | E4 |]
+w: 1.~By grace I'm saved, grace free and bound- less; My soul, be- lieve and doubt it not; _ Why stag- ger at this word of pro- mise? Hath Scrip- ture ev- er false- hood taught? _ Nay; then this word must true re- main: By grace thou, too, shalt Heav'n ob- tain.
+w: 2.~By grace! None dare lay claim to mer- it; Our works and con- duct have no worth, _ God in His love sent our Re- deem- er, Christ Je- sus, to this sin- ful earth; _ His death did for our sins a- tone, And we are saved by grace a- lone.
+w: 3.~By grace! O, mark this word of pro- mise When thou art by thy sins op- pressed, _ When Sa- tan plagues thy troub- led con- science, And when thy heart is seek- ing rest. _ What rea- son can- not com- pre- hend God by His grace to thee doth send.
+w: 4.~By grace His Son, on earth ap- pear- ing, Vouch- safed be- neath thy woe to bend; _ Hadst thou, dam- na- tion just- ly fear- ing, Done aught to ren- der Him thy friend? _ Was't not that He thy wel- fare sought, And but by grace de- liv'r- ance wrought?
+w: 5.~By grace! This ground of faith is cer- tain; So long as God is true, it stands. _ What saints have penned by in- spi- ra- tion, What in His Word our God com- mands, _ What our whole faith must rest up- on, Is grace a- lone, grace in His Son.
+w: 6.~By grace! but think not, thou who liv- est Se- cure- ly on in god- less ways, _ That thou, though all are called, re- cei- vest The pro- mised rest that wakes our praise: _ By grace none find in heaven a place Who live in sin in hope of grace.
+w: 7.~By grace! They who have heard this sen- tence Must bid hy- po- cri- sy fare- well; _ For on- ly af- ter deep re- pen- tance The soul what grace im- ports can tell; _ To sin while grace a tri- fle seems, To faith it bright with glo- ry beams.
+w: 8.~By grace the ti- mid hearts that lan- guish, Find ac- cess to the Fa- ther's heart, _ When con- flicts fierce and bit- ter an- guish Bid all their joy and hopes de- part. _ Where, of- times, should I strength ob- tain, Bid grace my an- chor not re- main!
+w: 9.~By grace! on this in death I'll rest me, Re- joic- ing e'en though feel- ing naught; _ I know my sin it oft op- pressed me But Him, too, who my soul hath bought: _ My heart e- xults grief flees a- pace Be- cause my soul is saved by grace.
+w: 10.~By grace! O sin and Sa- tan hear it! I bear my flag of faith in hand, _ And pass, in spite of doubts, nor fear it, The Red Sea to the pro- mised land; _ I hold the word my Sa- vior taught As cer- tain, whe- ther felt or not.
+[V:A] E D E | C D E E | E D E E | D C C E | E E D2- | D E D E | C D E E | E D E E | D C C E | E E D2- | D B, =A, B, | B, B, C C | D F E E | E F E D | B,4 |]
+[V:T] G, B, G, | A, F, A, B, | B,3/2 A,/ G, B, | B, G, A, B, | C B, B,2- | B, G, B, G, | A, F, A, B, | B,3/2 A,/ G, B, | B, G, A, B, | C B, B,2- | B, D, E, F, | E, F, G, F, | F, B, B, G, | A, C B,3/2 A,/ | G,4 |]
+[V:B] E, G, E, | A,, B,, C, E, | B,,2 E, E, | B,, C, F, E, | A,, E, B,,2- | B,, E, G, E, | A,, B,, C, E, | B,,2 E, E, | B,, C, F, E, | A,, E, B,,2- | B,, B,, C, D, | E, D, E, F, | B,, D, E, E, | A,, A,, B,, B,, | E,4 |]

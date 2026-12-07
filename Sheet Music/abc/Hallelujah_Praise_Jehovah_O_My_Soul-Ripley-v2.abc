@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Hallelujah_Praise_Jehovah_O_My_Soul-Ripley-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:RIPLEY (GREGORIAN)
+C:from Gregorian Chant &Mason
+M:3/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D F | A3 F G B | A2 F2 A D | G F E2 E2 | D4 D F | A3 F G B | A2 F2 A D | G F E2 E2 | D4 d c | d3 A B B | A2 A2 d c | d3 A B B | A4 D F | A3 F G B | A2 F2 A D | G F E2 E2 | D4- D2 |]
+w: 1.~Hal- le- lu- jah, praise Je- ho- vah, O my soul, Je- ho- vah praise; I will sing the glo- rious prai- ses Of my God through all my days. Put no con- fi- dence in prin- ces, Nor for help on man de- pend; He shall die, to dust re- tur- ning, And his pur- po- ses shall end. _
+w: 2.~Hap- py is the man that choo- ses Is- rael's God to be his aid; He is blest whose hope of bles- sing On the Lord his God is stayed. Heav'n and earth the Lord cre- a- ted, Seas and all that they con- tain; He de- li- vers from op- pres- sion, Righ- teous- ness He will main- tain. _
+w: 3.~Food He dai- ly gives the hun- gry, Sets the mour- ning pris'n- er free, Rai- ses those bowed down with an- guish, Makes the sight- less eye to see. Well Je- ho- vah loves the righ- teous, And the stran- ger He be- friends, Helps the fa- ther- less and wi- dow, Judg- ment on the wi- cked sends. _
+w: 4.~Hal- le- lu- jah, praise Je- ho- vah, O my soul, Je- ho- vah praise; I will sing the glo- rious prai- ses Of my God through all my days. O- ver all God reigns fo- re- ver, Through all a- ges He is King; Un- to Him, your God, O Zi- on, Joy- ful hal- le- lu- jahs sing. _
+[V:A] D D | F3 D D G | F2 D2 D A, | B,/ C/ D D2 C2 | D4 D D | F3 D D G | F2 D2 D A, | B,/ C/ D D2 C2 | D4 F G | A3 F G G | F2 F2 F G | A3 F G G | F4 D D | F3 D D G | F2 D2 D A, | B,/ C/ D D2 C2 | D4- D2 |]
+[V:T] F, A, | D3 A, B, D | D2 A,2 A, F, | G, A, B,2 A, G, | F,4 F, A, | D3 A, B, D | D2 A,2 A, F, | G, A, B,2 A, G, | F,4 A, A, | A,3 D D D | D2 A,2 A, A, | A,3 D D D | D4 F, A, | D,3 A, B, D | D2 A,2 A, F, | G, A, B,2 A, G, | F,4- F,2 |]
+[V:B] D, D, | D,3 =C, B,, G,, | D,2 D,2 F, F, | E, D, G,,2 A,,2 | D,4 D, D, | D,3 =C, B,, G,, | D,2 D,2 F, F, | E, D, G,,2 A,,2 | D,4 D, E, | F,3 D, G,, B,, | D,2 D,2 D, E, | F,3 D, G,, B,, | D,4 D, D, | D,3 =C, B,, G,, | D,2 D,2 F, F, | E, D, G,,2 A,,2 | D,4- D,2 |]

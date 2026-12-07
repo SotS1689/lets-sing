@@ -1,0 +1,24 @@
+% Source: transcribed from the app's own MIDI (How_Firm_A_Foundation-Foundation_or_Protection-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:FOUNDATION (FUNK) OR PROTECTION
+C:Funk, J.
+M:2/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] (D E) | G2 E G | D2 G G | B2 G B | D2 (D E) | G2 E G | D2 G G | B2 A A | G2 B2 | d2 B d | G2 G G | B2 G B | D2 (D E) | G2 E G | D2 G G | B2 A A | G4 |]
+w: 1.~How _ firm a foun- da- tion, ye saints of the Lord, Is _ laid for your faith in His ex- cel- lent Word! What more can He say than to you He hath said, You, _ who un- to Je- sus for re- fuge have fled?
+w: 2.~In _ ev- ery con- di- tion, in sick- ness, in health; In _ po- ver- ty's vale, or a- bound- ing in wealth; At home and a- broad, on the land, on the sea, As _ thy days de- mand, shall thy strength ev- er be.
+w: 3.~Fear _ not, I am with thee, O be not dis- mayed, For _ I am thy God and will still give thee aid; I'll strength- en and help thee, and cause thee to stand Up- _ held by My right- eous, om- ni- po- tent hand.
+w: 4.~When _ through the deep wa- ters I call thee to go, The _ ri- vers of woe shall not thee o- ver- flow; For I will be with thee, thy trou- bles to bless, And _ sanc- ti- fy to thee thy deep- est dis- tress.
+w: 5.~When _ through fie- ry tri- als thy path- ways shall lie, My _ grace, all su- ffic- ient, shall be thy sup- ply; The flame shall not hurt thee; I on- ly de- sign Thy _ dross to con- sume, and thy gold to re- fine.
+w: 6.~Even _ down to old age all My peo- ple shall prove My _ sover- eign, e- ter- nal, un- chang- ea- ble love; And when hoar- y hairs shall their tem- ples a- dorn, Like _ lambs they shall still in My bo- som be borne.
+w: 7.~The _ soul that on Je- sus has leaned for re- pose, I _ will not, I will not des- ert to its foes; That soul, though all hell should en- dea- vor to shake, I'll _ ne- ver, no ne- ver, no ne- ver for- sake.
+[V:A] B, C | D2 C E | D2 B, B, | D2 B, D | A,2 B, C | D2 C E | D2 B, B, | D2 D C | B,2 D2 | G2 D D | E2 E E | D2 B, D | A,2 B, C | D2 C E | D2 B, B, | D2 D C | B,4 |]
+[V:T] G,2 | G,2 G, G, | G,2 D, D, | G,2 G, G, | F,2 G,2 | B,2 G, G, | G,2 G, G, | G,2 F, F, | G,2 G,2 | B,2 G, A, | B,2 A, G, | G,2 G, G, | F,2 G,2 | B,2 G, G, | G,2 G, G, | G,2 F, F, | G,4 |]
+[V:B] G,,2 | G,,2 C, C, | B,,2 G,, G,, | G,,2 G,, B,, | D,2 G,,2 | G,,2 C, C, | B,,2 E, E, | D,2 D, D, | G,,2 G,2 | G,2 G, F, | E,2 C, C, | G,,2 G,, B,, | D,2 G,,2 | G,,2 C, C, | B,,2 E, E, | D,2 D, D, | G,,4 |]

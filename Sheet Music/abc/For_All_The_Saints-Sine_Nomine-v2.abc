@@ -1,0 +1,28 @@
+% Source: transcribed from the app's own MIDI (For_All_The_Saints-Sine_Nomine-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:SINE NOMINE
+C:Williams, R.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] d B A | G3 D | E G A D | (B3 G) | A2 A G | F2 F2 | G A F E | D3 D | (G E) G2 | d3 d | c d (c/ B/) (A/ G/) | A2 (d B | e) (d/ c/) d2 | G3 (A/ B/ | c) B (A F) | G4 |]
+w: 1.~For all the saints, who from their la- bors rest, _ Who Thee by faith be- fore the world con- fessed, Thy Name, _ O Je- sus, be for- ev- _ er _ blessed. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 2.~Thou wast their Rock, their For- tress and their Might; _ Thou, Lord, their Cap- tain in the well fought fight; Thou, in _ the dark- ness drear, their one _ true _ Light. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 3.~For the Ap- ost- les' glor- ious com- pa- ny, _ Who bear- ing forth the Cross o'er land and sea, Shook all _ the might- y world, we sing _ to _ Thee: Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 4.~For the E- vang- e- lists, by whose blest word, _ Like four- fold streams, the gar- den of the Lord, Is fair _ and fruit- ful, be Thy Name _ a- _ dored. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 5.~For Mar- tyrs, who with rap- ture kind- led eye, _ Saw the bright crown de- scend- ing from the sky, And see- _ ing, grasped it, Thee we glor- _ i- _ fy. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 6.~O blest co- mmun- ion, fel- low- ship di- vine! _ We fee- bly stru- ggle, they in glo- ry shine; All are _ one in Thee, fo- r all _ are _ Thine. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 7.~O may Thy sol- diers, faith- ful, true and bold, _ Fight as the saints who no- bly fought of old, And win _ with them the vic- tor's crown _ of _ gold. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 8.~And when the strife is fierce, the war- fare long, _ Steals on the ear the dis- tant tri- umph song, And hearts _ are brave, a- gain, and arms _ are _ strong. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 9.~The gol- den eve- ning brigh- tens in the west; _ Soon, soon to faith- ful war- riors comes their rest; Sweet is _ the calm of par- a- dise _ the _ blessed. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 10.~But lo! there breaks a yet more glor- ious day; _ The saints tri- um- phant rise in bright ar- ray; The King _ of glo- ry pas- ses on _ His _ way. Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+w: 11.~From earth's wide bounds, from o- cean's far- thest coast, _ Through gates of pearl streams in the count- less host, And singing _ to Fa- ther, Son and Ho- _ ly _ Ghost: Al- _ _ le- _ lu- ia, Al- _ _ le- lu- _ ia!
+[V:A] D E C | B,2 C G, | G, D C D | D4 | D3 A, | A,2 A,2 | G, A, B, G, | F,3 A, | G,2 G, C | D3 G | C A D D | D2 D =F | E2 D E/ F/ | G B, E D | E D D C | B,4 |]
+[V:T] B,, C, D, | E, D, C, B,, | G,3 F, | G, B, A, G, | F, G, F, E, | D, E, D, ^C, | B,, z G,, A,, | D, E, D, C, | G,2 G,2 | D3 D | C D D D | A,2 G,2 | G,2 G,2 | G,2 G,2 | A,, B,,/ C,/ D, z | G,,4- | G,, G,, |]
+[V:B] B,, C, D, | E, D, C, B,, | C, B,, A,, D, | G, B, A, G, | F, G, F, E, | D, E, D, ^C, | B,, F,, G,, A,, | D, E, D, C, | B,, C, B,, A,, | G,, A,, G,, F,, | E,, F,, G,, B,, | D, C, B,, G,, | C, A,, B,, C,/ D,/ | E, D, C, B,, | A,, B,,/ C,/ D, D,, | G,,4- | G,, G,, |]

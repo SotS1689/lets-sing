@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (Jesus_Loves_Me-untitled-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:UNTITLED
+C:Bradbury, W.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G E E D | E G G2 | A A c A | A G G2 | G E E D | E G G2 | A A G C | E D C2 | G2 E G | A c3 | G2 E C | E D3 | G2 E G | A c2 A | G C E D | C4 |]
+w: 1.~Je- sus loves me! This I know, For the Bi- ble tells me so. Lit- tle ones to Him be- long; They are weak, but He is strong. Yes, Je- sus loves me! Yes, Je- sus loves me! Yes, Je- sus loves me! The Bi- ble tells me so.
+w: 2.~Je- sus loves me! He who died Hea- ven's gate to o- pen wide; He will wash a- way my sin, Let His lit- tle child come in. Yes, Je- sus loves me! Yes, Je- sus loves me! Yes, Je- sus loves me! The Bi- ble tells me so.
+w: 3.~Je- sus loves me! He will stay Close be- side me all the way; Thou hast bled and died for me, I will hence- forth live for Thee. Yes, Je- sus loves me! Yes, Je- sus loves me! Yes, Je- sus loves me! The Bi- ble tells me so.
+[V:A] C C C B, | C C C2 | C C C C | C C C2 | E C C B, | C C C2 | C C C G, | B, B, C2 | E2 C E | F A3 | C2 C C | C B,3 | C2 C C | C C2 C | C G, B, B, | C4 |]
+[V:T] E, G, G, G, | G, E, E,2 | F, F, A, F, | F, E, E,2 | G, G, G, G, | G, E, E,2 | F, F, E, E, | G, F, E,2 | G,2 G, C | C C3 | C2 G, G, | G, G,3 | G,2 G, G, | F, A,2 F, | E, E, G, F, | E,4 |]
+[V:B] C, C, C, G,, | C, C, C,2 | F,, F,, F,, A,, | C, C, C,2 | C, C, C, G,, | C, C, C,2 | F,, A,, C, C, | G,, G,, C,2 | C,2 C, C, | F, F,3 | E,2 C, E, | G, G,3 | E,2 C, E, | F, F,2 F,, | G,, G,, G,, G,, | C,4 |]

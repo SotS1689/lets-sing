@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (Once_in_Royal_Davids_City-Irby-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:IRBY
+C:Henry J. Gauntlett
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] C E | F3/2 F/ (F/ E/) (F/ G/) | G F F A | c3/2 A/ (A/ G/) (F/ E/) | F2 C E | F3/2 F/ (F/ E/) (F/ G/) | G F F A | c3/2 A/ (A/ G/) (F/ E/) | F2 d d | c3/2 F/ B B | A A d d | c3/2 A/ A/ G/ (F/ E/ | F) F3 |]
+w: 1.~Once in ro- yal Da- _ vid’s _ ci- ty Stood a low- ly cat- _ tle _ shed, Where a mo- ther laid _ her _ ba- by In a man- ger for _ His _ bed: Ma- ry was that mo- ther mild, _ Je- sus Christ her lit- _ tle _ _ child.
+w: 2.~He came down to earth _ from _ Heav- en, Who is God and Lord _ of _ all, And His shel- ter was _ a _ sta- ble, And His cra- dle was _ a _ stall; With the poor, and mean, and low- ly, Lived on earth our Sa- vior ho- _ _ ly.
+w: 3.~And, through all His won- _ drous _ child- hood, He would hon- or and _ o- _ bey, Love and watch the low- _ ly _ mai- den, In whose gen- tle arms _ He _ lay: Christ- ian child- ren all must be _ Mild, o- be- dient, good _ as _ _ He.
+w: 4.~For He is our child- _ hood’s _ pat- tern; Day by day, like us _ He _ grew; He was lit- tle, weak _ and _ help- less, Tears and smiles like us _ He _ knew; And He feel- eth for our sad- ness, And He shar- eth in our glad- _ _ ness.
+w: 5.~And our eyes at last _ shall _ see Him, Through His own re- deem- _ ing _ love, For that Child so dear _ and _ gen- tle Is our Lord in Heav’n _ a- _ bove, And He leads His child- ren on _ To the place where He _ is _ _ gone.
+w: 6.~Not in that poor low- _ ly _ sta- ble, With the o- xen stand- _ ing _ by, We shall see Him; but _ in _ Hea- ven, Set at God’s right hand _ on _ high; Where like stars His child- ren crowned _ All in white shall wait _ a- _ _ round.
+[V:A] C B, | C3/2 C/ C C/ E/ | E F C F | F3/2 F/ D C | C2 C B, | C3/2 C/ C C/ E/ | E F C F | F3/2 F/ D C | C2 F F | F/ E/ F/ F/ F E | F F D/ E/ F/ G/ | C/ E/ F/ C/ D C | C C3 |]
+[V:T] A, G, | F,3/2 A,/ A,/ G,/ A,/ B,/ | B, A, A, F, | F,3/2 C/ C/ B,/ A,/ G,/ | A,2 A, G, | F,3/2 A,/ A,/ G,/ A,/ B,/ | B, A, A, F, | F,3/2 C/ C/ B,/ A,/ G,/ | A,2 B, B, | A,/ B,/ C/ A,/ G, C | C2 B, B, | A,/ G,/ A,/ C/ C/ B,/ A,/ G,/ | A,4 |]
+[V:B] F,, G,, | A,,3/2 F,,/ C, C, | C, F, F, D, | A,,3/2 F,,/ B,, C, | F,,2 F,, G,, | A,,3/2 F,,/ C, C, | C, F, F, D, | A,,3/2 F,,/ B,, C, | F,,2 B,,/ C,/ D,/ E,/ | F,/ G,/ A,/ F,/ C, C, | F,2 B,,/ C,/ D,/ E,/ | F,3/2 F,/ B,, C, | F,,4 |]

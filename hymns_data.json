@@ -78,6 +78,23 @@
     "credits": "Words: Harriet E. Buell, 1877, alt.  Music and Setting: 'Binghamton' John Bunnell Sumner, 1877. copyright: public domain. This score is a part of the Open Hymnal Project, 2014 Revision."
   },
   {
+    "id": 577,
+    "title": "A Child of The King",
+    "tune": "Binghamton",
+    "composer_arranger": "Sumner, J.",
+    "midi_url": "A_Child_of_The_King-Binghamton-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. My Father is rich in houses and lands,\nHe holdeth the wealth of the world in His hands!\nOf rubies and diamonds of silver and gold\nHis coffers are full,— He has riches untold.\nI'm a child of the King, a child of the King:\nWith Jesus my Savior I'm a child of the King.",
+      "2. My Father's own Son, the Savior of men,\nOnce wander'd o'er earth as the poorest of men,\nBut now He is reigning forever on high,\nAnd will give me a home in heaven by and by.\nI'm a child of the King, a child of the King:\nWith Jesus my Savior I'm a child of the King.",
+      "3. I once was an outcast stranger on earth,\nA sinner by choice, and an alien by birth!\nBut I've been adopted, my name's written down,—\nAn heir to a mansion, a robe, and a crown.\nI'm a child of the King, a child of the King:\nWith Jesus my Savior I'm a child of the King.",
+      "4. A tent or a cottage, why should I care?\nThey're building a palace for me over there!\nTho' exiled from home, yet, still I may sing:\nAll glory to God, I'm the child of a King.\nI'm a child of the King, a child of the King:\nWith Jesus my Savior I'm a child of the King."
+    ],
+    "credits": "Words: Harriet E. Buell, 1877, alt. Music: Binghamton, as printed in the Trinity Hymnal (1990), no. 525.",
+    "version": 2,
+    "meter": "10.11.11.11.11.12"
+  },
+  {
     "id": 2,
     "title": "A Great and Mighty Wonder",
     "tune": "Es Ist Ein Ros Entsprungen (Rhythmic)",
@@ -145,6 +162,23 @@
       "4. That word above all earthly powers,\nNo thanks to them, abideth;\nThe Spirit and the gifts are ours\nThrough Him who with us sideth:\nLet goods and kindred go,\nThis mortal life also;\nThe body they may kill:\nGod's truth abideth still,\nHis kingdom is forever."
     ],
     "credits": "Words: Martin Luther, 1529. Translated by Frederic H. Hedge, 1853. Music: 'Ein Feste Burg (Isorhythmic)' Martin Luther, 1529. Setting as in Trinity Hymnal (1990), Hymn 92 (Baptist Edition, Hymn 81). Score layout and words from the Open Hymnal Project."
+  },
+  {
+    "id": 578,
+    "title": "A Mighty Fortress Is Our God",
+    "tune": "Ein Feste Burg (Isorhythmic)",
+    "composer_arranger": "Luther, M.",
+    "midi_url": "A_Mighty_Fortress_Is_Our_God-Ein_Feste_Burg-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. A mighty fortress is our God,\nA bulwark never failing;\nOur helper He, amid the flood\nOf mortal ills prevailing:\nFor still our ancient foe\nDoth seek to work us woe;\nHis craft and power are great,\nAnd, armed with cruel hate,\nOn earth is not his equal.",
+      "2. Did we in our own strength confide,\nOur striving would be losing;\nWere not the right Man on our side,\nThe Man of God's own choosing:\nDost ask who that may be?\nChrist Jesus, it is He;\nLord Sabaoth, His name,\nFrom age to age the same,\nAnd He must win the battle.",
+      "3. And though this world, with devils filled,\nShould threaten to undo us,\nWe will not fear, for God hath willed\nHis truth to triumph through us:\nThe Prince of Darkness grim,\nWe tremble not for him;\nHis rage we can endure,\nFor lo, his doom is sure,\nOne little word shall fell him.",
+      "4. That word above all earthly powers,\nNo thanks to them, abideth;\nThe Spirit and the gifts are ours\nThrough Him who with us sideth:\nLet goods and kindred go,\nThis mortal life also;\nThe body they may kill:\nGod's truth abideth still,\nHis kingdom is forever."
+    ],
+    "credits": "Words: Martin Luther, 1529. Translated by Frederic H. Hedge, 1853. Music: Ein Feste Burg (Isorhythmic), as printed in the Trinity Hymnal (1990), no. 92.",
+    "version": 2,
+    "meter": "8.7.8.7.6.6.6.6.7"
   },
   {
     "id": 6,
@@ -300,6 +334,24 @@
       "All glory, laud and honor,\nTo Thee, Redeemer, King,\nTo Whom the lips of children\nMade sweet hosannas ring.\n5. Thou didst accept their praises;\nAccept the prayers we bring,\nWho in all good delight est,\nThou good and gracious King."
     ],
     "credits": "Words: Theodulf of Orleans, circa 820. Translated by John Mason Neale, 1851. Music: 'Valet Will Ich Dir Geben' or 'St. Theodulph' Melchior Teschner, 1615. Setting: Presbyterian Hymnal, 1911. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
+  },
+  {
+    "id": 579,
+    "title": "All Glory, Laud, and Honor",
+    "tune": "Valet Will Ich Dir Geben or St. Theodulph",
+    "composer_arranger": "Teschner, M.",
+    "midi_url": "All_Glory_Laud_and_Honor-Valet_Will_Ich_Dir_Geben_or_St_Theodulph-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "All glory, laud and honor,\nTo Thee, Redeemer, King,\nTo Whom the lips of children\nMade sweet hosannas ring.\n1. Thou art the King of Israel,\nThou David's royal Son,\nWho in the Lord's Name com est,\nThe King and Blessed One.",
+      "All glory, laud and honor,\nTo Thee, Redeemer, King,\nTo Whom the lips of children\nMade sweet hosannas ring.\n2. The company of angels\nAre praising Thee on High,\nAnd mortal men and all  things\nCreated make reply.",
+      "All glory, laud and honor,\nTo Thee, Redeemer, King,\nTo Whom the lips of children\nMade sweet hosannas ring.\n3. The people of the Hebrews\nWith palms before Thee went;\nOur prayer and praise and anthems\nBefore Thee we present.",
+      "All glory, laud and honor,\nTo Thee, Redeemer, King,\nTo Whom the lips of children\nMade sweet hosannas ring.\n4. To Thee, before Thy passion,\nThey sang their hymns of praise;\nTo Thee, now high exalt ed,\nOur melody we raise.",
+      "All glory, laud and honor,\nTo Thee, Redeemer, King,\nTo Whom the lips of children\nMade sweet hosannas ring.\n5. Thou didst accept their praises;\nAccept the prayers we bring,\nWho in all good delight est,\nThou good and gracious King."
+    ],
+    "credits": "Words: Theodulf of Orleans, circa 820. Translated by John Mason Neale, 1851. Music: Valet Will Ich Dir Geben or St. Theodulph, as printed in the Trinity Hymnal (1990), no. 235.",
+    "version": 2,
+    "meter": "7.6.7.6.7.6.7.6"
   },
   {
     "id": 13,
@@ -562,6 +614,26 @@
     "credits": "Words: Charles Wesley, Hymns and Sacred Poems, 1739. Music: 'SAGINA' Thomas Campbell, 1825. Text and tune as given in the Cyber Hymnal (hymntime.com/tch/htm/a/c/a/n/acanitbe.htm). copyright: public domain."
   },
   {
+    "id": 580,
+    "title": "And Can It Be?",
+    "tune": "Sagina",
+    "midi_url": "And_Can_It_Be-Sagina-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. And can it be that I should gain\nAn interest in the Savior’s blood?\nDied He for me, who caused His pain—\nFor me, who Him to death pursued?\nAmazing love! How can it be,\nThat Thou, my God, shouldst die for me?\nAmazing love! How can it be,\nThat Thou, my God, shouldst die for me?",
+      "2. ’Tis mystery all: th’Immortal dies:\nWho can explore His strange design?\nIn vain the firstborn seraph tries\nTo sound the depths of love divine.\n’Tis mercy all! Let earth adore,\nLet angel minds inquire no more.\n’Tis mercy all! Let earth adore;\nLet angel minds inquire no more.",
+      "3. He left His Father’s throne above\nSo free, so infinite His grace—\nEmptied Himself of all but love,\nAnd bled for Adam’s helpless race:\n’Tis mercy all, immense and free,\nFor O my God, it found out me!\n’Tis mercy all, immense and free,\nFor O my God, it found out me!",
+      "4. Long my imprisoned spirit lay,\nFast bound in sin and nature’s night;\nThine eye diffused a quickening ray—\nI woke, the dungeon flamed with light;\nMy chains fell off, my heart was free,\nI rose, went forth, and followed Thee.\nMy chains fell off, my heart was free,\nI rose, went forth, and followed Thee.",
+      "5. Still the small inward voice I hear,\nThat whispers all my sins forgiven;\nStill the atoning blood is near,\nThat quenched the wrath of hostile Heaven.\nI feel the life His wounds impart;\nI feel the Savior in my heart.\nI feel the life His wounds impart;\nI feel the Savior in my heart.",
+      "6. No condemnation now I dread;\nJesus, and all in Him, is mine;\nAlive in Him, my living head,\nAnd clothed in righteousness divine,\nBold I approach th’eternal throne,\nAnd claim the crown, through Christ my own.\nBold I approach th’eternal throne,\nAnd claim the crown, through Christ my own."
+    ],
+    "credits": "Words: Charles Wesley, Hymns and Sacred Poems, 1739. Music: Sagina, as printed in the Trinity Hymnal (1990), no. 455.",
+    "Author": "Charles Wesley",
+    "Composer": "Thomas Campbell",
+    "meter": "88.88.88 with repeat",
+    "version": 2
+  },
+  {
     "id": 24,
     "title": "Angel Voices, Ever Singing",
     "tune": "Angel Voices (Monk)",
@@ -594,6 +666,26 @@
       "7. Δ All creation, join in praising\nGod, the Father, Spirit, Son,\nEvermore your voices raising\nTo th'eternal Three in One.\nCome and worship, come and worship,\nWorship Christ, the newborn King."
     ],
     "credits": "Words: James Montgomery, 1816. Music: 'Regent Square' Henry Smart, 1867. Setting: \"Psalms and Hymns for Divine Worship\", 1867. copyright: public domain.  This score is a part of the Open Hymnal Project, 2007 Revision."
+  },
+  {
+    "id": 581,
+    "title": "Angels From the Realms of Glory",
+    "tune": "Regent Square",
+    "composer_arranger": "Smart, H.",
+    "midi_url": "Angels_From_the_Realms_of_Glory-Regent_Square-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Angels from the realms of glory,\nWing your flight o'er all the earth;\nYe who sang creation's story\nNow proclaim Messiah's birth.\nCome and worship, come and worship,\nWorship Christ, the newborn King.",
+      "2. Shepherds, in the field abiding,\nWatching o'er your flocks by night,\nGod with us is now residing;\nYonder shines the infant light:\nCome and worship, come and worship,\nWorship Christ, the newborn King.",
+      "3. Sages, leave your contemplations,\nBrighter visions beam afar;\nSeek the great Desire of nations;\nYe have seen His natal star.\nCome and worship, come and worship,\nWorship Christ, the newborn King.",
+      "4. Saints, before the altar bending,\nWatching long in hope and fear;\nSuddenly the Lord, descending,\nIn His temple shall appear.\nCome and worship, come and worship,\nWorship Christ, the newborn King.",
+      "5. Sinners, wrung with true repentance,\nDoomed for guilt to endless pains,\nJustice now revokes the sentence,\nMercy calls you; break your chains.\nCome and worship, come and worship,\nWorship Christ, the newborn King.",
+      "6. Though an Infant now we view Him,\nHe shall fill His Father's throne,\nGather all the nations to Him;\nEvery knee shall then bow down:\nCome and worship, come and worship,\nWorship Christ, the newborn King.",
+      "7. Δ All creation, join in praising\nGod, the Father, Spirit, Son,\nEvermore your voices raising\nTo th'eternal Three in One.\nCome and worship, come and worship,\nWorship Christ, the newborn King."
+    ],
+    "credits": "Words: James Montgomery, 1816. Music: Regent Square, as printed in the Trinity Hymnal (1990), no. 218.",
+    "version": 2,
+    "meter": "8.7.8.7.8.7"
   },
   {
     "id": 26,
@@ -1005,6 +1097,24 @@
     "credits": "Words: Attr. Dallan Forgaill, 8th Century.  Translated by Mary Byrne, 1905 and Eleanor Hull, 1912. Music: 'Slane' Traditional Irish. Setting: Mark Hamilton Dewey, 2007. copyright: public domain.  This score is a part of the Open Hymnal Project, 2008 Revision. All portions of the setting that were not already public domain were released to the public domain by the arranger on 27 July 2007. He already had released the parts and the versification (except for a few changes in the third verse, which he released to the public domain in 2007) to the public domain in 2006."
   },
   {
+    "id": 582,
+    "title": "Be Thou My Vision",
+    "tune": "Slane",
+    "composer_arranger": "Irish &Dewey",
+    "midi_url": "Be_Thou_My_Vision-Slane-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Be Thou my Vision, O Lord of my heart;\nNaught be all else to me, save that Thou art.\nThou my best Thought, by day or by night,\nWaking or sleeping, Thy presence my light.",
+      "2. Be Thou my Wisdom, and Thou my true Word;\nI ever with Thee and Thou with me, Lord;\nThou my great Father, and I Thy true son;\nThou in me dwelling, and I with Thee one.",
+      "3. Be Thou my battle Shield, Sword for the fight;\nBe Thou my Dignity, Thou my Delight;\nThou my soul's Shelter, Thou my high Tower:\nRaise Thou me heav'nward, O Pow'r of my pow'r.",
+      "4. Riches I heed not, nor man's empty praise,\nThou mine Inheritance, now and always:\nThou and Thou only, be first in my heart,\nHigh King of Heaven, my Treasure Thou art.",
+      "5. High King of Heaven, my victory won,\nMay I reach Heav'ns joys, O bright Heaven's Sun!\nHeart of my own heart, whatever befall,\nStill be my Vision, O Ruler of all."
+    ],
+    "credits": "Words: Attr. Dallan Forgaill, 8th Century.  Translated by Mary Byrne, 1905 and Eleanor Hull, 1912. Music: Slane, as printed in the Trinity Hymnal (1990), no. 642.",
+    "version": 2,
+    "meter": "10.10.10.10"
+  },
+  {
     "id": 38,
     "title": "Beautiful Savior",
     "tune": "Crusader`s Hymn",
@@ -1318,6 +1428,29 @@
     "credits": "Words: Christian L. Scheidt, 1742. Translated by Matthias Loy, (1828-1915). Music: 'O Dass Ich Tansend Zungen' Johann Balthasar König, 1738. Setting: \"The Evangelical Lutheran Hymnal\" (Ohio Synod), 1908. copyright: public domain.  This score is a part of the Open Hymnal Project, 2007 Revision. Words as given by the Cyber Hymnal in stanzas 1, 2, 3, 5."
   },
   {
+    "id": 583,
+    "title": "By Grace I'm Saved",
+    "tune": "O Dass Ich Tansend Zungen",
+    "composer_arranger": "König, J.",
+    "midi_url": "By_Grace_Im_Saved-O_Dass_Ich_Tansend_Zungen-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. By grace I'm saved, grace free and boundless;\nMy soul, believe and doubt it not;\nWhy stagger at this word of promise?\nHath Scripture ever falsehood taught?\nNay; then this word must true remain:\nBy grace thou, too, shalt Heav'n obtain.",
+      "2. By grace! None dare lay claim to merit;\nOur works and conduct have no worth,\nGod in His love sent our Redeemer,\nChrist Jesus, to this sinful earth;\nHis death did for our sins atone,\nAnd we are saved by grace alone.",
+      "3. By grace! O, mark this word of promise\nWhen thou art by thy sins oppressed,\nWhen Satan plagues thy troubled conscience,\nAnd when thy heart is seeking rest.\nWhat reason cannot comprehend\nGod by His grace to thee doth send.",
+      "4. By grace His Son, on earth appearing,\nVouchsafed beneath thy woe to bend;\nHadst thou, damnation justly fearing,\nDone aught to render Him thy friend?\nWas't not that He thy welfare sought,\nAnd but by grace deliv'rance wrought?",
+      "5. By grace! This ground of faith is certain;\nSo long as God is true, it stands.\nWhat saints have penned by inspiration,\nWhat in His Word our God commands,\nWhat our whole faith must rest upon,\nIs grace alone, grace in His Son.",
+      "6. By grace! but think not, thou who livest\nSecurely on in godless ways,\nThat thou, though all are called, receivest\nThe promised rest that wakes our praise:\nBy grace none find in heaven a place\nWho live in sin in hope of grace.",
+      "7. By grace! They who have heard this sentence\nMust bid hypocrisy farewell;\nFor only after deep repentance\nThe soul what grace imports can tell;\nTo sin while grace a trifle seems,\nTo faith it bright with glory beams.",
+      "8. By grace the timid hearts that languish,\nFind access to the Father's heart,\nWhen conflicts fierce and bitter anguish\nBid all their joy and hopes depart.\nWhere, oftimes, should I strength obtain,\nBid grace my anchor not remain!",
+      "9. By grace! on this in death I'll rest me,\nRejoicing e'en though feeling naught;\nI know my sin it oft oppressed me\nBut Him, too, who my soul hath bought:\nMy heart exults grief flees apace\nBecause my soul is saved by grace.",
+      "10. By grace! O sin and Satan hear it!\nI bear my flag of faith in hand,\nAnd pass, in spite of doubts, nor fear it,\nThe Red Sea to the promised land;\nI hold the word my Savior taught\nAs certain, whether felt or not."
+    ],
+    "credits": "Words: Christian L. Scheidt, 1742. Translated by Matthias Loy, (1828-1915). Music: O Dass Ich Tansend Zungen, as printed in the Trinity Hymnal (1990), no. 456.",
+    "version": 2,
+    "meter": "9.8.9.8.8.8"
+  },
+  {
     "id": 558,
     "title": "Children of the Heavenly Father",
     "tune": "Tryggare Kan Ingen Vara",
@@ -1365,6 +1498,26 @@
       "7. Then let us feast this Easter day\nOn the true Bread of Heaven;\nThe Word of grace hath purged away\nThe old and wicked leaven.\nChrist alone our souls will feed;\nHe is our Meat and Drink indeed;\nFaith lives upon no other! Alleluia!"
     ],
     "credits": "Words: Martin Luther, 1524.  Translated by Richard Massie, 1854. Music: 'Christ lag in Tobes Banden' or 'Torgau' from Walter's Geistliche Gesangbüchlein, 1524. Setting: \"Evangelical Lutheran Hymn-Book\", 1931, alt. copyright: public domain.  This score is a part of the Open Hymnal Project, 2008 Revision."
+  },
+  {
+    "id": 584,
+    "title": "Christ Jesus Lay In Death's Strong Bands",
+    "tune": "Christ lag in Tobes Banden or Torgau",
+    "composer_arranger": "from Walter's Geistliche Gesangbüchlein, 1524",
+    "midi_url": "Christ_Jesus_Lay_In_Deaths_Strong_Bands-Christ_lag_in_Tobes_Banden_or_Torgau-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Christ Jesus lay in death's strong bands,\nFor our offenses given;\nBut now at God's right hand He stands,\nAnd brings us life from Heaven.\nWherefore let us joyful be,\nAnd sing to God right thankfully\nLoud songs of Alleluia! Alleluia!",
+      "2. No son of man could conquer Death,\nSuch mischief sin had wrought us,\nFor innocence dwelt not on earth,\nAnd therefore Death had brought us\nInto thralldom from of old\nAnd ever grew more strong and bold\nAnd kept us in his bondage. Alleluia!",
+      "3. But Jesus Christ, God's only Son,\nTo our low state descended,\nThe cause of Death He has undone,\nHis power forever ended,\nRuined all his right and claim\nAnd left him nothing but the name,\nHis sting is lost forever. Alleluia!",
+      "4. It was a strange and dreadful strife\nWhen life and death contended;\nThe victory remained with life;\nThe reign of death was ended.\nStripped of power, no more it reigns,\nAn empty form alone remains\nDeath's sting is lost forever! Alleluia!",
+      "5. Here the true Paschal Lamb we see,\nWhom God so freely gave us;\nHe died on the accursed tree\nSo strong His love! to save us.\nSee, His blood doth mark our door;\nFaith points to it, Death passes o'er,\nAnd Satan cannot harm us. Alleluia!",
+      "6. So let us keep the festival\nWhere to the Lord invites us;\nChrist is Himself the joy of all,\nThe Sun that warms and lights us.\nBy His grace He doth impart\nEternal sunshine to the heart;\nThe night of sin is ended! Alleluia!",
+      "7. Then let us feast this Easter day\nOn the true Bread of Heaven;\nThe Word of grace hath purged away\nThe old and wicked leaven.\nChrist alone our souls will feed;\nHe is our Meat and Drink indeed;\nFaith lives upon no other! Alleluia!"
+    ],
+    "credits": "Words: Martin Luther, 1524.  Translated by Richard Massie, 1854. Music: Christ lag in Tobes Banden or Torgau, as printed in the Trinity Hymnal (1990), no. 279.",
+    "version": 2,
+    "meter": "8.7.8.7.7.8.11"
   },
   {
     "id": 52,
@@ -1600,6 +1753,22 @@
       "3. Here see the Bread of Life; see waters flowing\nForth from the throne of God, pure from above;\nCome to the feast of love; come, ever knowing\nEarth has no sorrow but Heav'n can remove."
     ],
     "credits": "Words: verses 1-2 Thomas Moore, 1816.  Verse 3 Thomas Hastings, 1831. Music: 'Consolator (Webbe)' Samuel Webbe, 1792. Setting: \"The Church Hymnal, Revised and Enlarged\" (Episcopal), 1896. copyright: public domain.  This score is a part of the Open Hymnal Project, 2013 Revision."
+  },
+  {
+    "id": 585,
+    "title": "Come, Ye Disconsolate",
+    "tune": "Consolator (Webbe)",
+    "composer_arranger": "Webbe, S.",
+    "midi_url": "Come_Ye_Disconsolate-Consolator-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Come, ye disconsolate, wher'er ye languish;\nCome to the mercy seat, fervently kneel.\nHere bring your wounded hearts, here tell your anguish;\nEarth has no sorrow that Heav'n cannot heal.",
+      "2. Joy of the desolate, light of the straying,\nHope of the penitent, fadeless and pure,\nHere speaks the Comforter, tenderly saying,\n\"Earth has no sorrow that Heav'n cannot cure.\"",
+      "3. Here see the Bread of Life; see waters flowing\nForth from the throne of God, pure from above;\nCome to the feast of love; come, ever knowing\nEarth has no sorrow but Heav'n can remove."
+    ],
+    "credits": "Words: verses 1-2 Thomas Moore, 1816.  Verse 3 Thomas Hastings, 1831. Music: Consolator (Webbe), as printed in the Trinity Hymnal (1990), no. 615.",
+    "version": 2,
+    "meter": "11.10.11.10"
   },
   {
     "id": 559,
@@ -1925,6 +2094,25 @@
     "credits": "Words: Münster Gesangbuch (trans. Joseph A. Seiss). Music: 'CRUSADERS' HYMN' Silesian Folk Melody / arr. R. S. Willis. copyright: public domain."
   },
   {
+    "id": 586,
+    "title": "Fairest Lord Jesus",
+    "tune": "CRUSADERS' HYMN",
+    "midi_url": "Fairest_Lord_Jesus-CRUSADERS_HYMN-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Fairest Lord Jesus, Ruler of all nature,\nO Thou of God and man the Son,\nThee will I cherish, Thee will I honor,\nThou, my soul’s glory, joy and crown.",
+      "2. Fair are the meadows, fairer still the woodlands,\nRobed in the blooming garb of spring;\nJesus is fairer, Jesus is purer,\nWho makes the woeful heart to sing.",
+      "3. Fair is the sunshine, fairer still the moonlight,\nAnd all the twinkling starry host;\nJesus shines brighter, Jesus shines purer\nThan all the angels Heav’n can boast.",
+      "4. All fairest beauty, heavenly and earthly,\nWondrously, Jesus, is found in Thee;\nNone can be nearer, fairer or dearer,\nThan Thou, my Savior, art to me.",
+      "5. Beautiful Savior! Lord of all the nations!\nSon of God and Son of Man!\nGlory and honor, praise, adoration,\nNow and forever more be Thine."
+    ],
+    "credits": "Words: Münster Gesangbuch (trans. Joseph A. Seiss). Music: CRUSADERS' HYMN, as printed in the Trinity Hymnal (1990), no. 170.",
+    "Author": "Münster Gesangbuch (trans. Joseph A. Seiss)",
+    "Composer": "Silesian Folk Melody / arr. R. S. Willis",
+    "version": 2,
+    "meter": "11.8.10.8"
+  },
+  {
     "id": 74,
     "title": "Faith of Our Fathers",
     "tune": "St. Catherine",
@@ -1990,6 +2178,30 @@
     ],
     "credits": "Words: William W. How, 1864. Music: 'Sine Nomine' Ralph Vaughan Williams, 1906. Setting: The English Hymnal, 1906. copyright: public domain.  This score is a part of the Open Hymnal Project, 2008 Revision.",
     "meter": "10.10.10.8"
+  },
+  {
+    "id": 587,
+    "title": "For All The Saints",
+    "tune": "Sine Nomine",
+    "composer_arranger": "Williams, R.",
+    "midi_url": "For_All_The_Saints-Sine_Nomine-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. For all the saints, who from their labors rest,\nWho Thee by faith before the world confessed,\nThy Name, O Jesus, be forever blessed.\nAlleluia, Alleluia!",
+      "2. Thou wast their Rock, their Fortress and their Might;\nThou, Lord, their Captain in the well fought fight;\nThou, in the darkness drear, their one true Light.\nAlleluia, Alleluia!",
+      "3. For the Apostles' glorious company,\nWho bearing forth the Cross o'er land and sea,\nShook all the mighty world, we sing to Thee:\nAlleluia, Alleluia!",
+      "4.For the Evangelists, by whose blest word,\nLike fourfold streams, the garden of the Lord,\nIs fair and fruitful, be Thy Name adored.\nAlleluia, Alleluia!",
+      "5.For Martyrs, who with rapture kindled eye,\nSaw the bright crown descending from the sky,\nAnd seeing, grasped it, Thee we glorify.\nAlleluia, Alleluia!",
+      "6.O blest communion, fellowship divine!\nWe feebly struggle, they in glory shine;\nAll are one in Thee, for all are Thine.\nAlleluia, Alleluia!",
+      "7.O may Thy soldiers, faithful, true and bold,\nFight as the saints who nobly fought of old,\nAnd win with them the victor's crown of gold.\nAlleluia, Alleluia!",
+      "8.And when the strife is fierce, the warfare long,\nSteals on the ear the distant triumph song,\nAnd hearts are brave, again, and arms are strong.\nAlleluia, Alleluia!",
+      "9. The golden evening brightens in the west;\nSoon, soon to faithful warriors comes their rest;\nSweet is the calm of paradise the blessed.\nAlleluia, Alleluia!",
+      "10. But lo! there breaks a yet more glorious day;\nThe saints triumphant rise in bright array;\nThe King of glory passes on His way.\nAlleluia, Alleluia!",
+      "11.From earth's wide bounds, from ocean's farthest coast,\nThrough gates of pearl streams in the countless host,\nAnd singing to Father, Son and Holy Ghost:\nAlleluia, Alleluia!"
+    ],
+    "credits": "Words: William W. How, 1864. Music: Sine Nomine, as printed in the Trinity Hymnal (1990), no. 358.",
+    "meter": "10.10.10.8",
+    "version": 2
   },
   {
     "id": 78,
@@ -2316,6 +2528,23 @@
     "credits": "Words: John Newton, 1779, alt. Music: 'Austria (Haydn)' or 'Austrian Hymn' Franz Joseph Haydn, 1797. Setting: \"The Evangelical Hymnal with Tunes\", 1880. copyright: public domain.  This score is a part of the Open Hymnal Project, 2014 Revision."
   },
   {
+    "id": 588,
+    "title": "Glorious Things of Thee are Spoken",
+    "tune": "Austria (Haydn) or Austrian Hymn",
+    "composer_arranger": "Haydn, F.",
+    "midi_url": "Glorious_Things_of_Thee_are_Spoken-Austria_or_Austrian_Hymn-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Glorious things of thee are spoken,\nZion city of our God;\nHe, Whose Word cannot be broken\nFormed thee for His Own abode:\nOn the Rock of Ages founded,\nWhat can shake thy sure repose?\nWith salvation's walls surrounded,\nThou mayst smile at all thy foes.",
+      "2. See, the streams of living waters,\nSpringing from Eternal Love,\nWell supply thy sons and daughters,\nAnd all fear of want remove:\nWho can faint, while such a river\nEver will their thirst assuage?\nGrace, which, like the Lord the Giver,\nNever fails from age to age.",
+      "3. Round each habitation hov'ring,\nSee the cloud and fire appear,\nFor a glory and a cov'ring:\nShowing that the Lord is near.\nThus deriving from their banner\nLight by night, and shade by day,\nSafe they feed upon the manna,\nWhich He gives them on their way.",
+      "4. Savior, if of Zion's city\nI, through grace, a member am,\nLet the world deride or pity,\nI will glory in Thy Name:\nFading is the worldling's pleasure,\nAll his boasted pomp and show:\nSolid joys and lasting treasure\nNone but Zion's children know."
+    ],
+    "credits": "Words: John Newton, 1779, alt. Music: Austria (Haydn) or Austrian Hymn, as printed in the Trinity Hymnal (1990), no. 345.",
+    "version": 2,
+    "meter": "8.7.8.7.8.7.8.7"
+  },
+  {
     "id": 87,
     "title": "Go To Dark Gethsemane",
     "tune": "Gethsemane or Petra",
@@ -2467,6 +2696,22 @@
       "3. Guard us waking, guard us sleeping,\nand when we die,\nMay we in Thy mighty keeping\nall peaceful lie;\nWhen the last dread call shall wake us,\nDo not Thou, our God, forsake us,\nBut to reign in glory take us\nwith Thee on high."
     ],
     "credits": "Words: verse 1, Reginald Heber, 1827. verse 2, William Mercer, 1864. verse 3, Richard Whately, 1838. Music: 'Ar Hyd Y Nos' traditional Welsh. Setting: \"The English Hymnal\", 1906. copyright: public domain.  This score is a part of the Open Hymnal Project, 2009 Revision."
+  },
+  {
+    "id": 589,
+    "title": "God, That Madest Earth and Heaven",
+    "tune": "Ar Hyd Y Nos",
+    "composer_arranger": "Welsh",
+    "midi_url": "God_That_Madest_Earth_and_Heaven-Ar_Hyd_Y_Nos-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. God, that madest earth and Heaven,\ndarkness and light;\nWho the day for toil hast given,\nfor rest the night;\nMay Thine angel guards defend us,\nSlumber sweet Thy mercy send us;\nHoly dreams and hopes attend us,\nall through the night.",
+      "2. And when morn again shall call us,\nto run life's way,\nMay we still, whate'er befall us,\nThy will obey.\nFrom the pow'r of evil hide us,\nIn the narrow pathway guide us,\nNor Thy smile be e'er denied us\nall through the day.",
+      "3. Guard us waking, guard us sleeping,\nand when we die,\nMay we in Thy mighty keeping\nall peaceful lie;\nWhen the last dread call shall wake us,\nDo not Thou, our God, forsake us,\nBut to reign in glory take us\nwith Thee on high."
+    ],
+    "credits": "Words: verse 1, Reginald Heber, 1827. verse 2, William Mercer, 1864. verse 3, Richard Whately, 1838. Music: Ar Hyd Y Nos, as printed in the Trinity Hymnal (1990), no. 405.",
+    "version": 2,
+    "meter": "8.4.8.4.8.8.8.4"
   },
   {
     "id": 388,
@@ -3079,6 +3324,26 @@
     "meter": "8.7.8.7.7.7"
   },
   {
+    "id": 605,
+    "title": "Once in Royal David’s City",
+    "tune": "Irby",
+    "midi_url": "Once_in_Royal_Davids_City-Irby-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Once in royal David’s city\nStood a lowly cattle shed,\nWhere a mother laid her baby\nIn a manger for His bed:\nMary was that mother mild,\nJesus Christ her little child.",
+      "2. He came down to earth from Heaven,\nWho is God and Lord of all,\nAnd His shelter was a stable,\nAnd His cradle was a stall;\nWith the poor, and mean, and lowly,\nLived on earth our Savior holy.",
+      "3. And, through all His wondrous childhood,\nHe would honor and obey,\nLove and watch the lowly maiden,\nIn whose gentle arms He lay:\nChristian children all must be\nMild, obedient, good as He.",
+      "4. For He is our childhood’s pattern;\nDay by day, like us He grew;\nHe was little, weak and helpless,\nTears and smiles like us He knew;\nAnd He feeleth for our sadness,\nAnd He shareth in our gladness.",
+      "5. And our eyes at last shall see Him,\nThrough His own redeeming love,\nFor that Child so dear and gentle\nIs our Lord in Heav’n above,\nAnd He leads His children on\nTo the place where He is gone.",
+      "6. Not in that poor lowly stable,\nWith the oxen standing by,\nWe shall see Him; but in Heaven,\nSet at God’s right hand on high;\nWhere like stars His children crowned\nAll in white shall wait around."
+    ],
+    "credits": "Words: Cecil F. Alexander, Hymns for Little Children 1848. Music: Irby, as printed in the Trinity Hymnal (1990), no. 225.",
+    "Author": "Cecil F. Alexander",
+    "Composer": "Henry J. Gauntlett",
+    "meter": "8.7.8.7.7.7",
+    "version": 2
+  },
+  {
     "id": 568,
     "title": "Onward, Christian Soldiers (Baring-Gould)",
     "tune": "St. Gertrude",
@@ -3389,6 +3654,22 @@
     "credits": "Words: Thomas O. Chisholm, 1923.Music and Setting: 'Faithfulness (Runyan)' William M. Runyan, 1923. copyright: public domain.  This score is a part of the Open Hymnal Project, 2025 Revision."
   },
   {
+    "id": 590,
+    "title": "Great Is Thy Faithfulness",
+    "tune": "Faithfulness (Runyan)",
+    "composer_arranger": "Runyan, W.",
+    "midi_url": "Great_Is_Thy_Faithfulness-Faithfulness-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Great is Thy faithfulness, O God my Father;\nThere is no shadow of turning with Thee;\nThou changest not, Thy compassions, they fail not;\nAs Thou hast been, Thou forever will be.\nGreat is Thy faithfulness! Great is Thy faithfulness!\nMorning by morning new mercies I see.\nAll I have needed Thy hand hath provided;\nGreat is Thy faithfulness, Lord, unto me!",
+      "2. Summer and winter and springtime and harvest,\nSun, moon and stars in their courses above\nJoin with all nature in manifold witness\nTo Thy great faithfulness, mercy and love.\nGreat is Thy faithfulness! Great is Thy faithfulness!\nMorning by morning new mercies I see.\nAll I have needed Thy hand hath provided;\nGreat is Thy faithfulness, Lord, unto me!",
+      "3. Pardon for sin and a peace that endureth\nThine own dear presence to cheer and to guide;\nStrength for today and bright hope for tomorrow,\nBlessings all mine, with ten thousand beside!\nGreat is Thy faithfulness! Great is Thy faithfulness!\nMorning by morning new mercies I see.\nAll I have needed Thy hand hath provided;\nGreat is Thy faithfulness, Lord, unto me!"
+    ],
+    "credits": "Words: Thomas O. Chisholm, 1923. Music: Faithfulness (Runyan), as printed in the Trinity Hymnal (1990), no. 32.",
+    "version": 2,
+    "meter": "11.10.11.10.12.10.11.10"
+  },
+  {
     "id": 95,
     "title": "Guide Me, O Thou Great Jehovah",
     "tune": "Cwm Rhondda",
@@ -3405,6 +3686,24 @@
     "credits": "Words: William Williams, 1745.  Translated by Peter Williams, 1771. Music: 'Cwm Rhondda' John Hughes, 1907. Setting: \"The Methodist Hymnbook\" (UK), 1933. copyright: public domain.  This score is a part of the Open Hymnal Project, 2007 Revision."
   },
   {
+    "id": 591,
+    "title": "Guide Me, O Thou Great Jehovah",
+    "tune": "Cwm Rhondda",
+    "composer_arranger": "Hughes, J.",
+    "midi_url": "Guide_Me_O_Thou_Great_Jehovah-Cwm_Rhondda-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Guide me, O Thou great Jehovah,\nPilgrim through this barren land.\nI am weak, but Thou art mighty;\nHold me with Thy pow'rful hand.\nBread of Heaven, Bread of Heaven,\nFeed me till I want no more;\nFeed me till I want no more.",
+      "2. Open now the crystal fountain,\nWhence the healing stream doth flow;\nLet the fire and cloudy pillar\nLead me all my journey through.\nStrong Deliv'rer, strong Deliv'rer,\nBe Thou still my Strength and Shield;\nBe Thou still my Strength and Shield.",
+      "3. Lord, I trust Thy mighty power,\nWondrous are Thy works of old;\nThou deliver'st Thine from thralldom,\nWho for naught themselves had sold:\nThou didst conquer, Thou didst conquer,\nSin, and Satan and the grave,\nSin, and Satan and the grave.",
+      "4. When I tread the verge of Jordan,\nBid my anxious fears subside;\nDeath of deaths, and hell's destruction,\nLand me safe on Canaan's side.\nSongs of praises, songs of praises,\nI will ever give to Thee;\nI will ever give to Thee.",
+      "5. Musing on my habitation,\nMusing on my heav'nly home,\nFills my soul with holy longings:\nCome, my Jesus, quickly come;\nVanity is all I see;\nLord, I long to be with Thee!\nLord, I long to be with Thee!"
+    ],
+    "credits": "Words: William Williams, 1745.  Translated by Peter Williams, 1771. Music: Cwm Rhondda, as printed in the Trinity Hymnal (1990), no. 598.",
+    "version": 2,
+    "meter": "8.7.8.7.8.7.7"
+  },
+  {
     "id": 96,
     "psalm_number": 146,
     "title": "Hallelujah, Praise Jehovah, O My Soul (Psalm 146)",
@@ -3419,6 +3718,24 @@
       "4. Hallelujah, praise Jehovah,\nO my soul, Jehovah praise;\nI will sing the glorious praises\nOf my God through all my days.\nOver all God reigns forever,\nThrough all ages He is King;\nUnto Him, your God, O Zion,\nJoyful hallelujahs sing."
     ],
     "credits": "Words: Psalm 146.  Translated by United Presbyterian Board of Publication, 1909. Music: 'Ripley (Gregorian)' from a Gregorian Chant. Setting: Lowell Mason, 1839. copyright: public domain.  This score is a part of the Open Hymnal Project, 2026 Revision."
+  },
+  {
+    "id": 592,
+    "title": "Hallelujah, Praise Jehovah, O My Soul (Psalm 146)",
+    "tune": "Ripley (Gregorian)",
+    "composer_arranger": "from Gregorian Chant &Mason",
+    "midi_url": "Hallelujah_Praise_Jehovah_O_My_Soul-Ripley-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Hallelujah, praise Jehovah,\nO my soul, Jehovah praise;\nI will sing the glorious praises\nOf my God through all my days.\nPut no confidence in princes,\nNor for help on man depend;\nHe shall die, to dust returning,\nAnd his purposes shall end.",
+      "2. Happy is the man that chooses\nIsrael's God to be his aid;\nHe is blest whose hope of blessing\nOn the Lord his God is stayed.\nHeav'n and earth the Lord created,\nSeas and all that they contain;\nHe delivers from oppression,\nRighteousness He will maintain.",
+      "3. Food He daily gives the hungry,\nSets the mourning pris'ner free,\nRaises those bowed down with anguish,\nMakes the sightless eye to see.\nWell Jehovah loves the righteous,\nAnd the stranger He befriends,\nHelps the fatherless and widow,\nJudgment on the wicked sends.",
+      "4. Hallelujah, praise Jehovah,\nO my soul, Jehovah praise;\nI will sing the glorious praises\nOf my God through all my days.\nOver all God reigns forever,\nThrough all ages He is King;\nUnto Him, your God, O Zion,\nJoyful hallelujahs sing."
+    ],
+    "credits": "Words: Psalm 146.  Translated by United Presbyterian Board of Publication, 1909. Music: Ripley (Gregorian), as printed in the Trinity Hymnal (1990), no. 57.",
+    "psalm_number": 146,
+    "version": 2,
+    "meter": "8.7.8.7.8.7.8.7"
   },
   {
     "id": 97,
@@ -3612,6 +3929,23 @@
     "credits": "Words: Joseph H. Gilmore, 1862.Music and Setting: 'He Leadeth Me' William B. Bradbury, 1864. copyright: public domain.  This score is a part of the Open Hymnal Project, 2007 Revision."
   },
   {
+    "id": 593,
+    "title": "He Leadeth Me",
+    "tune": "He Leadeth Me",
+    "composer_arranger": "Bradbury, W.",
+    "midi_url": "He_Leadeth_Me-He_Leadeth_Me-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. He leadeth me, O blessèd thought!\nO words with heav'nly comfort fraught!\nWhate'er I do, where'er I be\nStill 'tis God's hand that leadeth me.\nHe leadeth me, He leadeth me,\nBy His own hand He leadeth me;\nHis faithful follow'r I would be,\nFor by His hand He leadeth me.",
+      "2. Sometimes mid scenes of deepest gloom,\nSometimes where Eden's bowers bloom,\nBy waters still, ov'r troubled sea,\nStill 'tis His hand that leadeth me.\nHe leadeth me, He leadeth me,\nBy His own hand He leadeth me;\nHis faithful follow'r I would be,\nFor by His hand He leadeth me.",
+      "3. Lord, I would place my hand in Thine,\nNor ever murmur nor repine;\nContent, whatever lot I see,\nSince 'tis my God that leadeth me.\nHe leadeth me, He leadeth me,\nBy His own hand He leadeth me;\nHis faithful follow'r I would be,\nFor by His hand He leadeth me.",
+      "4. And when my task on earth is done,\nWhen by Thy grace the vict'ry's won,\nE'en death's cold wave I will not flee,\nSince God through Jordan leadeth me.\nHe leadeth me, He leadeth me,\nBy His own hand He leadeth me;\nHis faithful follow'r I would be,\nFor by His hand He leadeth me."
+    ],
+    "credits": "Words: Joseph H. Gilmore, 1862. Music: He Leadeth Me, as printed in the Trinity Hymnal (1990), no. 600.",
+    "version": 2,
+    "meter": "8.8.8.8.8.8.8.8"
+  },
+  {
     "id": 108,
     "title": "He Was Not Willing",
     "tune": "He Was Not Willing",
@@ -3757,6 +4091,23 @@
     "credits": "Words: attr. Ignaz Franz, 1774. Translated by Clarence A. Walworth, 1858. Music: 'Te Deum' or 'Hursley' or 'Grosser Gott, wir Loben Dich' from Katholisches Gesangbuch, Maria Theresa, 1774. Setting: \"Hymns Ancient and Modern\", 1869, alt. copyright: public domain.  This score is a part of the Open Hymnal Project, 2005 Revision."
   },
   {
+    "id": 594,
+    "title": "Holy God, We Praise Thy Name",
+    "tune": "Te Deum or Hursley or Grosser Gott, wir Loben Dich",
+    "composer_arranger": "from Katholisches Gesangbuch, Maria Theresa, 1774",
+    "midi_url": "Holy_God_We_Praise_Thy_Name-Te_Deum_or_Hursley_or_Grosser_Gott_wir_Loben_Dich-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Holy God, we praise Thy Name;\nLord of all, we bow before Thee!\nAll on earth Thy scepter claim,\nAll in Heaven above adore Thee;\nInfinite Thy vast do main,\nEverlasting is Thy reign.",
+      "2. Hark! the loud celestial hymn\nAngel choirs above are raising,\nCherubim and seraphim,\nIn unceasing chorus praising;\nFill the  heavens with sweet ac cord:\nHoly, holy, holy, Lord.",
+      "3. Lo! the apostolic train\nJoin the sacred Name to hallow;\nProphets swell the loud refrain,\nAnd the white robed martyrs follow;\nAnd from  morn to set of  sun,\nThrough the Church the song goes on.",
+      "4.  Δ Holy Father, Holy Son,\nHoly Spirit, Three we name Thee;\nWhile in essence only One,\nUndivided God we claim Thee;\nAnd a doring bend the  knee,\nWhile we own the mystery."
+    ],
+    "credits": "Words: attr. Ignaz Franz, 1774. Translated by Clarence A. Walworth, 1858. Music: Te Deum or Hursley or Grosser Gott, wir Loben Dich, as printed in the Trinity Hymnal (1990), no. 103.",
+    "version": 2,
+    "meter": "7.8.7.8.7.7"
+  },
+  {
     "id": 115,
     "title": "Holy Spirit, Ever Dwelling",
     "tune": "Ebenezer or Ton-Y-Botel",
@@ -3784,6 +4135,23 @@
       "4. Holy, holy, holy! Lord God Almighty!\nAll Thy works shall praise Thy Name,\nin earth, and sky, and sea;\nHoly, holy, holy; merciful and mighty!\nGod in three Persons, blessed Trinity!"
     ],
     "credits": "Words: Reginald Heber, 1826. Music: 'Nicaea' John Bacchus Dykes, 1861. Setting: \"Hymns Ancient and Modern\", 1869. copyright: public domain.  This score is a part of the Open Hymnal Project, 2005 Revision."
+  },
+  {
+    "id": 595,
+    "title": "Holy, Holy, Holy",
+    "tune": "Nicaea",
+    "composer_arranger": "Dykes, J.",
+    "midi_url": "Holy_Holy_Holy-Nicaea-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Holy, holy, holy! Lord God Almighty!\nEarly in the morning\nour song shall rise to Thee;\nHoly, holy, holy, merciful and mighty!\nGod in three Persons, blessed Trinity!",
+      "2. Holy, holy, holy! All the saints adore Thee,\nCasting down their golden crowns\naround the glassy sea;\nCherubim and seraphim falling down before Thee,\nWho was, and is, and evermore shall be.",
+      "3. Holy, holy, holy! though the darkness hide Thee,\nThough the eye of sinful man\nThy glory may not see;\nOnly Thou art holy; there is none beside Thee,\nPerfect in pow'r, in love, and purity.",
+      "4. Holy, holy, holy! Lord God Almighty!\nAll Thy works shall praise Thy Name,\nin earth, and sky, and sea;\nHoly, holy, holy; merciful and mighty!\nGod in three Persons, blessed Trinity!"
+    ],
+    "credits": "Words: Reginald Heber, 1826. Music: Nicaea, as printed in the Trinity Hymnal (1990), no. 100.",
+    "version": 2,
+    "meter": "11.7.6.12.9"
   },
   {
     "id": 116,
@@ -3908,6 +4276,26 @@
     "credits": "Words: John Rippon, 1787. Music: 'Foundation (Funk)' or 'Protection' Joseph Funk, 1832. Setting: \"Union Harmony\", 1837. copyright: public domain.  This score is a part of the Open Hymnal Project, 2007 Revision."
   },
   {
+    "id": 596,
+    "title": "How Firm A Foundation",
+    "tune": "Foundation (Funk) or Protection",
+    "composer_arranger": "Funk, J.",
+    "midi_url": "How_Firm_A_Foundation-Foundation_or_Protection-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. How firm a foundation, ye saints of the Lord,\nIs laid for your faith in His excellent Word!\nWhat more can He say than to you He hath said,\nYou, who unto Jesus for refuge have fled?",
+      "2. In every condition, in sickness, in health;\nIn poverty's vale, or abounding in wealth;\nAt home and abroad, on the land, on the sea,\nAs thy days demand, shall thy strength ever be.",
+      "3. Fear not, I am with thee, O be not dismayed,\nFor I am thy God and will still give thee aid;\nI'll strengthen and help thee, and cause thee to stand\nUpheld by My righteous, omnipotent hand.",
+      "4. When through the deep waters I call thee to go,\nThe rivers of woe shall not thee overflow;\nFor I will be with thee, thy troubles to bless,\nAnd sanctify to thee thy deepest distress.",
+      "5. When through fiery trials thy pathways shall lie,\nMy grace, all sufficient, shall be thy supply;\nThe flame shall not hurt thee; I only design\nThy dross to consume, and thy gold to refine.",
+      "6. Even down to old age all My people shall prove\nMy sovereign, eternal, unchangeable love;\nAnd when hoary hairs shall their temples adorn,\nLike lambs they shall still in My bosom be borne.",
+      "7. The soul that on Jesus has leaned for repose,\nI will not, I will not desert to its foes;\nThat soul, though all hell should endeavor to shake,\nI'll never, no never, no never forsake."
+    ],
+    "credits": "Words: John Rippon, 1787. Music: Foundation (Funk) or Protection, as printed in the Trinity Hymnal (1990), no. 94.",
+    "version": 2,
+    "meter": "11.11.11.11"
+  },
+  {
     "id": 482,
     "psalm_number": 92,
     "title": "How good it is to thank the Lord (Psalm 92)",
@@ -4015,6 +4403,22 @@
     "credits": "Words: Henrietta L. von Hayn, 1778. Translation composite. Music: 'Weil Ich Jesu Schäflein Bin' from Bruder Choral-Buch, 1784. Setting: \"Church Book for the Use of Evangelical Lutheran Congregations\", 1893. copyright: public domain.  This score is a part of the Open Hymnal Project, 2010 Revision."
   },
   {
+    "id": 597,
+    "title": "I Am Jesus' Little Lamb",
+    "tune": "Weil Ich Jesu Schäflein Bin",
+    "composer_arranger": "from Bruder Choral-Buch, 1784",
+    "midi_url": "I_Am_Jesus_Little_Lamb-Weil_Ich_Jesu_Schflein_Bin-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I am Jesus' little lamb,\nEver glad at heart I am;\nFor my Shepherd gently  guides me,\nKnows my need, and well provides  me,\nLoves me ev'ry day the same,\nEven calls me by my name.",
+      "2. Day by day, at home, away,\nJesus is my Staff and Stay.\nWhen I hunger, Jesus  feeds  me,\nInto pleasant pastures  leads  me;\nWhen I thirst, He bids me go\nWhere the quiet waters flow.",
+      "3. Who so happy as I am,\nEven now the Shepherd's lamb?\nAnd when my short life is  end ed,\nBy His angel host at tend ed,\nHe shall fold me to His breast,\nThere within His arms to rest."
+    ],
+    "credits": "Words: Henrietta L. von Hayn, 1778. Translation composite. Music: Weil Ich Jesu Schäflein Bin, as printed in the Trinity Hymnal (1990), no. 192.",
+    "version": 2,
+    "meter": "7.7.8.8.7.7"
+  },
+  {
     "id": 497,
     "title": "I Am Thine, O Lord",
     "tune": "DRAW ME NEARER",
@@ -4029,6 +4433,24 @@
     "midi_url": "assets/midi/I_Am_Thine_O_Lord-DRAW_ME_NEARER.mid",
     "mp3_url": "",
     "credits": "Words: Fanny J. Crosby, 1875. Music: 'DRAW ME NEARER' William H. Doane, 1875. copyright: public domain."
+  },
+  {
+    "id": 598,
+    "title": "I Am Thine, O Lord",
+    "tune": "DRAW ME NEARER",
+    "midi_url": "I_Am_Thine_O_Lord-DRAW_ME_NEARER-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I am Thine, O Lord, I have heard Thy voice,\nAnd it told Thy love to me;\nBut I long to rise in the arms of faith\nAnd be closer drawn to Thee.\nDraw me nearer, nearer blessed Lord,\nTo the cross where Thou hast died.\nDraw me nearer, nearer, nearer blessed Lord,\nTo Thy precious, bleeding side.",
+      "2. Consecrate me now to Thy service, Lord,\nBy the power of grace divine;\nLet my soul look up with a steadfast hope,\nAnd my will be lost in Thine.\nDraw me nearer, nearer blessed Lord,\nTo the cross where Thou hast died.\nDraw me nearer, nearer, nearer blessed Lord,\nTo Thy precious, bleeding side.",
+      "3. O the pure delight of a single hour\nThat before Thy throne I spend,\nWhen I kneel in prayer, and with Thee, my God\nI commune as friend with friend!\nDraw me nearer, nearer blessed Lord,\nTo the cross where Thou hast died.\nDraw me nearer, nearer, nearer blessed Lord,\nTo Thy precious, bleeding side.",
+      "4. There are depths of love that I cannot know\nTill I cross the narrow sea;\nThere are heights of joy that I may not reach\nTill I rest in peace with Thee.\nDraw me nearer, nearer blessed Lord,\nTo the cross where Thou hast died.\nDraw me nearer, nearer, nearer blessed Lord,\nTo Thy precious, bleeding side."
+    ],
+    "credits": "Words: Fanny J. Crosby, 1875. Music: DRAW ME NEARER, as printed in the Trinity Hymnal (1990), no. 533.",
+    "Author": "Fanny Crosby",
+    "Composer": "William H. Doane",
+    "version": 2,
+    "meter": "10.7.10.7.8.7.10.7"
   },
   {
     "id": 123,
@@ -4829,6 +5251,22 @@
     "credits": "Words: Anna B. Warner, 1860. Music: 'untitled' by William B. Bradbury, 1862. Setting: William B. Bradbury, 1866. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
   },
   {
+    "id": 599,
+    "title": "Jesus Loves Me",
+    "tune": "untitled",
+    "composer_arranger": "Bradbury, W.",
+    "midi_url": "Jesus_Loves_Me-untitled-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Jesus loves me! This I know,\nFor the Bible tells me so.\nLittle ones to Him belong;\nThey are weak, but He is strong.\nYes, Jesus loves me! Yes, Jesus loves me!\nYes, Jesus loves me! The Bible tells me so.",
+      "2. Jesus loves me! He who died\nHeaven's gate to open wide;\nHe will wash away my sin,\nLet His little child come in.\nYes, Jesus loves me! Yes, Jesus loves me!\nYes, Jesus loves me! The Bible tells me so.",
+      "3. Jesus loves me! He will stay\nClose beside me all the way;\nThou hast bled and died for me,\nI will henceforth live for Thee.\nYes, Jesus loves me! Yes, Jesus loves me!\nYes, Jesus loves me! The Bible tells me so."
+    ],
+    "credits": "Words: Anna B. Warner, 1860. Music: untitled, as printed in the Trinity Hymnal (1990), no. 189.",
+    "version": 2,
+    "meter": "7.7.7.7.10.11"
+  },
+  {
     "id": 155,
     "title": "Jesus Shall Reign (Psalm 72)",
     "tune": "Duke Street",
@@ -5283,6 +5721,23 @@
     ],
     "credits": "Words: John Cennick, 1752. Altered by Charles Wesley, 1758, alt., as in Trinity Hymnal (1990), no. 318. Music: 'Holywood'. Alternate tune per Trinity Hymnal (Orthodox Presbyterian Church / Great Commission Publications). copyright: public domain (tune).",
     "meter": "8.7.8.7.8.7"
+  },
+  {
+    "id": 600,
+    "title": "Lo! He Comes With Clouds Descending",
+    "tune": "Holywood",
+    "composer_arranger": "",
+    "midi_url": "Lo_He_Comes_With_Clouds_Descending-Holywood-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Lo! he comes with clouds descending,\nonce for favored sinners slain;\nthousand thousand saints attending\nswell the triumph of his train.\nAlleluia! Alleluia!\nGod appears on earth to reign.",
+      "2. Ev'ry eye shall now behold him,\nrobed in dreadful majesty;\nthose who set at naught and sold him,\npierced, and nailed him to the tree,\ndeeply wailing, deeply wailing,\nshall the true Messiah see.",
+      "3. Ev'ry island, sea, and mountain,\nheav'n and earth, shall flee away;\nall who hate him must, confounded,\nhear the trump proclaim the day:\nCome to judgment! Come to judgment!\nCome to judgment, come away!",
+      "4. Now Redemption, long expected,\nsee in solemn pomp appear!\nAll his saints, by man rejected,\nnow shall meet him in the air.\nAlleluia! Alleluia!\nSee the day of God appear!"
+    ],
+    "credits": "Words: John Cennick, 1752. Altered by Charles Wesley, 1758, alt., as in Trinity Hymnal (1990), no. 318. Music: Holywood, as printed in the Trinity Hymnal (1990), no. 318.",
+    "meter": "8.7.8.7.8.7",
+    "version": 2
   },
   {
     "id": 572,
@@ -6213,6 +6668,26 @@
     "credits": "Words: Psalm 115, The Psalter, 1912 (public domain). Tune: 'Gairney Bridge' (CM)."
   },
   {
+    "id": 601,
+    "title": "Not Unto Us, O LORD of Heaven (Psalm 115)",
+    "tune": "Gairney Bridge",
+    "composer_arranger": "",
+    "midi_url": "Not_Unto_Us_O_LORD_of_Heaven-Gairney_Bridge-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1 Not unto us, O Lord of heav'n,\nBut unto Thee be glory giv'n;\nIn love and truth Thou dost fulfill\nThe counsels of Thy sov'reign will;\nThough nations fail Thy pow'r to own,\nYet Thou dost reign, and Thou alone.",
+      "2 The idol gods of heathen lands\nAre but the work of human hands:\nThey cannot see, they cannot speak,\nTheir ears are deaf, their hands are weak;\nLike them shall be all those who hold\nTo gods of silver and of gold.",
+      "3 Let Israel trust in God alone,\nThe Lord Whose grace and pow'r are known;\nTo Him your full allegiance yield,\nAnd He will be your help and shield;\nAll those who fear Him God will bless,\nHis saints have proved His faithfulness.",
+      "4 All ye that fear Him and adore,\nThe Lord increase you more and more;\nBoth great and small who Him confess,\nYou and your children He will bless;\nYea, blest are ye of Him Who made\nThe heav'ns, and earth's foundations laid.",
+      "5 The heav'ns are God's since time began,\nBut He hath giv'n the earth to man;\nThe dead praise not the living God,\nBut we will sound His praise abroad.\nYea, we will ever bless His Name;\nPraise ye the Lord, His praise proclaim."
+    ],
+    "credits": "Words: Psalm 115, The Psalter, 1912 (public domain). Tune: 'Gairney Bridge' (CM). Music: Gairney Bridge, as printed in the Trinity Hymnal (1990), no. 67.",
+    "meter": "CM",
+    "text_source": "The Psalter, 1912",
+    "psalm_number": 115,
+    "version": 2
+  },
+  {
     "id": 203,
     "title": "Not Worthy, Lord, to Gather Up the Crumbs",
     "tune": "Eventide",
@@ -6245,6 +6720,24 @@
     "midi_url": "http://www.hymntime.com/tch/mid/o/l/d/1/old_124th.mid",
     "mp3_url": "",
     "credits": "Words: Psalm 124, The Psalter, 1912 / Scottish Psalter, 1650 tradition (public domain). Tune: 'Old 124th' (10.10.10.10 (irregular))."
+  },
+  {
+    "id": 602,
+    "title": "Now Israel May Say, and That in Truth (Psalm 124)",
+    "tune": "Old 124th",
+    "composer_arranger": "",
+    "midi_url": "Now_Israel_May_Say_and_That_in_Truth-Old_124th-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1 Now Israel may say, and that in truth\nIf that the Lord had not our right maintained;\nIf that the Lord had not with us remained,\nWhen cruel men against us rose to strive,\nWe surely had been swallowed up alive",
+      "2 Yea, when their wrath against us fiercely rose,\nThe swelling tide had o'er us spread its wave,\nThe raging stream had then become our grave,\nThe surging flood, in proudly selling roll,\nMust surely then had overwhelmed our soul.",
+      "3 Blest be the Lord Who made us not their prey;\nAs from the snare a bird escapeth free,\nTheir net is rent and so escaped are we;\nOur only help is in Jehovah's Name,\nWho made the earth and all the heav'nly frame."
+    ],
+    "credits": "Words: Psalm 124, The Psalter, 1912 / Scottish Psalter, 1650 tradition (public domain). Tune: 'Old 124th' (10.10.10.10 (irregular)). Music: Old 124th, as printed in the Trinity Hymnal (1990), no. 614.",
+    "meter": "10.10.10.10 (irregular)",
+    "text_source": "The Psalter, 1912 / Scottish Psalter, 1650 tradition",
+    "psalm_number": 124,
+    "version": 2
   },
   {
     "id": 204,
@@ -7341,6 +7834,26 @@
     "credits": "Words: Robert Grant. Music: 'LYONS' Johann Michael Haydn (attr.). copyright: public domain."
   },
   {
+    "id": 603,
+    "title": "O Worship the King",
+    "tune": "LYONS",
+    "midi_url": "O_Worship_the_King-LYONS-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. O worship the king all glorious above,\nO gratefully sing his power and his love;\nOur shield and defender, the ancient of days,\nPavilioned in splendor, and girded with praise.",
+      "2. O tell of his might, O sing of his grace,\nWhose robe is the light, whose canopy space.\nHis chariots of wrath the deep thunderclouds form,\nAnd dark is his path on the wings of the storm.",
+      "3. The earth with its store of wonders untold,\nAlmighty, thy pow'r hath founded of old;\nHath stablished it fast by a changeless decree,\nAnd round it hath cast, like a mantle, the sea.",
+      "4. Thy bountiful care what tongue can recite?\nIt breathes in the air; it shines in the light;\nIt streams from the hills; it descends to the plain;\nAnd sweetly distils in the dew and the rain.",
+      "5. Frail children of dust, and feeble as frail,\nIn thee do we trust, nor find thee to fail;\nThy mercies how tender, how firm to the end,\nOur Maker, Defender, Redeemer, and Friend!",
+      "6. O measureless might! ineffable love!\nWhile angels delight to hymn thee above,\nThe humbler creation, though feeble their lays,\nWith true adoration shall lisp to thy praise."
+    ],
+    "credits": "Words: Robert Grant. Music: LYONS, as printed in the Trinity Hymnal (1990), no. 2.",
+    "Author": "Robert Grant",
+    "Composer": "Johann Michael Haydn (attr.)",
+    "version": 2,
+    "meter": "10.10.11.11"
+  },
+  {
     "id": 420,
     "psalm_number": 101,
     "title": "Of Mercy and of Justice, LORD (Psalm 101)",
@@ -7376,6 +7889,28 @@
       "9. Δ Christ, to Thee with God the Father,\nAnd, O Holy Ghost, to Thee,\nHymn and chant with high thanksgiving,\nAnd unwearied praises be:\nHonor, glory, and dominion,\nAnd eternal victory,\nEvermore and evermore!"
     ],
     "credits": "Words: Aurelius Prudentius Clemens, 5th Century.  Verses 1, 4-8 translated by John Mason Neale, 1854. Verses 2-3, 9 translated by Henry Williams Baker, 1859. Music: 'Divinum Mysterium (Isorythmic)' or 'Corde Natus (Isorythmic)' or 'Corde Natus No. 2'Latin Plainsong, 13th Century. Setting: Henry Thomas Smart, 1872. copyright: public domain.  This score is a part of the Open Hymnal Project, 2026 Revision."
+  },
+  {
+    "id": 604,
+    "title": "Of The Father's Love Begotten",
+    "tune": "Divinum Mysterium or Corde Natus",
+    "composer_arranger": "Latin",
+    "midi_url": "Of_The_Fathers_Love_Begotten-Divinum_Mysterium_or_Corde_Natus-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Of the Father's love begotten\nEre the worlds began to be,\nHe is Alpha and Omega,\nHe the source, the ending He,\nOf the things that are, that have been,\nAnd that future years shall see,\nEvermore and evermore!",
+      "2. At His Word they were created;\nHe commanded; it was done:\nHeav'n and earth and depths of ocean\nIn their threefold order one;\nAll that grows beneath the shining\nOf the moon and burning sun,\nEvermore and evermore!",
+      "3. He is found in human fashion,\nDeath and sorrow here to know,\nThat the race of Adam's children,\nDoomed by law to endless woe,\nMay not henceforth die and perish\nIn the dreadful gulf below,\nEvermore and evermore!",
+      "4. Oh that birth forever blessèd!\nWhen the virgin, full of grace,\nBy the Holy Ghost conceiving,\nBare the Savior of our race;\nAnd the Babe, the world's Redeemer,\nFirst revealed His sacred face,\nEvermore and evermore!",
+      "5. O ye heights of heav'n adore Him;\nAngel hosts, His praises sing;\nPow'rs, dominions, bow before Him,\nand extol our God and King:\nLet no tongue on earth be silent,\nEvery voice in concert ring,\nEvermore and evermore!",
+      "6. He is here, Whom seers in old time\nChanted of, while ages ran;\nWhom the writings of the prophets\nPromised since the world began:\nThen foretold, now manifested,\nto receive the praise of man,\nEvermore and evermore!",
+      "7. Righteous Judge of souls departed,\nRighteous King of them that live,\nOn the Father's throne exalted\nNone in might with Thee may strive;\nWho at last in vengeance coming\nSinners from Thy face shalt drive,\nEvermore and evermore!",
+      "8. Thee let old men, Thee let young men,\nThee let choirs of infants sing;\nThee the matrons and the virgins,\nAnd the children answering:\nLet their guileless songs re-echo,\nAnd the heart its music bring,\nEvermore and evermore!",
+      "9. Δ Christ, to Thee with God the Father,\nAnd, O Holy Ghost, to Thee,\nHymn and chant with high thanksgiving,\nAnd unwearied praises be:\nHonor, glory, and dominion,\nAnd eternal victory,\nEvermore and evermore!"
+    ],
+    "credits": "Words: Aurelius Prudentius Clemens, 5th Century.  Verses 1, 4-8 translated by John Mason Neale, 1854. Verses 2-3, 9 translated by Henry Williams Baker, 1859. Music: Divinum Mysterium or Corde Natus, as printed in the Trinity Hymnal (1990), no. 162.",
+    "version": 2,
+    "meter": "8.7.8.7.8.7.7"
   },
   {
     "id": 236,
@@ -7472,6 +8007,24 @@
       "5. Speak, O God, and I will hear Thee,\nLet Thy will be done indeed;\nMay I undisturbed draw near Thee\nWhile Thou dost Thy people feed.\nHere of life the fountain flows,\nHere is balm for all our woes."
     ],
     "credits": "Words: Benjamin Schmolck, 1730.  Translated by Catherine Winkworth, 1863. Music: 'Unser Herrscher' or 'Neander' Joachim Neander, 1680. Setting: \"Chorale Book for England\", 1863. copyright: public domain.  This score is a part of the Open Hymnal Project, 2009 Revision."
+  },
+  {
+    "id": 606,
+    "title": "Open Now Thy Gates of Beauty",
+    "tune": "Unser Herrscher or Neander",
+    "composer_arranger": "Neander, J.",
+    "midi_url": "Open_Now_Thy_Gates_of_Beauty-Unser_Herrscher_or_Neander-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Open now thy gates of beauty,\nZion, let me enter there,\nWhere my soul in joyful duty\nWaits for Him Who answers prayer.\nOh, how blessèd is this place,\nFilled with solace, light and grace!",
+      "2. Lord, my God, I come before Thee,\nCome Thou also unto me;\nWhere we find Thee and adore Thee,\nThere a heav'n on earth must be.\nTo my heart, oh, enter Thou,\nLet it be Thy temple now!",
+      "3. Here Thy praise is gladly chanted,\nHere Thy seed is duly sown;\nLet my soul, where it is planted,\nBring forth precious sheaves alone,\nSo that all I hear may be\nFruitful unto life in me.",
+      "4. Thou my faith increase and quicken,\nLet me keep Thy gift divine,\nHowsoe'er temptations thicken;\nMay Thy Word still o'er me shine\nAs my guiding star through life,\nAs my comfort in my strife.",
+      "5. Speak, O God, and I will hear Thee,\nLet Thy will be done indeed;\nMay I undisturbed draw near Thee\nWhile Thou dost Thy people feed.\nHere of life the fountain flows,\nHere is balm for all our woes."
+    ],
+    "credits": "Words: Benjamin Schmolck, 1730.  Translated by Catherine Winkworth, 1863. Music: Unser Herrscher or Neander, as printed in the Trinity Hymnal (1990), no. 376.",
+    "version": 2,
+    "meter": "8.7.8.7.7.7"
   },
   {
     "id": 242,
@@ -7735,6 +8288,26 @@
       "7. Praise to the Lord, O let all that is in me adore Him!\nAll that hath life and breath, come now with praises before Him.\nLet the Amen\nsound from His people again,\nGladly for aye we adore Him."
     ],
     "credits": "Words: Joachim Neander, 1680. Translated by Catherine Winkworth, 1863. Music: 'Lobe den Herren' from Ander Theil des Erneuerten Gesangbuch, 1665. Setting: William Sterndale Bennett, 1863, alt. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
+  },
+  {
+    "id": 607,
+    "title": "Praise To The Lord, The Almighty",
+    "tune": "Lobe den Herren",
+    "composer_arranger": "from Ander Theil des Erneuerten Gesangbuch, 1665 &Bennett",
+    "midi_url": "Praise_To_The_Lord_The_Almighty-Lobe_den_Herren-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Praise to the Lord, the Almighty, the King of creation!\nO my soul, praise Him, for He is thy health and salvation!\nAll ye who hear,\nnow to His temple draw near;\nPraise Him in glad adoration.",
+      "2. Praise to the Lord, Who o'er all things so wondrously reigneth,\nShelters thee under His wings, yea, so gently sustaineth!\nHast thou not seen\nhow thy desires have been\nGranted in what He ordaineth",
+      "3. Praise to the Lord, Who hath fearfully, wondrously, made thee;\nHealth hath vouchsafed and, when heedlessly falling, hath stayed thee.\nWhat need or grief\never hath failed of relief?\nWings of His mercy did shade thee.",
+      "4. Praise to the Lord, Who doth prosper thy work and defend thee;\nSurely His goodness and mercy here daily attend thee.\nPonder anew\nwhat the Almighty can do,\nIf with His love He befriend thee.",
+      "5. Praise to the Lord, Who, when tempests their warfare are waging,\nWho, when the elements madly around thee are raging,\nBiddeth them cease,\nturneth their fury to peace,\nWhirlwinds and waters assuaging.",
+      "6. Praise to the Lord, Who, when darkness of sin is abounding,\nWho, when the godless do triumph, all virtue confounding,\nSheddeth His light,\nchaseth the horrors of night,\nSaints with His mercy surrounding.",
+      "7. Praise to the Lord, O let all that is in me adore Him!\nAll that hath life and breath, come now with praises before Him.\nLet the Amen\nsound from His people again,\nGladly for aye we adore Him."
+    ],
+    "credits": "Words: Joachim Neander, 1680. Translated by Catherine Winkworth, 1863. Music: Lobe den Herren, as printed in the Trinity Hymnal (1990), no. 53.",
+    "version": 2,
+    "meter": "14.14.4.7.8"
   },
   {
     "id": 472,
@@ -8510,6 +9083,23 @@
     "credits": "Words: John of Damascus (trans. John Mason Neale). Music: 'LANCASHIRE' Henry T. Smart. copyright: public domain."
   },
   {
+    "id": 608,
+    "title": "The Day of Resurrection",
+    "tune": "LANCASHIRE",
+    "midi_url": "The_Day_of_Resurrection-LANCASHIRE-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. The day of resurrection!\nEarth, tell it out abroad;\nThe Passover of gladness,\nThe Passover of God.\nFrom death to life eternal,\nFrom this world to the sky,\nOur Christ hath brought us over\nWith hymns of victory.",
+      "2. Our hearts be pure from evil,\nThat we may see aright\nThe Lord in rays eternal\nOf resurrection-light;\nAnd, listening to his accents,\nMay hear, so calm and plain,\nHis own \"All hail!\" and hearing,\nMay raise the victor strain.",
+      "3. Now let the heav'ns be joyful,\nLet earth her song begin;\nLet the round world keep triumph,\nAnd all that is therein;\nInvisible and visible,\nTheir notes let all things blend,\nFor Christ the Lord hath risen,\nOur joy that hath no end."
+    ],
+    "credits": "Words: John of Damascus (trans. John Mason Neale). Music: LANCASHIRE, as printed in the Trinity Hymnal (1990), no. 267.",
+    "Author": "John of Damascus (trans. John Mason Neale)",
+    "Composer": "Henry T. Smart",
+    "version": 2,
+    "meter": "7.6.7.6.7.6.7.6"
+  },
+  {
     "id": 282,
     "title": "The First Noel",
     "tune": "The First Noel",
@@ -9030,6 +9620,23 @@
     "credits": "Words: Maltbie D. Babcock. Music: 'TERRA BEATA' Franklin L. Sheppard. copyright: public domain."
   },
   {
+    "id": 609,
+    "title": "This Is My Father's World",
+    "tune": "TERRA BEATA",
+    "midi_url": "This_Is_My_Fathers_World-TERRA_BEATA-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. This is my Father's world,\nAnd to my list'ning ears,\nAll nature sings, and round me rings\nThe music of the spheres.\nThis is my Father's world:\nI rest me in the thought\nOf rocks and trees, of skies and seas;\nHis hand the wonders wrought.",
+      "2. This is my Father's world,\nThe birds their carols raise,\nThe morning light, the lily white,\nDeclare their Maker's praise.\nThis is my Father's world:\nHe shines in all that's fair;\nIn the rustling grass I hear him pass,\nHe speaks to me everywhere.",
+      "3. This is my Father's world,\nO let me ne'er forget\nThat though the wrong seems oft so strong,\nGod is the ruler yet.\nThis is my Father's world:\nThe battle is not done;\nJesus who died shall be satisfied,\nAnd earth and heav'n be one."
+    ],
+    "credits": "Words: Maltbie D. Babcock. Music: TERRA BEATA, as printed in the Trinity Hymnal (1990), no. 111.",
+    "Author": "Maltbie D. Babcock",
+    "Composer": "Franklin L. Sheppard",
+    "version": 2,
+    "meter": "6.6.8.6.6.6.9.6"
+  },
+  {
     "id": 303,
     "title": "Thou, Who at Thy First Eucharist",
     "tune": "Unde Et Memores",
@@ -9153,6 +9760,22 @@
       "3. Great things He has taught us, great things He has done,\nAnd great our rejoicing through Jesus the Son;\nBut purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see.\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give Him the glory, great things He has done."
     ],
     "credits": "Words: Fanny Crosby, 1875. Music and Setting: 'To God Be The Glory' William Howard Doane, 1875. copyright: public domain.  This score is a part of the Open Hymnal Project, 2013 Revision."
+  },
+  {
+    "id": 610,
+    "title": "To God Be The Glory",
+    "tune": "To God Be The Glory",
+    "composer_arranger": "Doane, W.",
+    "midi_url": "To_God_Be_The_Glory-To_God_Be_The_Glory-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. To God be the glory, great things He has done;\nSo loved He the world that He gave us His Son\nWho yielded His life an atonement for sin,\nAnd opened the life gate that all may go in.\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give Him the glory, great things He has done.",
+      "2. O perfect redemption, the purchase of blood,\nTo every believer the promise of God;\nThe vilest offender who truly believes,\nThat moment from Jesus a pardon receives.\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give Him the glory, great things He has done.",
+      "3. Great things He has taught us, great things He has done,\nAnd great our rejoicing through Jesus the Son;\nBut purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see.\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give Him the glory, great things He has done."
+    ],
+    "credits": "Words: Fanny Crosby, 1875. Music: To God Be The Glory, as printed in the Trinity Hymnal (1990), no. 55.",
+    "version": 2,
+    "meter": "11.11.11.11.6.6.6.6.11.11"
   },
   {
     "id": 461,
@@ -9298,6 +9921,24 @@
     "credits": "Words: John H. Sammis. Music: 'TRUST AND OBEY' Daniel B. Towner. copyright: public domain."
   },
   {
+    "id": 611,
+    "title": "Trust and Obey",
+    "tune": "TRUST AND OBEY",
+    "midi_url": "Trust_and_Obey-TRUST_AND_OBEY-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. When we walk with the Lord\nin the light of his word,\nwhat a glory he sheds on our way!\nWhile we do his good will,\nhe abides with us still,\nand with all who will trust and obey.\nTrust and obey,\nfor there's no other way\nto be happy in Jesus,\nbut to trust and obey.",
+      "2. Not a burden we bear,\nnot a sorrow we share,\nbut our toil he doth richly repay;\nnot a grief or a loss,\nnot a frown or a cross,\nbut is blest if we trust and obey.\nTrust and obey,\nfor there's no other way\nto be happy in Jesus,\nbut to trust and obey.",
+      "3. But we never can prove\nthe delights of his love\nuntil all on the altar we lay;\nfor the favor he shows,\nfor the joy he bestows,\nare for them who will trust and obey.\nTrust and obey,\nfor there's no other way\nto be happy in Jesus,\nbut to trust and obey.",
+      "4. Then in fellowship sweet\nwe will sit at his feet,\nor we'll walk by his side in the way;\nwhat he says we will do,\nwhere he sends we will go;\nnever fear, only trust and obey.\nTrust and obey,\nfor there's no other way\nto be happy in Jesus,\nbut to trust and obey."
+    ],
+    "credits": "Words: John H. Sammis. Music: TRUST AND OBEY, as printed in the Trinity Hymnal (1990), no. 672.",
+    "Author": "John H. Sammis",
+    "Composer": "Daniel B. Towner",
+    "version": 2,
+    "meter": "6.6.9.6.6.9.4.6.7.6"
+  },
+  {
     "id": 313,
     "title": "Twas In The Moon of Wintertime",
     "tune": "Huron Carol or Jesous Ahatonia or Une Jeunne Pucelle",
@@ -9419,6 +10060,22 @@
     "credits": "Words: Phillipp Nicolai, 1599. Translated by Catherine Winkworth, 1858. Music: 'Wachet Auf' Phillip Nicolai, 1599. Setting: \"Common Service Book\" (ULCA), 1917. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
   },
   {
+    "id": 612,
+    "title": "Wake, Awake, for Night Is Flying",
+    "tune": "Wachet Auf",
+    "composer_arranger": "Nicolai, P.",
+    "midi_url": "Wake_Awake_for_Night_Is_Flying-Wachet_Auf-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Wake, awake, for night is flying;\nThe watchmen on the heights are crying:\nAwake, Jerusalem, at last!\nMidnight hears the welcome voices\nAnd at the thrilling cry rejoices;\nCome forth, ye virgins, night is past;\nThe Bridegroom comes, awake;\nYour lamps with gladness take;\nAlleluia!\nAnd for His marriage feast prepare\nFor ye must go and meet Him there.",
+      "2. Zion hears the watchmen singing,\nAnd all her heart with joy is springing;\nShe wakes, she rises from her gloom;\nFor her Lord comes down all glorious,\nThe strong in grace, in truth victorious.\nHer Star is ris'n, her Light is come.\nAh come, Thou blessed One,\nGod's own beloved Son:\nAlleluia!\nWe follow till the halls we see\nWhere Thou hast bid us sup with Thee",
+      "3. Now let all the heav'ns adore Thee,\nAnd saints and angels sing before Thee,\nWith harp and cymbal's clearest tone;\nOf one pearl each shining portal,\nWhere we are with the choir immortal\nOf angels round Thy dazzling throne;\nNor eye hath seen, nor ear hath yet attained to hear What there is ours,\nbut we rejoice and sing to Thee\nOur hymn of joy eternally."
+    ],
+    "credits": "Words: Phillipp Nicolai, 1599. Translated by Catherine Winkworth, 1858. Music: Wachet Auf, as printed in the Trinity Hymnal (1990), no. 317.",
+    "version": 2,
+    "meter": "8.9.8.8.9.8.5.5.4.8.8"
+  },
+  {
     "id": 318,
     "title": "We All Believe in One True God",
     "tune": "Wir Glauben all an Einen Gott, Schoepfer or Apostolic Creed",
@@ -9445,6 +10102,22 @@
       "3. We all do extol Thee, Thou Leader triumphant,\nAnd pray that Thou still our Defender will be.\nLet Thy congregation escape tribulation;\nThy Name be ever praised! O Lord, make us free!"
     ],
     "credits": "Words: Anonymous circa 1597. Translated Theodore Baker, 1894. Music: 'Kremser' Traditional Dutch circa 1597. Setting: Eduard Kremser, 1877. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
+  },
+  {
+    "id": 613,
+    "title": "We Gather Together",
+    "tune": "Kremser",
+    "composer_arranger": "Dutch &Kremser",
+    "midi_url": "We_Gather_Together-Kremser-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. We gather together to ask the Lord's blessing;\nHe chastens and hastens His will to make known.\nThe wicked oppressing now cease from distressing.\nSing praises to His Name; He forgets not His own.",
+      "2. Beside us to guide us, our God with us joining,\nOrdaining, maintaining His kingdom divine;\nSo from the beginning the fight we were winning;\nThou, Lord, were at our side, all glory be Thine!",
+      "3. We all do extol Thee, Thou Leader triumphant,\nAnd pray that Thou still our Defender will be.\nLet Thy congregation escape tribulation;\nThy Name be ever praised! O Lord, make us free!"
+    ],
+    "credits": "Words: Anonymous circa 1597. Translated Theodore Baker, 1894. Music: Kremser, as printed in the Trinity Hymnal (1990), no. 363.",
+    "version": 2,
+    "meter": "12.11.12.11"
   },
   {
     "id": 320,
@@ -9544,6 +10217,25 @@
     "credits": "Words: African-American Spiritual, before 1899. Music: 'Were You There' African-American Spiritual, before 1899. Setting: attr. Charles Winfred Douglas, 1940. copyright: public domain.  This score is a part of the Open Hymnal Project, 2013 Revision."
   },
   {
+    "id": 614,
+    "title": "Were You There?",
+    "tune": "Were You There",
+    "composer_arranger": "African-American &Douglas",
+    "midi_url": "Were_You_There-Were_You_There-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Were you there when they crucified my Lord?\nWere you there when they crucified my Lord?\nSometimes it causes me to tremble, tremble, tremble.\nWere you there when they crucified my Lord?",
+      "2. Were you there when they nailed Him to the tree?\nWere you there when they nailed Him to the tree?\nSometimes it causes me to tremble, tremble, tremble.\nWere you there when they nailed Him to the tree?",
+      "3. Were you there when they pierced Him in the side?\nWere you there when they pierced Him in the side?\nOh!  Sometimes it causes me to tremble, tremble, tremble.\nWere you there when they pierced Him in the side?",
+      "4. Were you there when the sun refused to shine?\nWere you there when the sun refused to shine?\nSometimes it causes me to tremble, tremble, tremble.\nWere you there when the sun refused to shine?",
+      "5. Were you there when they laid Him in the tomb?\nWere you there when they laid Him in the tomb?\nSometimes it causes me to tremble, tremble, tremble.\nWere you there when they laid Him in the tomb?",
+      "6. Were you there when God raised Him from the tomb?\nWere you there when God raised Him from the tomb?\nOh! Sometimes it causes me to tremble, tremble, tremble.\nWere you there when God raised Him from the tomb?"
+    ],
+    "credits": "Words: African-American Spiritual, before 1899. Music: Were You There, as printed in the Trinity Hymnal (1990), no. 260.",
+    "version": 2,
+    "meter": "10.10.13.10"
+  },
+  {
     "id": 324,
     "title": "What A Friend We Have In Jesus",
     "tune": "untitled",
@@ -9571,6 +10263,22 @@
       "3. So bring Him incense, gold and myrrh,\nCome peasant, king to own Him;\nThe King of kings salvation brings,\nLet loving hearts enthrone Him.\nRaise, raise a song on high,\nThe virgin sings her lullaby.\nJoy, joy for Christ is born,\nThe Babe, the Son of Mary."
     ],
     "credits": "Words: William Chatterton Dix, 1865. Music: 'Greensleeves' 16th Century English Traditional. Setting: traditional from \"The Sunday School Hymnal and Service Book\", 1871. copyright: public domain.  This score is a part of the Open Hymnal Project, 2005 Revision."
+  },
+  {
+    "id": 615,
+    "title": "What Child Is This?",
+    "tune": "Greensleeves",
+    "composer_arranger": "English",
+    "midi_url": "What_Child_Is_This-Greensleeves-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. What Child is this who, laid to rest\nOn Mary's lap is sleeping?\nWhom angels greet with anthems sweet,\nWhile shepherds watch are keeping?\nThis, this is Christ the King,\nWhom shepherds guard and angels sing;\nHaste, haste, to bring Him laud,\nThe Babe, the Son of Mary.",
+      "2. Why lies He in such mean estate,\nWhere ox and ass are feeding?\nGood Christians, fear, for sinners here\nThe silent Word is pleading.\nNails, spear shall pierce Him through,\nThe cross be borne for me, for you.\nHail, hail the Word made flesh,\nThe Babe, the Son of Mary.",
+      "3. So bring Him incense, gold and myrrh,\nCome peasant, king to own Him;\nThe King of kings salvation brings,\nLet loving hearts enthrone Him.\nRaise, raise a song on high,\nThe virgin sings her lullaby.\nJoy, joy for Christ is born,\nThe Babe, the Son of Mary."
+    ],
+    "credits": "Words: William Chatterton Dix, 1865. Music: Greensleeves, as printed in the Trinity Hymnal (1990), no. 213.",
+    "version": 2,
+    "meter": "8.7.8.7.6.8.6.7"
   },
   {
     "id": 326,
