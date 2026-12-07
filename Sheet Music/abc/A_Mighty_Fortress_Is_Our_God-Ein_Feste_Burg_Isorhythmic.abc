@@ -94,39 +94,39 @@ K: C % key signature
 %%MIDI program 4 0 % Piano 1
 %
 % 1
-[V: S1V1] [Q:1/4=110] c | c c G/A/ B | c/B/ A !fermata!G c | B A G A | (F/E/ D) !fermata!C
+[V: S1V1] [Q:1/4=110] c | c c G/A/ B | c/B/ A G c | B A G A | (F/E/ D) !fermata!C
 w: 1.~A might- y for- * tress is * our God, a bul- wark nev- er fail- * * ing;
 w: 2.~Did we in our * own strength * con- fide, our striv- ing would be los- * * ing;
 w: 3.~And though this world, * with de- * vils filled, should threat- en to un- do * * us,
 w: 4.~That word a- bove * all earth- * ly powers, no thanks to them, a- bid- * * eth;
-[V: S1V2] E | C E D G | E ^F !ferm!G E | E C C C | (A, B,) !ferm!C
-[V: S2V1] G, | G, G, B, B, | A, D/C/ !invertedfermata!B, A, | G, F, E, E, | (F, G,) !invertedfermata!E,
-[V: S2V2] C, | E, C, G, E, | A, D, !ferm!G, A, | E, F, C, A,, | (D, G,,) !ferm!C,
+[V: S1V2] E | C E D G | E ^F G E | E C C C | (A, B,) !ferm!C
+[V: S2V1] G, | G, G, B, B, | A, D/C/ B, A, | G, F, E, E, | (F, G,) !invertedfermata!E,
+[V: S2V2] C, | E, C, G, E, | A, D, G, A, | E, F, C, A,, | (D, G,,) !ferm!C,
 % 5
-[V: S1V1] c | c c G/A/ B | c/B/ A !fermata!G c | B A G A | (F/E/ D) !fermata!C
+[V: S1V1] c | c c G/A/ B | c/B/ A G c | B A G A | (F/E/ D) !fermata!C
 w: Our help- er He, * a- mid * the flood of mor- tal ills pre- vail- * * ing:
 w: Were not the right * Man on * our side, the Man of God's own choos- * * ing:
 w: We will not fear, * for God * hath willed His truth to tri- umph through * * us:
 w: The Spir- it and * the gifts * are ours through Him who with us sid- * * eth:
-[V: S1V2] E | C E D G | E ^F !ferm!G E | E C C C | (A, B,) !ferm!C
-[V: S2V1] G, | G, G, B, B, | A, D/C/ !invertedfermata!B, A, | G, F, E, E, | (F, G,) !invertedfermata!E,
-[V: S2V2] C, | E, C, G, E, | A, D, !ferm!G, A, | E, F, C, A,, | (D, G,,) !ferm!C,
+[V: S1V2] E | C E D G | E ^F G E | E C C C | (A, B,) !ferm!C
+[V: S2V1] G, | G, G, B, B, | A, D/C/ B, A, | G, F, E, E, | (F, G,) !invertedfermata!E,
+[V: S2V2] C, | E, C, G, E, | A, D, G, A, | E, F, C, A,, | (D, G,,) !ferm!C,
 % 9
-[V: S1V1] C | G A G ^F | !fermata!G C G G | A B !fermata!c B | c B A A | !fermata!G
+[V: S1V1] C | G A G ^F | G3 C | G G A B | c3 B | c B A A | G3
 w: For still our an- cient foe doth seek to work us woe; His craft and power are great, 
 w: Dost ask who that may be? Christ Je- sus, it is He; Lord Sab- a- oth, His name, 
 w: The Prince of Dark- ness grim, we trem- ble not for him; His rage we can en- dure, 
 w: Let goods and kin- dred go, this mor- tal life al- so; The bo- dy they may kill: 
-[V: S1V2] C | C E D D/C/ | !ferm!B, C D E | F F !ferm!E E | C D E D/C/ | !ferm!B,
-[V: S2V1] E, | E, C B, A, | !invertedfermata!G, E, G, C | C D !invertedfermata!C G, | E,/^F,/ G, G, ^F, | !invertedfermata!G,
-[V: S2V2] C, | C, A,, B,,/C,/ D, | !ferm!G,, A,, B,, C, | F,/E,/ D, !ferm!A,, E, | A,, B,, C, D, | !ferm!G,
+[V: S1V2] C | C E D D/C/ | B,3 C | D E F F | E3 E | C D E D/C/ | B,3
+[V: S2V1] E, | E, C B, A, | G,3 E, | G, C C D | C3 G, | E,/^F,/ G, G, ^F, | G,3
+[V: S2V2] C, | C, A,, B,,/C,/ D, | G,,3 A,, | B,, C, F,/E,/ D, | A,,3 E, | A,, B,, C, D, | G,3
 % 14
-[V: S1V1] A A G | A F !fermata!E !sintro!c | B A G A | (F/E/ D) !fermata!C !eintro!|]
+[V: S1V1] A | A G A F | E3 !sintro!c | B A G A | (F/E/ D) !fermata!C !eintro!|]
 w: and, armed with cru- el hate, On earth is not his e- * * qual.
 w: from age to age the same, And He must win the bat- * * tle.
 w: for lo, his doom is sure, One lit- tle word shall fell * * him.
 w: God's truth a- bid- eth still, His king- dom is for- ev- * * er.
-[V: S1V2] F F E | E D !ferm!B, C | F F F E | (D/C/ B,) !ferm!C |]
-[V: S2V1] C C3/2 ^A,/ | A, A, !invertedfermata!^G, A, | A,/B,/ C D A, | (A, G,/F,/) !invertedfermata!E, |]
-[V: S2V2] F, F,, C, | ^C, D, !ferm!E, A,, | D, C, B,, ^C, | (D, G,,) !ferm!C, |]
+[V: S1V2] F | F E E D | B,3 C | F F F E | (D/C/ B,) !ferm!C |]
+[V: S2V1] C | C3/2 ^A,/ =A, A, | ^G,3 A, | A,/B,/ C D A, | (A, G,/F,/) !invertedfermata!E, |]
+[V: S2V2] F, | F,, C, ^C, D, | E,3 A,, | D, C, B,, ^C, | (D, G,,) !ferm!C, |]
 

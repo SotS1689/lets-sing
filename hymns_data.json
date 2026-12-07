@@ -9048,6 +9048,21 @@
     "credits": "Words: Thomas Ken, 1674. Music: 'Old 100th' Genevan Psalter, attr. Louis Bourgeois, c. 1551. Setting: Sternhold and Hopkins' Psalter, 1561. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
   },
   {
+    "id": 736,
+    "title": "Praise God From Whom All Blessings Flow (Doxology)",
+    "tune": "Old 100th",
+    "composer_arranger": "Genevan Psalter & Bourgeois",
+    "midi_url": "Praise_God_From_Whom_All_Blessings_Flow-Old_100th-v2.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. Praise God, from Whom all blessings flow;\nPraise Him, all creatures here below;\nPraise Him above, ye heav'nly host;\nPraise Father, Son, and Holy Ghost.\nAmen."
+    ],
+    "credits": "Words: Thomas Ken, 1674. Music: Old 100th, as printed in the Trinity Hymnal (1990), no. 731.",
+    "version": 2,
+    "music_source": "the Trinity Hymnal (1990), no. 731",
+    "meter": "8.8.8.8.2"
+  },
+  {
     "id": 432,
     "psalm_number": 113,
     "title": "Praise God, Ye Servants of the LORD (Psalm 113)",
