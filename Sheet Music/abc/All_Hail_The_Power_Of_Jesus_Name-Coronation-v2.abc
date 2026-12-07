@@ -1,0 +1,25 @@
+% Source: transcribed from the app's own MIDI (All_Hail_The_Power_Of_Jesus_Name-Coronation-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:CORONATION
+C:Holden, O.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D | G G B B | A G A B | A G B A | G3 A | B A G B | (d/ c/) (B/ A/) B d | d2 d2 | e2 (d ^c) | d3 B | d B G B | (A/ G/) (A/ B/) A G | d2 c2 | (B3/2 c/ A) A | G4 |]
+w: 1.~All hail the pow'r of Je- sus' Name! Let an- gels pros- trate fall; Bring forth the ro- yal di- _ a- _ dem, and crown Him Lord of _ all. Bring forth the ro- yal di- _ a- _ dem, and crown Him Lord _ _ of all.
+w: 2.~Let high- born ser- aphs tune the lyre, and as they tune it, fall Be- fore His face Who tunes _ their _ choir, and crown Him Lord of _ all. Be- fore His face Who tunes _ their _ choir, and crown Him Lord _ _ of all.
+w: 3.~Crown Him, ye morn- ing stars of light, who fixed this float- ing ball; Now hail the strength of Is- _ rael's _ might, and crown Him Lord of _ all. Now hail the strength of Is- _ rael's _ might, and crown Him Lord _ _ of all.
+w: 4.~Crown Him, ye mar- tyrs of your God, who from His al- tar call; Ex- tol the Stem of Je- _ sse's _ Rod, and crown Him Lord of _ all. Ex- tol the Stem of Je- _ sse's _ Rod, and crown Him Lord _ _ of all.
+w: 5.~Ye seed of Is- rael's cho- sen race, ye ran- somed from the fall, Hail Him Who saves you by _ His _ grace, and crown Him Lord of _ all. Hail Him Who saves you by _ His _ grace, and crown Him Lord _ _ of all.
+w: 6.~Hail Him, ye heirs of Da- vid's line, whom Da- vid Lord did call, The God in- car- nate, Man _ di- _ vine, and crown Him Lord of _ all, The God in- car- nate, Man _ di- _ vine, and crown Him Lord _ _ of all.
+w: 7.~Sin- ners, whose love can ne'er for- get the worm- wood and the gall, Go spread your tro- phies at _ His _ feet, and crown Him Lord of _ all. Go spread your tro- phies at _ His _ feet, and crown Him Lord _ _ of all.
+w: 8.~Let ev- ery tribe and ev- ery tongue be- fore Him pro- strate fall And shout in u- ni- ver- _ sal _ song the crown- èd Lord of _ all. And shout in u- ni- ver- _ sal _ song the crown- èd Lord _ _ of all.
+[V:A] B, | D D G G | F G F G | F G G F | G3 D | G D B, G | B/ A/ G/ F/ G F | G2 A2 | G2 F E | F3 D | D D D D | D D D G | G2 E2 | D3 D | D4 |]
+[V:T] G, | B, B, D D | C B, C D | C B, D C | B,3 A, | B, A, G, B, | D/ C/ B,/ A,/ B, A, | B,2 A,2 | B,2 A,2 | A,3 G, | B, D D D | C/ B,/ C/ D/ C B, | G,2 G,2 | G,3/2 A,/ F,/ A,/ C | B,4 |]
+[V:B] G,, | G,, G,, G, G, | D, D, D, D, | D, E, D, D, | G,,3 D, | G, D, B,, G, | B,/ A,/ G,/ F,/ G, D, | G,2 F,2 | E,2 A,2 | D,3 G, | G, G, B, G, | D, D, D, E, | B,,2 C,2 | D,3 D, | G,,4 |]

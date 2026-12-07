@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Alas_And_Did_My_Savior_Bleed-MARTYRDOM-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:MARTYRDOM
+C:Hugh Wilson
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D | G2 E | D2 (G/ A/) | B2 A | G2 B | d2 (B/ A/) | G2 B | A2 d | B2 A | G2 B | c2 B | A2 B | (D E) (G/ A/) | B2 A | G3 |]
+w: 1.~A- las! and did my _ Sa- viour bleed, And did my _ Sover- eign die! Would he de- vote that sac- red head For such _ a _ worm as I!
+w: 2.~Was it for crimes that _ I had done He groaned up- _ on the tree! A- ma- zing pi- ty! grace un- known! And love _ be- _ yond de- gree!
+w: 3.~Well might the sun in _ dark- ness hide, And shut his _ glo- ries in, When Christ, the might- y Ma- ker, died For man _ the _ crea- ture's sin.
+w: 4.~Thus might I hide my _ blush- ing face While his dear _ cross ap- pears; Dis- solve my heart in thank- ful- ness, And melt _ mine _ eyes in tears.
+w: 5.~But drops of grief can _ ne'er re- pay The debt of _ love I owe; Here, Lord, I give my- self a- way, 'Tis all _ that _ I can do.
+[V:A] D | D2 C | B,2 D/ E/ | D2 D/ C/ | B,2 D | D2 D | E2 D | D2 A | A G F | G2 =F | E2 D/ E/ | F2 G | D C B,/ C/ | D2 D/ C/ | B,3 |]
+[V:T] B, | G,2 G, | G,2 G, | G, E, F, | G,2 G, | A,2 G,/ A,/ | B,2 G, | F,2 D | D2 D | B,2 D | G,2 B,/ C/ | D2 D | G,2 G, | G, E, F, | G,3 |]
+[V:B] G,, | B,,2 C, | G,,2 B,,/ C,/ | D,2 D, | G,,2 G, | F,2 G,/ G,/ | E,2 B,,/ C,/ | D,2 F, | G,2 D, | E,2 D, | C,2 G, | D,2 G,, | B,, C, E, | D,2 D, | G,,3 |]

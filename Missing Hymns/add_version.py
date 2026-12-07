@@ -75,13 +75,26 @@ def one_verse(parts, tpb):
     # (within a beat; scanned MIDI drifts a little) and that fills the file
     starts = [sop[0][0]]
     for T in (c - sop[0][0] for c in cands):
-        n = round((end - sop[0][0]) / T)
-        if n < 2 or abs((end - sop[0][0]) - n * T) > n * tpb:
+        # each time through starts about one time-through after the last
+        # (within a beat: scanned MIDI drifts a little), up to the end
+        found, gap = [], T
+        while True:
+            at = (found[-1] if found else sop[0][0]) + gap
+            near = min(cands, key=lambda c: abs(c - at))
+            if abs(near - at) > tpb or (found and near <= found[-1]):
+                break
+            gap = near - (found[-1] if found else sop[0][0])
+            found.append(near)
+        if not found or not (0.75 * gap <= end - found[-1] <= 1.25 * gap):
             continue
-        found = [min(cands, key=lambda c: abs(c - (sop[0][0] + m * T))) for m in range(1, n)]
-        if all(abs(c - (sop[0][0] + m * T)) <= tpb for m, c in zip(range(1, n), found)):
-            starts = [sop[0][0]] + found
-            break
+        # and the second time through is the first again (give or take a split
+        # note), not the second half of a doubled tune that starts as the first does
+        pitches = lambda a, b: [x[2] for x in sop if a - 5 <= x[0] < b - 5]
+        bounds = [sop[0][0]] + found + [end]
+        if difflib.SequenceMatcher(None, pitches(bounds[0], bounds[1]), pitches(bounds[1], bounds[2]), autojunk=False).ratio() < 0.93:
+            continue
+        starts = [sop[0][0]] + found
+        break
     bounds = starts + [end]
     count = lambda a, b: sum(a - 5 <= x[0] < b - 5 for x in sop)
     a, b = max(zip(bounds, bounds[1:]), key=lambda ab: (count(*ab), -ab[0]))

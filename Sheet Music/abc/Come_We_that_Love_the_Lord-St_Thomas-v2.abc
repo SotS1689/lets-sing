@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Come_We_that_Love_the_Lord-St_Thomas-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ST. THOMAS
+C:Aaron Williams
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] C | F F A (G/ F/) | G3 (A/ B/) | c (B/ A/) B A | G3 c | A F G C | F A c c | d (c/ B/) A G | F4 |]
+w: 1.~Come, we that love the _ Lord, And _ let our _ joys be known; Join in a song with sweet ac- cord, And thus sur- _ round the throne.
+w: 2.~Let those re- fuse to _ sing That _ ne- ver _ knew our God; But child- ren of the heav'n- ly King May speak their _ joys a- broad.
+w: 3.~The men of grace have _ found Glo- _ ry be- _ gun be- low; Ce- les- tial fruits on earth- ly ground From faith and _ hope may grow.
+w: 4.~The hill of Zi- on _ yields A _ thou- sand _ sac- red sweets, Be- fore we reach the heav'n- ly fields, Or walk the _ gol- den streets.
+w: 5.~Then let our songs a- _ bound, And _ ev'- ry _ tear be dry; We're march- ing through Im- ma- nuel's ground To fair- er _ worlds on high.
+[V:A] A, | C C C C/ =B,/ | C3 F | F E/ F/ D/ E/ F | E3 C | C C C C | C D E F | F F F E | F4 |]
+[V:T] F, | F, A, F, G, | E,3 C | C C B,/ C/ C | C3 G, | F, F, E, G, | A, F, G, C | B, C/ D/ C B, | A,4 |]
+[V:B] F,, | A,, F,, F, E,/ D,/ | C,3 F,/ G,/ | A, G,/ F,/ G, F, | C,3 E, | F, A,, C, E, | F, D, C, A,, | B,, A,,/ B,,/ C, C, | F,,4 |]

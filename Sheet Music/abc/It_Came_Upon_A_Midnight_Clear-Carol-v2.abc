@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (It_Came_Upon_A_Midnight_Clear-Carol-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:CAROL
+C:Willis, R.
+M:6/8
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] E/ c B/ | (B/ A/) F/ E F/ | E E/ (F/ G/) A/ | (A/ B/) c/ B3/2- | B E/ c G/ | B/ A/ F/ E F/ | E E/ F F/ | (G/ F/) E/ A3/2- | A c/ c C/ | (C/ =D/) =E/ F G/ | A c/ B/ A/ G/ | (F/ G/) F/ E3/2- | E E/ c G/ | B/ A/ F/ E F/ | E E/ F F/ | (G/ F/) E/ A3/2 |]
+w: 1.~It came up- on _ the mid- night clear, That glor- _ ious song _ of old, _ From an- gels bend- _ ing near the earth, To touch their harps _ of gold; _ "Peace on the earth, _ good will to men, From Heav- en's all gra- _ cious King." _ The world in so- _ lemn still- ness lay, To hear the an- _ gels sing.
+w: 2.~Still through the clo- _ ven skies they come With peace- _ ful wings _ un- furled, _ And still their hea- ven- ly mu- sic floats O'er all the wea- _ ry world; _ A- bove its sad _ and low- ly plains, They bend _ on hov- _ 'ring wing, _ And ev- er ov- er its Ba- bel sounds The bless- èd an- _ gels sing.
+w: 3.~Yet with the woes _ of sin and strife The world _ has suf- _ fered long; _ Be- neath the an- _ gel strain have rolled Two thou- sand years _ of wrong; _ And man, at war _ with man, hears not The love\- _ song which _ they bring; _ O hush the noise, _ ye men of strife And hear the an- _ gels sing.
+w: 4.~And ye, be- neath _ life's crush- ing load, Whose forms _ are bend- _ ing low, _ Who toil a- long _ the climb- ing way With pain- ful steps _ and slow, _ Look now! for glad _ and gold- en hours Come swift- _ ly on _ the wing. _ O rest be- side _ the wear- y road, And hear the an- _ gels sing!
+w: 5.~For lo! the days _ are has- t'ning on, By pro- _ phet\- bards _ fore- told, _ When with the ev- _ er circ- ling years Comes round the age _ of gold; _ When peace shall ov- _ er all the earth Its an- _ cient splen- _ dors fling, _ And the whole world _ send back the song Which now the an- _ gels sing.
+[V:A] C/ C C/ | D D/ C D/ | C C/ D D/ | =D D/ E3/2- | E E/ C C/ | D D/ C D/ | C E/ D D/ | D D/ C3/2- | C C/ C C/ | C/ =D/ C/ C C/ | C C/ E E/ | =D D/ E3/2- | E D/ C C/ | D D/ C D/ | C E/ D D/ | D E/ C3/2 |]
+[V:T] E,/ E, =E,/ | F, G,/ A, E,/ | E, A,/ A, A,/ | A, A,/ G,3/2- | G, E,/ E, =E,/ | F, G,/ A, E,/ | E, A,/ A, B,/ | B,/ A,/ G,/ A,3/2- | A, C,/ C, =E,/ | =E,/ F,/ G,/ F, E,/ | F, F,/ G,/ C/ B,/ | A,/ B,/ A,/ G,3/2- | G, G,/ A, =E,/ | F, G,/ A, E,/ | E, A,/ A, B,/ | B,/ A,/ G,/ A,3/2 |]
+[V:B] A,,/ A,, A,,/ | A,, A,,/ A,, G,,/ | A,, A,,/ D,/ E,/ F,/ | F, B,,/ E,3/2- | E, E,/ A,, A,,/ | A,, A,,/ A,, G,,/ | A,, C,/ D, B,,/ | E, E,/ A,,3/2- | A,, C,/ C, C,/ | C, B,,/ A,, C,/ | F, A,,/ B,, B,,/ | B,, B,,/ E,3/2- | E, E,/ A,, A,,/ | A,, A,,/ A,, G,,/ | A,, C,/ D, B,,/ | E, E,/ A,,3/2 |]

@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Lo_How_A_Rose_Eer_Blooming-Es_Ist_Ein_Ros_Entsprungen-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ES IST EIN ROS ENTSPRUNGEN (RHYTHMIC)
+C:from Altes Catholische Geistliche Kirchengeseng, Köln, 1599 &Praetorius
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] c2 c c | d c c2 | A2 B2 | A G2 F- | F E F2 | c2 c c | d c c2 | A2 B2 | A G2 F- | F E F2 | A G E F | D C3 | c c c d | c c2 A- | A B2 A | G2 F2 | E F3 |]
+w: 1.~Lo, how a Rose e'er bloom- ing from ten- der stem _ hath sprung! Of Jes- se's lin- eage com- ing, as men of old _ have sung. It came, a flow'r- et bright, a- mid the cold of win- ter, _ When half spent was the night.
+w: 2.~Is- ai- ah 'twas fore- told it, the Rose I have _ in mind; With Mar- y we be- hold it, the vir- gin mo- _ ther kind. To show God's love a- right, she bore to men a Sa- vior, _ When half spent was the night.
+w: 3.~The shep- herds heard the sto- ry pro- claimed by an- _ gels bright, How Christ, the Lord of glor- y was born on earth _ this night. To Beth- le- hem they sped and in the man- ger found Him, _ As an- gel her- alds said.
+w: 4.~This Flow'r, whose fra- grance ten- der with sweet- ness fills _ the air, Dis- pels with glor- ious splen- dor the dark- ness ev- _ ery- where; True Man, yet ve- ry God, from sin and death He saves us, _ And light- ens ev- 'ry load.
+w: 5.~O Sa- vior, Child of Ma- ry, who felt our hu- _ man woe, O Sa- vior, King of glo- ry, who dost our weak- _ ness know; Bring us at length we pray, to the bright courts of Hea- ven, _ And to the end- less day!
+[V:A] A2 A F | F F E2 | D2 D2 | C2 D A, | C2 C2 | A2 A F | F F E2 | D2 D2 | C2 D A, | C2 C2 | F D C C | =B, C3 | E G F F | F E2 D- | D D2 F | D E F C- | C C3 |]
+[V:T] C2 C A, | B, A, G,2 | F,2 F,2 | A, C B, A,- | A, G, A,2 | C2 C A, | B, A, G,2 | F,2 F,2 | A, C B, A,- | A, G, A,2 | C B, A, A, | G, E,/ F,/ G,2 | G, G, A, B, | A, G,2 _G,- | _G, =G,2 C | B, A, A, G,- | G, A,3 |]
+[V:B] F,2 F, F, | B, F, C,2 | D,2 B,,2 | F, E, D, D, | C,2 F,2 | F,2 F, F, | B, F, C,2 | D,2 B,,2 | F, E, D, D, | C,2 F,2 | F, G, A, F, | G, C,/ D,/ E,2 | C, E, F, B,, | F, C,2 D,- | D, G,,2 A,, | B,, C, C, C,- | C, F,3 |]

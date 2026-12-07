@@ -1,0 +1,25 @@
+% Source: transcribed from the app's own MIDI (For_The_Beauty_Of_The_Earth-Dix-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:DIX
+C:Kocher, C.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G (F/ G/) | A G c c | B2 E F | G E D D | D2 G (F/ G/) | A G c c | B2 E F | G E D D | D2 B A | G B d3/2 c/ | B2 E F | G c B A | G4 |]
+w: 1.~For the _ beau- ty of the earth For the glo- ry of the skies, For the _ love which from our birth O- ver and a- round us lies. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+w: 2.~For the _ beau- ty of each hour, Of the day and of the night, Hill and _ vale, and tree and flow'r, Sun and moon, and stars of light. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+w: 3.~For the _ joy of ear and eye, For the heart and mind's de- light, For the _ mys- tic har- mo- ny Link- ing sense to sound and sight. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+w: 4.~For the _ joy of hu- man love, Bro- ther, sis- ter, pa- rent, child, Friends on _ earth and friends a- bove, For all gen- tle thoughts and mild. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+w: 5.~For Thy _ Church, that ev- er- more Lift- eth ho- ly hands a- bove, Off'r- ing _ up on ev- ery shore Her pure sac- ri- fice of love. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+w: 6.~For the _ mar- tyrs' crown of light, For Thy pro- phets' ea- gle eye, For Thy _ bold con- fes- sors' might, For the lips of in- fan- cy. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+w: 7.~For Thy _ vir- gins' robes of snow, For Thy mai- den mo- ther mild, For Thy- _ self, with hearts a- glow, Je- su, Vic- tim un- de- filed. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+w: 8.~For each _ per- fect gift of Thine, To our race so free- ly given, Gra- ces _ hu- man and di- vine, Flowers of earth and buds of Heaven. Lord of all, to Thee we raise, This our hymn of grate- ful praise.
+[V:A] D D | D D E D | D2 C D | D C B, A, | B,2 D D | D D E D | D2 C D | D C B, A, | B,2 D3/2 C/ | B, E D D | D2 C D | D C D3/2 C/ | B,4 |]
+[V:T] B, C/ B,/ | A, B, G, A, | G,2 G, A, | G, G, G, F, | G,2 B, C/ B,/ | A, B, G, A, | G,2 G, A, | G, G, G, F, | G,2 G, F, | G, G, A, F, | G,2 G, A, | G, G, G, F, | G,4 |]
+[V:B] G, A,/ G,/ | F, G, E, F, | G,2 C, C, | B,, C, D, D, | G,,2 G, A,/ G,/ | F, G, E, F, | G,2 C, C, | B,, C, D, D, | G,,2 G, D, | E, E, F, D, | G,2 C, C, | B,, E, D, D, | G,,4 |]

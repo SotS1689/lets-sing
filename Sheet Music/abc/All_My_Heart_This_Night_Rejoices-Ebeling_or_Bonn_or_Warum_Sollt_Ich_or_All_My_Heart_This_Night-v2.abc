@@ -1,0 +1,27 @@
+% Source: transcribed from the app's own MIDI (All_My_Heart_This_Night_Rejoices-Ebeling_or_Bonn_or_Warum_Sollt_Ich_or_All_My_Heart_This_Night-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:EBELING OR BONN OR WARUM SOLLT ICH OR ALL MY HEART THIS NIGHT
+C:Ebeling, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] F2 G2 | A3 G | A c d2 | c4 | c d B2 | B c A2 | A c B A | G2 F2 | c2 B2 | A3 G | F E D2 | C2 c d | B2 B c | A2 A G | B A G2 | F4 |]
+w: 1.~All my heart this night re- joi- ces, As I hear, Far and near, Sweet- est an- gel voi- ces; "Christ is born," their choirs are sing- ing, Till the air Ev'r- y- where Now with joy is ring- ing.
+w: 2.~For it dawns,\- the pro- mised mor- row Of His birth Who the earth Res- cues from her sor- row. God to wear our form de- scen- deth, Of His grace To our race Here His Son He lend- eth:
+w: 3.~Yea, so tru- ly for us car- eth, That His Son All we've done As our off'r- ing bear- eth; As our Lamb who, dy- ing for us, Bears our load, And to God Doth in peace re- store us.
+w: 4.~Hark! a voice from yon- der man- ger, Soft and sweet, Doth en- treat, "Flee from woe and dan- ger; Breth- ren come, from all doth grieve you You are freed, All you need I will sure- ly give you."
+w: 5.~Come then, let us has- ten yon- der; Here let all, Great and small, Kneel in awe and won- der. Love Him who with love is yearn- ing; Hail the Star That from far Bright with hope is burn- ing!
+w: 6.~Ye who pine in wear- y sad- ness, Weep no more, For the door Now is found of glad- ness. Cling to Him for He will guide you Where no cross, Pain or loss, Can a- gain be- tide you.
+w: 7.~Hi- ther come, ye hea- vy— hear- ted, Who for sin Deep with- in, Long and sore have smar- ted; For the poi- son'd wounds you're feel- ing Help is near, One is here Might- y for their heal- ing!
+w: 8.~Hi- ther come, ye poor and wre- tched; Know His will Is to fill Ev- ery hand o- uts- tretched; Here are rich- es with- out mea- sure, Here for- get All re- gret, Fill your hearts with trea- sure.
+w: 9.~Bless- ed Sa- vior, let me find Thee! Keep Thou me Close to Thee, Cast me not be- hind Thee! Life of life, my heart Thou stil- lest, Calm I rest On Thy breast, All this void Thou fil- lest.
+w: 10.~Thee, dear Lord, with heed I'll cher- ish, Live to Thee, And with Thee Dy- ing, shall not per- ish; But shall dwell with Thee for ev- er, Far on high In the joy That can al- ter ne- ver.
+[V:A] C2 C2 | F3 E | F E G2 | E4 | F F D2 | F G F2 | F F F F | F E F2 | F2 F2 | F3 E | D C C =B, | C2 F F | G2 F G | F2 F E | D F F E | F4 |]
+[V:T] A,2 G,2 | C3 C | C C C =B, | C4 | A, A, G,2 | D C C2 | C C D C | C2 A,2 | A,2 D2 | C3 C | A, G, A, G, | E,2 C B, | D2 D C | C2 C C | B, C C2 | A,4 |]
+[V:B] F,2 E,2 | F,3 C, | F, A, G,2 | C,4 | F, D, G,2 | D, E, F,2 | F, A,, B,, F, | C,2 F,,2 | F,2 B,,2 | F,,3 C, | D, E, F, G, | C,2 A,, B,, | G,,2 D, E, | F,2 F, C, | G,, A,, C,2 | F,,4 |]

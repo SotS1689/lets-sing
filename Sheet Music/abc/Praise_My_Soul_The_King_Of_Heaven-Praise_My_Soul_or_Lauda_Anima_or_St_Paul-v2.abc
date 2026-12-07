@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Praise_My_Soul_The_King_Of_Heaven-Praise_My_Soul_or_Lauda_Anima_or_St_Paul-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:PRAISE MY SOUL OR LAUDA ANIMA OR ST. PAUL
+C:Goss, J.
+M:2/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] A A | A A | d c | B2 | A2 | G F | B A | F G | E2 | F F | F F | B A | A ^G | A B | c d | F ^G | A2 | d c | B A | d c | B A | B A | G E | D C | D2 |]
+w: 1.~Praise, my soul, the King of hea- ven; To His feet thy tri- bute bring. Ran- somed, healed, re- stored, for- giv- en, Ev- er- more His pra- ises sing: A- lle- lu- ia! A- lle- lu- ia! Praise the ev- er- last- ing King.
+w: 2.~Praise Him for His grace and fa- vor To our fa- thers in dis- tress. Praise Him still the same as ev- er, Slow to chide, and swift to bless. A- lle- lu- ia! A- lle- lu- ia! Glor- ious in His faith- ful- ness.
+w: 3.~Fa- ther like He tends and spares us; Well our fee- ble frame He knows. In His hands He gen- tly bears us, Res- cues us from all our foes. A- lle- lu- ia! A- lle- lu- ia! Wide- ly yet His mer- cy flows.
+w: 4.~Frail as sum- mer's flower we flour- ish, Blows the wind and it is gone; But while mor- tals rise and per- ish Our God lives un- chang- ing on, Praise Him, Praise Him, Ha- lle- lu- jah Praise the High E- ter- nal One!
+w: 5.~An- gels, help us to a- dore Him; Ye be- hold Him face to face; Sun and moon, bow down be- fore Him, Dwell- ers all in time and space. A- lle- lu- ia! A- lle- lu- ia! Praise with us the God of grace.
+[V:A] D D | C C | D A | A G | F2 | D D | D D | D E | C2 | C E | D C | B, B, | D D | C E | E D | D D | C2 | D3/2 D/ | D C | D E/ F/ | G G | F E | D B, | A, A, | A,2 |]
+[V:T] F, F, | G, G, | A, A, | B, C | D2 | G, A, | G, A, | B, B, | A, G, | F, C, | D, E, | F, B, | B, B, | A, D | C A, | B, B, | A,2 | A,3/2 A,/ | G, G, | F, E,/ D,/ | E, A, | D C | B, G, | F, E,/ G,/ | F,2 |]
+[V:B] D, D, | E, E, | F, F, | G,2 | D,2 | B,, D, | G, F, | B, E, | A,,2 | ^A,, A,, | B,, C, | D, ^D, | E, =F, | F, ^G, | A, F, | D, E, | A,,2 | F,3/2 F,,/ | G,, A,, | B,,3/2 B,,/ | C, C, | D, E,/ F,/ | G, G,, | A,, A,, | D,2 |]

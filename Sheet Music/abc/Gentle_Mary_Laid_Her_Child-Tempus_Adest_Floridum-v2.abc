@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (Gentle_Mary_Laid_Her_Child-Tempus_Adest_Floridum-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:TEMPUS ADEST FLORIDUM
+C:from Swedish Piae Cantones, 1582
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G G G A | G G D2 | E D E F | G2 G2 | G G G A | G G D2 | E D E F | G2 G2 | d c B A | B A G2 | E D E F | G2 G2 | D D E F | G G A2 | d c B A | (G2 c2) | G4 |]
+w: 1.~Gen- tle Ma- ry laid her Child low- ly in a man- ger; There He lay, the un- de- filed, to the world a Stran- ger: Such a Babe in such a place, can He be the Sa- vior? Ask the saved of all the race who have found His fa- _ vor.
+w: 2.~An- gels sang a- bout His birth; wise men sought and found Him; Hea- ven's star shone bright- ly forth, glo- ry all a- round Him: Shep- herds saw the won- drous sight, heard the an- gels sing- ing; All the plains were lit that night, all the hills were ring- _ ing.
+w: 3.~Gen- tle Ma- ry laid her Child low- ly in a man- ger; He is still the un- de- filed, but no more a stran- ger: Son of God, of hum- ble birth, beau- ti- ful the sto- ry; Praise His Name in all the earth, hail the King of glo- _ ry!
+[V:A] D D E D | D D A, B, | C D C C | D C B,2 | D D E D | D C A, B, | C D D C | B, C D2 | D E F F | F ^D B,2 | C D C C | B,2 C B, | A, D D C | B, ^C D2 | D E D C | B,2 E2 | D4 |]
+[V:T] B, B, B, A, | B, G, F,2 | G, G, G, A, | B, A, G,2 | B, B, C C | B, E, F,2 | G, G, B, A, | G, A, B,2 | G, G, D C | B, F, G,2 | G, G, G, A, | G, F, E,2 | F, G, B, A, | G, G, F,2 | G, G, F, F, | G,4 | B,4 |]
+[V:B] G, F, E, F, | G, B,, D,2 | C, B,, C, A,, | G,,2 G,,2 | G, F, E, F, | G, C, D,2 | C, B,, C, D, | G,,2 G,2 | B,, C, D, D, | ^D, B,, E, =D, | C, B,, A,, D, | E, D, C,2 | C, B,, C, D, | E, E, D,2 | B,, C, D, D, | E, D, C, E, | G,,4 |]

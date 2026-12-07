@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (I_Need_Thee_Every_Hour-I_Need_Thee_Every_Hour-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:I NEED THEE EVERY HOUR
+C:Lowry, R.
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] A | c3/2 B/ A/ G/ | A2 A | (A3/2 B/) (A/ F/) | E2 E | B3/2 c/ B/ E/ | c2 A | (G3/2 A/) (G/ F/) | E2 c | c3/2 A/ d/ c/ | c B2 | B3/2 A/ c/ B/ | B A A | A3/2 B/ A/ F/ | E A B | (c3/2 A/) B | A3 |]
+w: 1.~I need Thee ev- 'ry hour, Most gra- _ cious _ Lord; No ten- der voice like Thine Can peace _ af- _ ford. I need Thee, O I need Thee; Ev- 'ry hour I need Thee; O bless me now, my Sav- ior, I come _ to Thee!
+w: 2.~I need Thee ev'- ry hour, Stay Thou _ near _ by; Temp- ta- tions lose their pow'r When Thou _ art _ nigh. I need Thee, O I need Thee; Ev'- ry hour I need Thee; O bless me now, my Sa- vior, I come _ to Thee!
+w: 3.~I need Thee ev'- ry hour, In joy _ or _ pain; Come quick- ly and a- bide, Or life _ is _ vain. I need Thee, O I need Thee; Ev'- ry hour I need Thee; O bless me now, my Sa- vior, I come _ to Thee!
+w: 4.~I need Thee ev'- ry hour, Teach me _ Thy _ will; And Thy rich pro- mis- es In me _ ful- _ fill. I need Thee, O I need Thee; Ev'- ry hour I need Thee; O bless me now, my Sa- vior, I come _ to Thee!
+w: 5.~I need Thee ev'- ry hour, Most Ho- _ ly _ One; O make me Thine in- deed, Thou bless- _ ed _ Son! I need Thee, O I need Thee; Ev'- ry hour I need Thee; O bless me now, my Sa- vior, I come _ to Thee!
+[V:A] C | E3/2 D/ C/ B,/ | C2 C | D2 D | C2 E | E3/2 E/ E/ E/ | E2 E | E2 =D | E2 E | A3/2 E/ A/ A/ | A G2 | E3/2 E/ E/ E/ | E E E | F3/2 F/ F/ D/ | C E F | E3/2 C/ D | C3 |]
+[V:T] E, | A,3/2 F,/ E,/ E,/ | E,2 E, | F,2 F,/ A,/ | A,2 G, | G,3/2 A,/ G,/ G,/ | A,2 C | B,3/2 C/ B,/ A,/ | G,2 A,/ C/ | E3/2 C/ F/ E/ | E E2 | D3/2 C/ E/ D/ | D C A, | A,3/2 A,/ A,/ A,/ | A, A, A, | A,2 G, | A,3 |]
+[V:B] A,, | A,,3/2 D,/ E,/ E,/ | A,,2 A,, | D,2 D, | A,,2 E, | E,3/2 E,/ E,/ E,/ | A,2 A,, | B,,2 B,, | E,2 A, | A,3/2 A,/ A,/ A,/ | E, E,2 | E,3/2 E,/ E,/ E,/ | A,, A,, C, | D,3/2 D,/ D,/ D,/ | A,, C, D, | E,2 E, | A,,3 |]

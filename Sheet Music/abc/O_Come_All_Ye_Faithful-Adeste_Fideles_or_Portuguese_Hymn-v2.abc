@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (O_Come_All_Ye_Faithful-Adeste_Fideles_or_Portuguese_Hymn-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ADESTE FIDELES OR PORTUGUESE HYMN
+C:Wade, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G | G2 D G | A2 D2 | B A B c | B2 A G | G2 F E | F G A B | (F2 E3/2) D/ | D4 | d2 c B | c2 B2 | A B G A | F3/2 E/ D G | G F G A | G2 D B | B A B c | B2 A B | c B A G | F2 (G c) | (B2 A3/2) G/ | G4 |]
+w: 1.~O come, all ye faith- ful, joy- ful and tri- um- phant, O come ye, O come _ ye, to Beth- _ le- hem. Come and be- hold Him, born the King of an- _ gels; O come, let us a- dore Him, O come, let us a- dore Him, O come, let us a- dore Him, _ Christ _ the Lord.
+w: 2.~ True God of true God, Light from Light E- ter- nal, _ Lo, He _ shuns _ not the Vir- _ gin's womb; Son of the Fa- ther, be- got- ten, not cre- a- ted; O come, let us a- dore Him, O come, let us a- dore Him, O come, let us a- dore Him, _ Christ _ the Lord.
+w: 3.~ Sing, choirs of an- gels, sing in ex- ul- ta- tion; O sing, all ye cit- i- zens of heav'n _ a- bove! Glo- ry to God, _ glo- ry in the high- _ est; O come, let us a- dore Him, O come, let us a- dore Him, O come, let us a- dore Him, _ Christ _ the Lord.
+w: 4.~ See how the shep- herds, sum- moned to His cra- dle, _ Leav- ing their flocks, _ draw _ nigh _ to gaze; We too will thi- ther bend our joy- ful foot- _ steps; O come, let us a- dore Him, O come, let us a- dore Him, O come, let us a- dore Him, _ Christ _ the Lord.
+w: 5.~ Lo! star led chief- tains, Ma- gi, Christ a- dor- ing, _ Of- fer Him in- _ cense, _ gold, _ and myrrh; We to the Christ Child bring our hearts' ob- la- _ tions. O come, let us a- dore Him, O come, let us a- dore Him, O come, let us a- dore Him, _ Christ _ the Lord.
+w: 6.~Child, fo- r us sin- ners poor and in the man- ger, We would em- brace Thee, _ with lo- ve _ and awe; Who would not love Thee, lov- ing us so dear- _ ly? O come, let us a- dore Him, O come, let us a- dore Him, O come, let us a- dore Him, _ Christ _ the Lord.
+[V:A] D | D2 D B, | D2 D2 | D2 D E | D3 B, | B, ^C D C | D2 D D | D2 ^C3/2 D/ | D4 | D2 E/ F/ G | E F G2 | D2 E E | D2 D G | G F G A | G2 D D | D D D F | G2 F G | E/ F/ G D D/ ^C/ | D2 D E | D2 C3/2 B,/ | B,4 |]
+[V:T] B, | B,2 G,2 | F,2 A,2 | G, A, G, G, | G,2 F, G, | G,2 A, A, | A, G, F, E, | A,2 G,3/2 F,/ | F,4 | B,2 C D | C2 D2 | D G, B, C | A,3/2 G,/ F, z | z4 | z3 G, | G, F, G, A, | G,2 D, D | C D A, A, | A,2 G,2 | G,2 F,3/2 G,/ | G,4 |]
+[V:B] G,, | G,,2 B,, G,, | D,2 F,2 | G, F, G, C, | D,3 E, | E,2 D, A,, | D, B,, F,, G,, | A,,3- A,,/ D,/ | D,4 | B,2 A, G, | A,2 G,2 | F, G, E, C, | D,2 D, z | z4 | z3 G, | G, F, G, A, | G,2 D, G, | A, G, F, E, | D, C, B,, C, | D,2 D,3/2 G,,/ | G,,4 |]

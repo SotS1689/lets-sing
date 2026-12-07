@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (Away_In_A_Manger-Mueller-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:MUELLER
+C:Murray, J.
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] c | c3/2 B/ A | A3/2 G/ F | F E D | C2 C | C3/2 D/ C | C G E | D C F | A2 c | c3/2 B/ A | A3/2 G/ F | F E D | C2 C | B3/2 A/ G | A G F | G D E | F3 |]
+w: 1.~A- way in a man- ger, no crib for a bed, The lit- tle Lord Je- sus laid down His sweet head. The stars in the sky _ looked down where He lay, The lit- tle Lord Je- sus, a- sleep on the hay.
+w: 2.~The cat- tle are low- ing, the Ba- by a- wakes, But lit- tle Lord Je- sus, no cry- ing He makes; I love Thee, Lord Je- sus, look down from the sky And stay by my cra- dle til morn- ing is nigh.
+w: 3.~Be near me, Lord Je- sus, I ask Thee to stay Close by me for- ev- er, and love me, I pray; Bless all the dear child- ren in Thy ten- der care, And fit us for Hea- ven to live with Thee there.
+[V:A] A | A3/2 G/ F | C3/2 B,/ A, | D C B, | A,2 C | B,3/2 B,/ B, | B, B, B, | B, A, A, | C2 A | A3/2 G/ F | C3/2 B,/ A, | D C B, | A,2 C | G3/2 F/ E | F C A, | D B, B, | A,3 |]
+[V:T] z | F,2 z | F,3 | F,3 | F,3 | C,3- | C,2 z | F,2 z | F,2 z | F,2 z | F,2 z | F,3 | F,2 z | C,3 | F,3 | B,,2 C, | F,3 |]
+[V:B] z | F,,2 z | F,,3 | B,,3 | F,,3 | C,3- | C,2 z | F,,2 z | F,,2 z | F,,2 z | F,,2 z | B,,3 | F,,2 z | C,3 | F,3 | B,,2 C, | F,,3 |]

@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (All_Creatures_of_Our_God_and_King-Lasst_Uns_Erfreuen-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:LASST UNS ERFREUEN
+C:from Geistliche Kirchengesäng, Köln, 1623 &Williams
+M:3/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D2 D E | F D F G A2- | A2 D2 D E | F D F G A2- | A2 d c B2 | A2 d c B2 | A4 d2 | d A A G F G | A4 d2 | d A A G F G | A4 (G F) | E2 D2 (G F) | E2 D2 d c | B2 A2 d c | B2 A2 G F | E4- E2 | D4- D2 |]
+w: 1.~All crea- tures of our God and King _ Lift up your voice and with us sing, _ A- lle- lu- ia! A- lle- lu- ia! Thou burn- ing sun with gol- den beam, Thou sil- ver moon with soft- er gleam! O _ praise Him! O _ praise Him! A- lle- lu- ia! A- lle- lu- ia! A- lle- lu- _ ia! _
+w: 2.~Thou rush- ing wind that art so strong _ Ye clouds that sail in Hea- ven a- _ long, O praise Him! Al- le- lu- ia! Thou ris- ing moon, in praise re- joice, Ye lights of eve- ning, find a voice! O _ praise Him! O _ praise Him! Al- le- lu- ia! Al- le- lu- ia! Al- le- lu- _ ia! _
+w: 3.~Thou flow- ing wa- ter, pure and clear, _ Make mu- sic fo- r thy Lord to _ hear, O praise Him! Al- le- lu- ia! Thou fire so mas- ter- ful and bright, That giv- est man both warmth and light. O _ praise Him! O _ praise Him! Al- le- lu- ia! Al- le- lu- ia! Al- le- lu- _ ia! _
+w: 4.~Dear mo- ther earth, who day by day _ Un- fold- est bless- ings on o- ur _ way, O praise Him! Al- le- lu- ia! The flowers and fruits that in thee grow, Let them His glo- ry al- so show. O _ praise Him! O _ praise Him! Al- le- lu- ia! Al- le- lu- ia! Al- le- lu- _ ia! _
+w: 5.~And all ye men of ten- der heart, _ For- giv- ing o- thers, take your part, _ O _ sing ye! A- lle- lu- ia! Ye who long pain and sor- row bear, Praise God and on Him cast your care! O _ praise Him! O _ praise Him! Al- le- lu- ia! Al- le- lu- ia! Al- le- lu- _ ia! _
+w: 6.~And thou most kind and gen- tle Death, _ Wait- ing to hush o- ur lat- est _ breath, O praise Him! Al- le- lu- ia! Thou lea- dest home the child of God, And Christ our Lord the way hath trod. O _ praise Him! O _ praise Him! Al- le- lu- ia! Al- le- lu- ia! Al- le- lu- _ ia! _
+[V:A] A,2 D D | D D D D D2 | C2 D2 A, C | D D D D D2 | C2 A A A G | F2 D E F E | C4 A G | F F F E D D | D2 C2 D E | D G F D D D | D C F E D2 | D C D2 D2 | D C B,2 F E | F E C2 F F | F E E B, B, D | D2 C4 | A,4- A,2 |]
+[V:T] F,2 F, G, | A, F, B, B, A,2 | A, G, A, B, A, G, | A, A, B, B, A,2 | A, G, D2 D2 | D2 F, A, A, ^G, | A,4 D2 | D D D A, A, G, | E,2 A, A, A,2 | A, A, A, D C B, | A,4 B,2 | B, A, A,2 B, A, | B, G, F,2 F, A, | A, ^G, A,2 A, A, | F, G, E, F, G, A, | B,2 A,2 G,2 | F,4- F,2 |]
+[V:B] D,2 D, D, | D, D,/ C,/ B,, E, A,,2 | A, G, F, G, F, E, | D, C, B,, E, A,,2 | A, G, F,2 G,2 | D,2 B,, C, D, E, | A,,4 F, E, | D, C, B,, C, D, B,, | A,,2 A, G, F, G, | F, E, D, B, A, G, | F, E, D, C, B,, A,, | G,,2 F,,2 E,, F,, | G,, A,, B,,2 B,, C, | D, E, A,,2 B,, C, | D, E, C, ^D, E, F, | G,2 A,2 A,,2 | D,,4- D,,2 |]

@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (What_A_Friend_We_Have_In_Jesus-untitled-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:UNTITLED
+C:Converse, C.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] c3/2 c/ d/ c/ A/ F/ | F2 D2 | C3/2 F/ A/ F/ c/ A/ | G4 | c3/2 c/ d/ c/ A/ F/ | F2 D2 | C3/2 F/ A/ G/ F/ E/ | F4 | G3/2 _G/ =G/ A/ B/ G/ | A2 c2 | d3/2 d/ c/ A/ B/ A/ | G4 | c3/2 c/ d/ c/ A/ F/ | F2 D2 | C3/2 F/ A/ G/ F/ E/ | F4 |]
+w: 1.~What a Friend we have in Je- sus, all our sins and griefs to bear! What a priv- i- lege to car- ry ev- ery- thing to God in prayer! O what peace we of- ten for- feit, O what need- less pain we bear, All be- cause we do not ca- rry ev- ery- thing to God in prayer.
+w: 2.~Have we tri- als and temp- ta- tions? Is there trou- ble a- ny- where? We should ne- ver be dis- cour- aged; take it to the Lord in prayer. Can we find a friend so faith- ful who will all our sor- rows share? Je- sus knows our ev- ery weak- ness; take it to the Lord in prayer.
+w: 3.~Are we weak and hea- vy la- den, cum- bered with a load of care? Pre- cious Sa- vior, still our re- fuge, take it to the Lord in prayer. Do your friends des- pise, for- sake you? Take it to the Lord in prayer! In His arms He'll take and shield you; you will find a so- lace there.
+w: 4.~Bless- ed Sa- vior, Thou hast pro- mised Thou wilt all our bur- dens bear May we ev- er, Lord, be bring- ing all to Thee in earn- est prayer. Soon in glo- ry bright un- cloud- ed there will be no need for prayer Rap- ture, praise and end- less wor- ship will be our sweet por- tion there.
+[V:A] F3/2 F/ F/ F/ F/ C/ | D2 B,2 | C3/2 C/ C/ C/ F/ F/ | E4 | F3/2 F/ F/ F/ F/ C/ | D2 B,2 | A,3/2 C/ F/ C/ C/ C/ | C4 | E3/2 _E/ =E/ F/ G/ E/ | F2 F2 | F3/2 F/ F/ F/ G/ F/ | E4 | F3/2 F/ F/ F/ F/ C/ | D2 B,2 | A,3/2 C/ F/ C/ C/ C/ | C4 |]
+[V:T] A,3/2 A,/ B,/ A,/ C/ A,/ | B,2 F,2 | A,3/2 A,/ A,/ A,/ A,/ C/ | C4 | A,3/2 A,/ B,/ A,/ C/ A,/ | B,2 F,2 | F,3/2 A,/ C/ B,/ A,/ G,/ | A,4 | C3/2 C/ C/ C/ C/ C/ | C2 A,2 | B,3/2 B,/ C/ C/ C/ C/ | C4 | A,3/2 A,/ B,/ A,/ C/ A,/ | B,2 F,2 | F,3/2 A,/ C/ B,/ A,/ G,/ | A,4 |]
+[V:B] F,3/2 F,/ F,/ F,/ F,/ F,/ | B,,2 B,,2 | F,3/2 F,/ F,/ F,/ F,/ F,/ | C,4 | F,3/2 F,/ F,/ F,/ F,/ F,/ | B,,2 B,,2 | C,3/2 C,/ C,/ C,/ C,/ C,/ | F,4 | C,3/2 C,/ C,/ C,/ C,/ C,/ | F,2 F,2 | B,3/2 B,/ A,/ F,/ E,/ F,/ | C,4 | F,3/2 F,/ F,/ F,/ F,/ F,/ | B,,2 B,,2 | C,3/2 C,/ C,/ C,/ C,/ C,/ | F,4 |]

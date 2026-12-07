@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Come_Ye_Thankful_People_Come-St_Georges_Windsor-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ST. GEORGE’S WINDSOR
+C:George J. Elvey
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] A3/2 A/ | c A F G | A2 A3/2 A/ | c A F G | A2 A3/2 A/ | B B G3/2 G/ | A2 A =B | c F E D | C2 E3/2 E/ | G E F G | A2 A3/2 A/ | c A B c | d2 d3/2 d/ | B G c3/2 c/ | A2 B d | c F A G | F4 |]
+w: 1.~Come, ye thank- ful peo- ple, come, Raise the song of har- vest\-- home! All is safe- ly ga- thered in, Ere the win- ter storms be- gin: God our Ma- ker doth pro- vide For our wants to be sup- plied; Come to God’s own tem- ple, come, Raise the song of har- vest\-- home!
+w: 2.~We our- selves are God’s own field, Fruit un- to His praise to yield; Wheat and tares to- ge- ther sown Un- to joy or sor- row grown. First the blade and then the ear, Then the full corn shall ap- pear; Grant, O Har- vest Lord, that we Whole- some grain and pure may be.
+w: 3.~For the Lord our God shall come, And shall take His har- vest home; From His field shall purge a- way All that doth of- fend that day: Give His an- gels charge at last In the fire the tares to cast; But the fruit- ful ears to store In His gar- ner ev- er- more.
+w: 4.~Then, thou Church tri- um- phant, come, Bring the song of har- vest\-- home; All are safe- ly ga- thered in, Free from sor- row, free from sin, There, for ev- er pur- i- fied, In God’s gar- ner to a- bide; Come, ten thou- sand an- gels, come, Raise the glor- ious har- vest\-- home!
+[V:A] C3/2 C/ | C C D E | F2 C3/2 C/ | C C D D | _D2 =D3/2 D/ | D D C C | C2 C D | C D C =B, | C2 C3/2 C/ | C C C B, | A,2 C3/2 C/ | F F F _E | D2 D _G | G D C E | F2 F F | F F F E | F4 |]
+[V:T] F,3/2 F,/ | G, A, A, C | C2 F,3/2 F,/ | G, F, A, B, | E,2 F,3/2 F,/ | G, G, E, E, | F,2 F, F, | G, A, G,3/2 F,/ | E,2 G,3/2 G,/ | E, G, F,3/2 E,/ | F,2 F,3/2 F,/ | A, C B,3/2 A,/ | B,2 A, D | D B, G, C | C2 B, B, | C A, C3/2 B,/ | A,4 |]
+[V:B] F,3/2 F,/ | E, F, D, C, | F,2 F,3/2 F,/ | E, F, D, B,, | A,,2 D,3/2 D,/ | G,, G,, C, C, | F,,2 F, D, | E, F, G,, G,, | C,2 C,3/2 C,/ | C, B,, A,, G,, | F,,2 F,,3/2 F,,/ | F, _E, D, C, | B,,2 _G, D, | G,3/2 G,/ E, C, | F,2 D, B,, | A,, D, C, C, | F,,4 |]

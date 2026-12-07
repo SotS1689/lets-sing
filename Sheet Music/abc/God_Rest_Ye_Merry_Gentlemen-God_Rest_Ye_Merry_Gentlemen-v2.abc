@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (God_Rest_Ye_Merry_Gentlemen-God_Rest_Ye_Merry_Gentlemen-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:GOD REST YE MERRY GENTLEMEN
+C:English
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Em
+[V:S] E | E B B A | G F E D | E F G A | B3 E | E B B A | (G F) E D | E F G A | B3 B | c A B c | d e B A | G E F G | A2 (G A) | B2 c B | (B A) G F | E2 G/ F/ E | A2 (G A) | (B c) d e | (B A) G F | E4 |]
+w: 1.~God rest ye mer- ry, gen- tle- men, let no- thing you dis- may, Re- mem- ber Christ our Sa- _ vior was born on Christ- mas Day; To save us all from Sa- tan's pow'r when we were gone a- stray. O _ ti- dings of com- _ fort and joy, com- fort and joy; O _ ti- _ dings of com- _ fort and joy.
+w: 2.~In Beth- le- hem, in Is- ra- el, this bless- èd Babe was born, And laid with- in a man- _ ger up- on this bless- èd morn; The which His mo- ther Ma- _ ry did no- thing take in scorn. O _ ti- dings of com- _ fort and joy, com- fort and joy; O _ ti- _ dings of com- _ fort and joy.
+w: 3.~From God o- ur heav'n- ly Fa- ther a bless- èd an- gel came; And un- to cer- tain shep- _ herds brought ti- dings of the same; How that in Beth- le- hem was born the Son of God by name. O _ ti- dings of com- _ fort and joy, com- fort and joy; O _ ti- _ dings of com- _ fort and joy.
+w: 4.~"Fear not, then," said the an- _ gel, "Let no- thing you a- fright This day is born a Sa- _ vior of a pure Vir- gin bright, To free all those who trust in Him from Sa- tan's pow'r and might." O _ ti- dings of com- _ fort and joy, com- fort and joy; O _ ti- _ dings of com- _ fort and joy.
+w: 5.~The shep- herds at those ti- _ dings re- jo- iced much in mind, And left their flocks a- feed- _ ing in tem- pest, storm and wind, And went to Beth- l'em straight- aw- ay this bless- èd Babe to find. O _ ti- dings of com- _ fort and joy, com- fort and joy; O _ ti- _ dings of com- _ fort and joy.
+[V:A] E | E G F ^D | E D C B, | E ^D E E | ^D3 E | E G F ^D | E D C B, | E ^D E E | ^D3 E | E D D G | =F E D ^D | E ^C D G | F2 G D | D2 E D | G F E ^D | E2 B,/ B,/ ^C | D2 E F | G2 G G | G F E ^D | E4 |]
+[V:T] E, | G, E, F, B, | B,2 G, G, | G, B, B, E, | F,3 E, | G, E, F, B, | B,2 G, G, | G, B, B, E, | F,3 ^G, | A, A, G, G, | G, G, G, F, | G, G, A, D | D C B, A, | G,2 G, G, | D C B, B, | G,2 G,/ G,/ G, | F, A, D C | B, G, D C | D C B, B, | G,4 |]
+[V:B] E, | E, E, ^D, B,, | E, B,, C, G,, | C, B,, E, C, | B,,3 E, | E, E, ^D, B,, | E, B,, C, G,, | C, B,, E, C, | B,,3 E, | A, F, G, E, | B,, C, G,, B,, | E, E, D, B,, | D,2 E, F, | G,2 C, G, | G,, A,, B,, B,, | E,2 E,/ E,/ E, | D, C, B,, A,, | G,, E, B,, C, | G,, A,, B,, B,, | E,4 |]

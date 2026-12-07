@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (The_Law_Of_God_Is_Good_And_Wise-Erhalt_Uns_Herr_bei_deinem_Wort-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ERHALT UNS, HERR, BEI DEINEM WORT
+C:from Klug's Geistliche Lieder auffs new gebessert, Wittenberg, 1543
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Em
+[V:S] E2 | G E D E | G F E2 | G2 A A | B G A A | B2 B2 | c B d B | A A G2 | B2 G A | G F E ^D | E4 |]
+w: 1.~The law of God is good and wise, And sets His will be- fore our eyes, Shows us the way of right- eous- ness, And dooms to death when we trans- gress.
+w: 2.~Its light of ho- li- ness im- parts The know- ledge of our sin- ful hearts, That we may see our lost e- state And seek de- liv- 'rance ere too late.
+w: 3.~To those who help in Christ have found And would in works of love a- bound It shows what deeds are His de- light And should be done as good and right.
+w: 4.~When men the off- ered help dis- dain And will- ful- ly in sin re- main, Its ter- ror in their ear re- sounds And keeps their wick- ed- ness in bounds.
+w: 5.~The law is good, but since the fall Its ho- li- ness con- demns us all; It dooms us for our sin to die And has no pow'r to jus- ti- fy.
+[V:A] B,2 | E A, B, C | E ^D B,2 | E2 G F | D E F E | ^D2 =D2 | E D D G | G F D2 | D2 E E | D D B, B, | B,4 |]
+[V:T] G,2 | B, E, F, A, | B, B, G,2 | B,2 E D | B, B, D A, | F,2 G,2 | G, G, A, D | E D B,2 | G,2 G, C | B, A, G, F, | G,4 |]
+[V:B] E,2 | E, C, B,, A,, | G,, B,, E,,2 | E,2 C, D, | G, E, D, C, | B,,2 G,,2 | C, G, F, G, | C, D, G,,2 | G,2 C, A,, | B,, D, E, B,, | E,,4 |]

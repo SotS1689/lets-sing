@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (I_Know_Whom_I_Have_Believed-I_Know_Whom_I_Have_Believed-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:I KNOW WHOM I HAVE BELIEVED
+C:McGranahan, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D | F3/2 F/ (G/ F/) (E/ D/) | B A A F | A3/2 A/ (B/ A/) (G/ F/) | E3 G | F3/2 F/ (G/ F/) (E/ D/) | B A A F | A3/2 A/ (B/ A/) (G/ E/) | D3 D/ D/ | d d3/2 d/ c/ B/ | B A3/2 A/ B/ A/ | A G3/2 G/ A/ G/ | G F2 D | d d3/2 d/ c/ B/ | B A2 A/ A/ | c3/2 B/ c A | d4 |]
+w: 1.~I know not why _ God's _ won- drous grace To me He hath _ made _ known, Nor why, un- wor- _ thy, _ Christ in love Re- deemed me for _ His _ own. But I know Whom I have be- liev- èd, And am per- sua- ded that He is ab- le To keep that which I've com- mit- ted Un- to Him a- gainst that day.
+w: 2.~I know not how _ this _ sa- ving faith To me He did _ im- _ part, Nor how be- liev- _ ing _ in His Word Wrought peace with- in _ my _ heart. But I know Whom I have be- liev- èd, And am per- sua- ded that He is ab- le To keep that which I've com- mit- ted Un- to Him a- gainst that day.
+w: 3.~I know not how _ the _ Spi- rit moves, Con- vin- cing us _ of _ sin, Re- veal- ing Je- _ sus _ through the Word, Cre- a- ting faith _ in _ Him. But I know Whom I have be- liev- èd, And am per- sua- ded that He is ab- le To keep that which I've com- mit- ted Un- to Him a- gainst that day.
+w: 4.~I know not what _ of _ good or ill May be re- served _ for _ me, Of wear- y ways _ or _ gol- den days, Be- fore His face _ I _ see. But I know Whom I have be- liev- èd, And am per- sua- ded that He is ab- le To keep that which I've com- mit- ted Un- to Him a- gainst that day.
+w: 5.~I know not when _ my _ Lord may come, At night or noon- _ day _ fair, Nor if I walk _ the _ vale with Him, Or meet Him in _ the _ air. But I know Whom I have be- liev- èd, And am per- sua- ded that He is ab- le To keep that which I've com- mit- ted Un- to Him a- gainst that day.
+[V:A] D | D3/2 D/ D E/ D/ | D D D D | F3/2 F/ G/ F/ E/ D/ | C3 E | D3/2 D/ D A, | D D D D | C3/2 C/ C C | D3 D/ D/ | B B3/2 B/ A/ G/ | G F3/2 F/ G/ F/ | F E3/2 E/ F/ E/ | E D2 D | B B3/2 B/ A/ G/ | G F2 F/ F/ | E3/2 G/ G G | F4 |]
+[V:T] F, | A,3/2 A,/ B,/ A,/ G,/ F,/ | G, F, F, A, | D3/2 D/ D A, | A,3 A, | A,3/2 A,/ B,/ A,/ G,/ F,/ | G, F, F, A, | G,3/2 E,/ E, E,/ G,/ | F,3 D,/ D,/ | D D3/2 D/ D/ D/ | D D3/2 D/ D/ D/ | C C3/2 C/ C/ C/ | D A,2 D, | D D3/2 D/ D/ D/ | D D2 A,/ A,/ | A,3/2 A,/ A, A, | A,4 |]
+[V:B] D, | D,3/2 D,/ D, D, | D, D, D, D, | D,3/2 D,/ D, C,/ D,/ | A,,3 A,, | D,3/2 D,/ D, D, | D, D, D, D, | A,,3/2 A,,/ A,, A,, | D,3 D,/ D,/ | G,, G,3/2 G,/ G,/ G,/ | D, D,3/2 D,/ D,/ D,/ | A,, A,,3/2 A,,/ A,,/ A,,/ | D, D,2 D, | G,, G,3/2 G,/ G,/ G,/ | D, D,2 D,/ D,/ | A,,3/2 A,,/ A,,/ B,,/ C, | D,4 |]

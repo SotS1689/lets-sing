@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (O_Day_of_Rest_And_Gladness-Mendebras-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:MENDEBRAS
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] (E3/4 F1/4) | G3/2 G/ (G/ F/) (E/ F/) | E B,2 (E/ G/) | B B (B/ A/) (G/ A/) | G3 (E3/4 F1/4) | G3/2 G/ (G/ F/) (E/ F/) | E B,2 (E/ G/) | B B (B/ A/) (G/ A/) | G3 B | c3/2 c/ c c | B G2 B | B (A/ G/) A B | G3 B | c3/2 c/ e c | B G2 B | B (G/ B/) (B/ A/) (G/ F/) | E4 |]
+w: 1.~O _ day of rest _ and _ glad- ness, o _ day of joy _ and _ light, O _ balm of care _ and _ sad- ness, most _ beau- ti- ful, _ most _ bright: On thee, the high and low- ly, through a- ges _ joined in tune, Sing ho- ly, ho- ly, ho- ly, to the great _ God _ Tri- _ une.
+w: 2.~On _ thee, at the _ cre- _ a- tion, the _ light first had _ its _ birth; On _ thee, for our _ sal- _ va- tion, Christ _ rose from depths _ of _ earth; On thee, our Lord, vic- tor- ious, the Spi- rit _ sent from heaven, And thus on thee, most glor- ious, a tri- ple _ light _ was _ given.
+w: 3.~Thou _ art a port, _ pro- _ tec- ted from _ storms that round _ us _ rise; A _ gar- den, int- _ er- _ sec- ted with _ streams of par- _ a- _ dise; Thou art a cool- ing foun- tain in life's dry, _ drea- ry sand; From thee, like Pis- gah's moun- tain, we view our _ pro- _ mised _ land.
+w: 4.~Thou _ art a ho- _ ly _ lad- der, where _ an- gels go _ and _ come; Each _ Sun- day finds _ us _ glad- der, near- _ er to heaven, _ our _ home; A day of sweet re- fec- tion, thou art a _ day of love, A day of res- ur- rec- tion from earth to _ things _ a- _ bove.
+w: 5.~To- _ day on wear- _ y _ na- tions the _ heaven- ly man- _ na _ falls; To _ ho- ly con- _ vo- _ ca- tions the _ sil- ver trum- _ pet _ calls, Where Gos- pel light is glow- ing with pure and _ ra- diant beams, And liv- ing wa- ter flow- ing, with soul re- _ fresh- _ ing _ streams.
+w: 6.~New _ gra- ces ev- _ er _ gai- ning from _ this our day _ of _ rest, We _ reach the rest _ re- _ mai- ning to _ spir- its of _ the _ blessed. To Ho- ly Ghost be prais- es, to Fa- ther, _ and to Son; The church her voice u- prai- ses to Thee, blessed _ Three _ in _ One.
+[V:A] B, | B,3/2 B,/ B, B, | B, B,2 B,/ E/ | G G G/ F/ E/ F/ | E3 B, | B,3/2 B,/ B, B, | B, B,2 B,/ E/ | G G G/ F/ E/ F/ | E3 E | E3/2 E/ E E | E E2 E | G F/ E/ F D | E3 E | E3/2 E/ E E | E B,2 E | E E/ G/ G/ F/ E/ D/ | E4 |]
+[V:T] G,3/4 A,1/4 | B,3/2 B,/ B,/ A,/ G,/ A,/ | G, G,2 G,/ B,/ | E B, B, B, | B,3 G,3/4 A,1/4 | B,3/2 B,/ B,/ A,/ G,/ A,/ | G, G,2 G,/ B,/ | E B, B, B, | B,3 G, | A,3/2 A,/ A, A, | G, B,2 G, | B, B, B, B, | B,3 G, | A,3/2 A,/ C A, | G, E,2 G, | G, B, B, B,/ A,/ | G,4 |]
+[V:B] E, | E,3/2 E,/ B,, B,, | E, E,2 E, | E, E, B,, B,, | E,3 E, | E,3/2 E,/ B,, B,, | E, E,2 E, | E, E, B,, B,, | E,3 E, | A,,3/2 A,,/ A,,/ B,,/ C,/ D,/ | E, E,2 E, | B,, B,, B,, B,, | E,3 E, | A,,3/2 A,,/ A,, C, | E, E,2 E, | B,, B,, B,, B,, | E,4 |]

@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (Blest_Be_The_Tie_That_Binds-Dennis-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:DENNIS
+C:Nägeli &Snell
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] A | (A F) A | (G E) G | F2 F | (F D) F | (F C) F | E2 G | (G E) G | (F A) c | (c G) B | (A c) d | (c A) B | (A F) G | F3 |]
+w: 1.~Blest be _ the tie _ that binds Our hearts _ in Christ- _ ian love; The fel- _ low- ship _ of kin- _ dred minds _ Is like _ to that _ a- bove.
+w: 2.~Be- fore _ our Fa- _ ther's throne We pour _ our ar- _ dent prayers; Our fears, _ our hopes, _ our aims _ are one _ Our com- _ forts and _ our cares.
+w: 3.~We share _ each o- _ ther's woes, Our mu- _ tual bur- _ dens bear; And of- _ ten for _ each o- _ ther flows _ The sym- _ pa- thi- _ zing tear.
+w: 4.~When we _ a- sun- _ der part, It gives _ us in- _ ward pain; But we _ shall still _ be joined _ in heart, _ And hope _ to meet _ a- gain.
+w: 5.~This glor- _ ious hope _ re- vives Our cou- _ rage by _ the way; While each _ in ex- _ pec- ta- _ tion lives, _ And longs _ to see _ the day.
+w: 6.~From sor- _ row, toil _ and pain, And sin, _ we shall _ be free, And per- _ fect love _ and friend- _ ship reign _ Through all _ e- ter- _ ni- ty.
+[V:A] F | F C F | E C C | C2 _E | D B, D | C A, C | C2 E | E C C | C F F | E2 G | F2 F | F2 F | F C C | C3 |]
+[V:T] C | C A, C | C G, B, | A,2 A, | B, F, B, | A, F, A, | G,2 C | C G, B, | A, C A, | G, C C | C A, B, | A, C D | C A, B, | A,3 |]
+[V:B] F, | F,2 F, | C,2 C, | F,2 F, | B,,2 B,, | F, F, F, | C,2 C, | C,2 C, | F,2 F, | C,2 C, | F,2 F, | F,2 B,, | C,2 C, | F,,3 |]

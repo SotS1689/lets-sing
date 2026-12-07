@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Rejoice_Ye_People_Homage_Give-TRURO-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:TRURO
+M:2/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] C2 E3/2 F/ | G3 G | A2 B2 | c3 G | c2 G2 | (F E) (D C) | F2 E2 | D3 D | G2 A2 | B3 d | (d c) (B A) | G3 G | G2 c2 | (D A) (G F) | E2 D2 | C4 |]
+w: 1.~Re- joice, ye peo- ple, hom- age give, To God with voice _ of _ tri- umph sing; He rules us in dread ma- _ jes- _ ty, The great, the u- _ ni- _ ver- sal King.
+w: _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+w: 3.~God hath a- scen- ded with a shout, Je- ho- vah with _ the _ trum- pet's sound; Sing praise to God our King, _ sing _ praise, Yes, let His glor- _ ious _ praise a- bound.
+w: 4.~Our God is King of all the earth, With tho't- ful heart _ His _ praise make known, O'er all the na- tions God _ doth _ reign, Ex- alt- ed on _ His _ ho- ly throne.
+w: 5.~To praise and serve our cov’- nant God The prin- ces of _ the _ earth draw nigh; All king- ly pow'rs be- long _ to _ Him, He is ex- alt- _ ed, _ God Most High.
+[V:A] C2 C3/2 B,/ | C3 E | F2 F2 | E3 D | C2 D2 | C2 A, G, | A, B, C2 | B,3 B, | D2 D2 | D3 D | E2 D C | B,3 B, | C2 E2 | D F E D | C2 B,2 | C4 |]
+[V:T] E,2 G,3/2 G,/ | G,3 C | C2 F,2 | G,3 G, | E,2 G,2 | G,2 F, G, | F,2 G,2 | G,3 G, | B,,2 ^F,2 | G,3 G, | G,2 G, ^F, | G,3 G, | G,2 G,2 | A, F, G, A, | G,3 F, | E,4 |]
+[V:B] C,2 C,3/2 D,/ | E,3 C, | F,2 D,2 | C,3 B,, | A,,2 B,,2 | C,2 F, E, | D,2 C,2 | G,,3 G,, | B,,2 ^F,2 | G,3 B,, | C,2 D,2 | G,,3 F, | E,2 C,2 | F, D, E, F, | G,,2 G,,2 | C,4 |]

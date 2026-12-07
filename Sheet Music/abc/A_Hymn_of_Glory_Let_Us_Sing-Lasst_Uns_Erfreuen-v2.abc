@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (A_Hymn_of_Glory_Let_Us_Sing-Lasst_Uns_Erfreuen-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:LASST UNS ERFREUEN
+C:from Geistliche Kirchengesäng, Köln, 1623 &Williams
+M:3/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D2 D E | F D F G A2- | A2 D2 D E | F D F G A2- | A2 d c B2 | A2 d c B2 | A4 d2 | d A A G F G | A4 d2 | d A A G F G | A4 G F | E2 D2 G F | E2 D2 d c | B2 A2 d c | B2 A2 G F | E4- E2 | D4- D2 |]
+w: 1.~A hymn of glo- ry let us sing _ New songs through- out the world shall ring _ Al- le- lu- ia, Al- le- lu- ia. Christ, by a road be- fore un- trod As- cen- deth to the throne of God. Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- _ ia. _
+w: 2.~To whom the an- gels draw- ing nigh, _ Why stand and gaze up- on the sky? _ Al- le- lu- ia, Al- le- lu- ia. This is the Sa- vior, thus they say. This is His no- ble tri- umph day. Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- _ ia. _
+w: 3.~A- gain ye shall be- hold Him so, _ As ye have to- day seen Him go. _ Al- le- lu- ia, Al- le- lu- ia. In glor- ious pomp as- cend- ing high Up to the por- tals of the sky. Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- _ ia. _
+w: 4.~O grant us thi- ther- ward to tend _ And with un- wear- ied hearts a- scend, _ Al- le- lu- ia, Al- le- lu- ia. Un- to Thy king- dom's throne, where Thou As is our faith, art sea- ted now, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- _ ia. _
+w: 5.~Be Thou our joy and strong de- fense, _ Who art our fu- ture re- com- pense, _ Al- le- lu- ia, Al- le- lu- ia. So shall the light that springs from Thee Be ours through all e- ter- ni- ty, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- _ ia. _
+w: 6.~O ri- sen Christ, a- scen- ded Lord, _ All praise to Thee let earth ac- cord, _ Al- le- lu- ia, Al- le- lu- ia. Who art, while end- less a- ges run, With Fa- ther and with Spi- rit One, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- ia, Al- le- lu- _ ia. _
+[V:A] A,2 D D | D D D D D2 | C2 D2 A, C | D D D D D2 | C2 A A A G | F2 D E F E | C4 A G | F F F E D D | D2 C2 D E | D G F D D D | D C F E D2 | D C D2 D2 | D C B,2 F E | F E C2 F F | F E E B, B, D | D2 C4 | A,4- A,2 |]
+[V:T] F,2 F, G, | A, F, B, B, A,2 | A, G, A, B, A, G, | A, A, B, B, A,2 | A, G, D2 D2 | D2 F, A, A, ^G, | A,4 D2 | D D D A, A, G, | E,2 A, A, A,2 | A, A, A, D C B, | A,4 B,2 | B, A, A,2 B, A, | B, G, F,2 F, A, | A, ^G, A,2 A, A, | F, G, E, F, G, A, | B,2 A,2 G,2 | F,4- F,2 |]
+[V:B] D,2 D, D, | D, D,/ C,/ B,, E, A,,2 | A, G, F, G, F, E, | D, C, B,, E, A,,2 | A, G, F,2 G,2 | D,2 B,, C, D, E, | A,,4 F, E, | D, C, B,, C, D, B,, | A,,2 A, G, F, G, | F, E, D, B, A, G, | F, E, D, C, B,, A,, | G,,2 F,,2 E,, F,, | G,, A,, B,,2 B,, C, | D, E, A,,2 B,, C, | D, E, C, ^D, E, F, | G,2 A,2 A,,2 | D,,4- D,,2 |]

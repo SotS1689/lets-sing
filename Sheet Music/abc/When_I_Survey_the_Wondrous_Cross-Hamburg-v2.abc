@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (When_I_Survey_the_Wondrous_Cross-Hamburg-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:HAMBURG
+C:Mason, L.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] F2 F G | A2 (G A) | B2 (A G) | A4 | A2 A A | B2 (A G) | F2 (E F) | G4 | F2 F G | A2 (G A) | B2 (A G) | A4 | A2 A A | G2 F2 | G2 (A G) | F4 |]
+w: 1.~When I sur- vey the _ won- drous _ cross On which the Prince of _ Glo- ry _ died, My rich- est gain I _ count but _ loss, And pour con- tempt on all my _ pride.
+w: 2.~For- bid it, Lord, that _ I should _ boast, Save in the death of _ Christ my _ God! All the vain things that _ charm me _ most, I sac- ri- fice them to His _ blood.
+w: 3.~See from His head, His _ hands, His _ feet, Sor- row and love flow _ min- gled _ down! Did e'er such love and _ sor- row _ meet, Or thorns com- pose so rich a _ crown?
+w: 4.~His dy- ing crim- son, _ like a _ robe, Spreads o'er His bo- dy _ on the _ tree; Then I am dead to _ all the _ globe, And all the globe is dead to _ me.
+w: 5.~Were the whole realm of _ na- ture _ mine, That were a pre- sent _ far too _ small; Love so a- ma- zing, _ so di- _ vine, De- mands my soul, my life, my _ all.
+[V:A] C2 C E | F2 G _G | G2 F E | F4 | F2 F F | F2 F E | F2 C2 | E4 | C2 C E | F2 G _G | G2 F E | F4 | F2 F F | E2 F2 | F2 E2 | F4 |]
+[V:T] A,2 A, C | C2 D2 | D2 C2 | C4 | C2 C C | D2 C2 | C2 B, A, | C4 | A,2 A, C | C2 D2 | D2 C2 | C4 | C2 C C | C B, A,2 | D2 C B, | A,4 |]
+[V:B] F,2 F, C, | F,2 B, A, | G,2 C,2 | F,4 | F,2 F, F, | F,2 F, B, | A,2 G, F, | C,4 | F,2 F, C, | F,2 B, A, | G,2 C,2 | F,4 | F,2 F, F, | C,2 D,2 | B,,2 C,2 | F,,4 |]

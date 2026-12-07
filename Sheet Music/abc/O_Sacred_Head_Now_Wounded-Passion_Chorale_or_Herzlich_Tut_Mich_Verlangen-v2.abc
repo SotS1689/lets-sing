@@ -1,0 +1,28 @@
+% Source: transcribed from the app's own MIDI (O_Sacred_Head_Now_Wounded-Passion_Chorale_or_Herzlich_Tut_Mich_Verlangen-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:PASSION CHORALE OR HERZLICH TUT MICH VERLANGEN
+C:Hassler &Bach
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] E | A G F E | D2 E B | c c (B/ A/) B | A3 E | A G F E | D2 E B | c c (B/ A/) B | A3 c | (B/ A/) G A B | c2 c G | A G F F | E3 c | (B/ c/) d c B | A2 B E | F E D G | E4 |]
+w: 1.~O sac- red Head, now wound- ed, with grief and shame _ weighed down, Now scorn- ful- ly sur- round- ed with thorns, Thine on- _ ly crown; O sac- _ red Head, what glo- ry, what bliss till now was Thine! Yet, though _ des- pised and gor- y, I joy to call Thee mine.
+w: 2.~What Thou, my Lord, hast suf- fered, was all for sin- _ ners' gain; Mine, mine was the trans- gres- sion, but Thine the dead- _ ly pain. Lo, here _ I fall, my Sa- vior! 'Tis I de- serve Thy place; Look on _ me with Thy fa- vor, vouch- safe to me Thy grace.
+w: 3.~Men mock and taunt and jeer Thee, Thou no- ble coun- _ ten- ance, Though migh- ty worlds shall fear Thee and flee be- fore _ Thy glance. How art _ thou pale with an- guish, with sore a- buse and scorn! How doth _ Thy vis- age lan- guish that once was bright as morn!
+w: 4.~Now from Thy cheeks has van- ished their co- lor once _ so fair; From Thy red lips is ban- ished the splen- dor that _ was there. Grim death, _ with cru- el ri- gor, hath robbed Thee of Thy life; Thus Thou _ hast lost Thy vi- gor, Thy strength in this sad strife.
+w: 5.~My bur- den in Thy Pas- sion, Lord, Thou hast borne _ for me, For it was my trans- gres- sion which brought this woe _ on Thee. I cast _ me down be- fore Thee, wrath were my right- ful lot; Have mer- _ cy, I im- plore Thee; Re- deem- er, spurn me not!
+w: 6.~What lang- uage shall I bor- row to thank Thee, dear- _ est friend, For this Thy dy- ing sor- row, Thy pi- ty with- _ out end? O make _ me Thine for- ev- er, and should I faint- ing be, Lord, let _ me ne- ver, ne- ver out- live my love to Thee.
+w: 7.~My Shep- herd, now re- ceive me; my Guard- ian, own _ me Thine. Great bless- ings Thou didst give me, O source of gifts _ di- vine. Thy lips _ have of- ten fed me with words of truth and love; Thy Spi- _ rit oft hath led me to heaven- ly joys a- bove.
+w: 8.~Here I will stand be- side Thee, from Thee I will _ not part; O Sa- vior, do not chide me! When breaks Thy lov- _ ing heart, When soul _ and bo- dy lan- guish in death's cold, cru- el grasp, Then, in _ Thy deep- est an- guish, Thee in mine arms I'll clasp.
+w: 9.~The joy can never be spo- ken, a- bove all joys _ be- side, When in Thy bo- dy bro- ken I thus with safe- _ ty hide. O Lord _ of Life, de- si- ring Thy glo- ry now to see, Be- side _ Thy cross ex- pir- ing, I'd breathe my soul to Thee.
+w: 10.~My Sa- vior, be Thou near me when death is at _ my door; Then let Thy pre- sence cheer me, for- sake me nev- _ er- more! When soul _ and bo- dy lan- guish, oh, leave me not a- lone, But take _ a- way mine an- guish by vir- tue of Thine own!
+w: 11.~Be Thou my con- so- la- tion, my shield when I _ must die; Re- mind me of Thy pas- sion when my last hour _ draws nigh. Mine eyes _ shall then be- hold Thee, up- on Thy cross shall dwell, My heart _ by faith en- folds Thee. Who di- eth thus dies well.
+[V:A] C | C/ D/ E A,/ B,/ C | C B, C E/ D/ | C E E E/ D/ | C3 C | C/ D/ E A,/ B,/ C | C B, C E/ D/ | C E E E/ D/ | C3 E | D D/ C/ C F | F E/ D/ E E | F E E D | ^C3 D | D G G G | G ^F G C/ B,/ | A,/ B,/ C C B, | C4 |]
+[V:T] A,/ A,/ | A,/ B,/ C D G, | A, G, G, E, | E, A, A, ^G, | E,3 A,/ A,/ | A,/ B,/ C D G, | A, G, G, E, | E, A, A, ^G, | E,3 A,/ G,/ | F, G, F,/ F,/ F,/ G,/ | A, G,/ F,/ G, C | C C/ B,/ A, A, | A,3 A, | G,/ A,/ B, C D | E D D G, | F, G, A, G, | G,4 |]
+[V:B] A,/ G,/ | F, E, D, C, | F,, G,, C, ^G,, | A,,/ B,,/ C,/ D,/ E, E, | A,,3 A,/ G,/ | F, E, D, C, | F,, G,, C, ^G,, | A,,/ B,,/ C,/ D,/ E, E, | A,,3 A,, | D, E, F,/ E,/ D, | C,2 C, C, | F, C, D,/ E,/ F,/ G,/ | A,3 ^F, | G,/ G,/ G,/ ^F,/ E, D, | C, D, G,, C, | D, E, F, G,, | C,4 |]

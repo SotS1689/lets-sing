@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (My_Faith_Looks_Up_To_Thee-Olivet-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:OLIVET
+C:Mason, L.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D2 F A | A3/2 G/ F2 | E2 E G | G3/2 F/ E2 | F2 E B | A4 | A2 F G | A3/2 B/ A2 | A2 F G | A3/2 B/ A2 | d2 c B | A3/2 G/ F D | E2 A2 | D4 |]
+w: 1.~My faith looks up to Thee, Thou Lamb of Cal- va- ry, Sa- vior di- vine! Now hear me while I pray, take all my guilt a- way, O let me from this day be whol- ly Thine!
+w: 2.~May Thy rich grace im- part Strength to my faint- ing heart, my zeal in- spire! As Thou hast died for me, O may my love to Thee, Pure warm, and change- less be, a liv- ing fire!
+w: 3.~While life's dark maze I tread, And griefs a- round me spread, be Thou my Guide; Bid dark- ness turn to day, wipe sor- row's tears a- way, Nor let me ev- er stray from Thee a- side.
+w: 4.~When ends life's trans- ient dream, When death's cold sul- len stream ov- er me roll; Blest Sa- vior, then in love, fear and dis- trust re- move; O bear me safe a- bove, a ran- somed soul!
+[V:A] D2 D D | E3/2 C/ D2 | C2 C E | E3/2 D/ C2 | D2 C D | C4 | D2 D D | D3/2 D/ D2 | D2 D D | D3/2 D/ D2 | D2 D D | D3/2 C/ D D | D2 C2 | D4 |]
+[V:T] F,2 D, F, | A,3/2 A,/ A,2 | A,2 A, A, | A,3/2 A,/ A,2 | A,2 A, ^G, | A,4 | F,2 D, E, | F,3/2 G,/ F,2 | F,2 D, E, | F,3/2 G,/ F,2 | F, B, A, G, | F,3/2 E,/ D, F, | B,2 A,2 | F,4 |]
+[V:B] D,2 D, D, | C,3/2 A,,/ D,2 | A,,2 A,, A,, | C,3/2 D,/ A,,2 | D,2 E, E, | A,,4 | D,2 D, D, | D,3/2 D,/ D,2 | D,2 D, D, | D,3/2 D,/ D,2 | D,2 D, D, | D,3/2 A,,/ B,, B,, | G,,2 A,,2 | D,4 |]

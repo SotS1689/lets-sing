@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Come_Ye_Faithful_Raise_the_Strain-St_Kevin-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ST. KEVIN
+C:Arthur S. Sullivan
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] A A | (A/ G/) F A B | c2 F G | A B A2 | G2 G G | (=B/ A/) G c c | E2 G G | A (G/ F/) E2 | C2 G G | (G/ F/) G A G | A2 A A | (B/ c/) d F2 | E2 A A | (A/ G/) F A B | c2 F G | A B G2 | F4 |]
+w: 1.~Come, ye faith- _ ful, raise the strain Of tri- um- phant glad- ness; God hath brought _ forth Is- ra- el In- to joy from _ sad- ness; Loosed from Pha- _ raoh’s bit- ter yoke Ja- cob’s sons _ and daugh- ters, Led them with _ un- moi- stened foot Through the Red Sea wa- ters.
+w: 2.~’Tis the spring _ of souls to- day; Christ has burst His pri- son, And from three _ days’ sleep in death As a sun hath _ ri- sen; All the win- _ ter of our sins, Long and dark, _ is fly- ing From His light, _ to whom we give Laud and praise un- dy- ing.
+w: 3.~Now the queen _ of sea- sons, bright With the day of splen- dor, With the ro- _ yal feast of feasts, Comes its joy to _ ren- der; Comes to glad _ Je- ru- sa- lem, Who with true _ af- fec- tion Wel- comes in _ un- wear- ied strains Je- sus’ res- ur- rec- tion.
+w: 4.~Nei- ther might _ the gates of death, Nor the tomb’s dark por- tal, Nor the wat- _ chers, nor the seal Hold Thee as a _ mor- tal; But to- day _ a- midst the twelve Thou didst stand, _ be- stow- ing That Thy peace _ which ev- er- more Pas- seth hu- man know- ing.
+w: 5.~Al- le- lu- _ ia! now we cry To our king im- mor- tal, Who, tri- um- _ phant, burst the bars Of the tomb’s dark _ por- tal; Al- le- lu- _ ia! with the Son, God the Fa- _ ther prais- ing, Al- le- lu- _ ia! yet a- gain To the Spi- rit rais- ing.
+[V:A] F F | F/ E/ F F E | F2 D E | F G F2 | E2 F F | D D C C | C2 E E | F E/ D/ C2 | C2 E E | E/ D/ C C E | F2 _G G | G D C2 | C2 F F | F/ E/ F F F | F2 F F | F F E2 | F4 |]
+[V:T] C C | C/ B,/ A, C C | C2 A, C | C D C2 | C2 =B, B, | G,/ A,/ =B, C G, | C2 C C | =B, B, C2 | C,2 B, B, | B,/ A,/ G, F, C | C2 D D | D/ C/ B, A,2 | G,2 C C | C/ B,/ A, C C | _E2 D D | C B, B,2 | A,4 |]
+[V:B] F, F, | F, F, F, G, | A,2 D, C, | F, B,, C,2 | C,2 D, D, | F, F, E, E, | A,2 G, G, | G,, G,, C,2 | C,2 C, C, | C,/ D,/ E, F, C, | F,2 D, D, | G, B,, C,2 | C,2 F, F, | F, F, F, G, | A,2 B, B, | A, G, C,2 | F,4 |]

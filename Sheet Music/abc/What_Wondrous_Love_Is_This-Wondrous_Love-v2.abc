@@ -1,0 +1,24 @@
+% Source: transcribed from the app's own MIDI (What_Wondrous_Love_Is_This-Wondrous_Love-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:WONDROUS LOVE
+C:American  &Cornelius
+M:2/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] D2 | D C E G | A2 G E | D2 D C | E2 A2 | c B A G | A2 G E | D4- | D2 G2 | A G A c | d2 d2 | c A (A/ G/) E | D2 D2 | D C E G | A2 G E | D2 D C | E2 A2 | c B A G | A2 G E | D4 |]
+w: 1.~What won- drous love is this; O my soul! O my soul! What won- drous love is this; O my soul! _ What won- drous love is this; That caused the Lord _ of bliss To bear the dread- ful curse, For my soul, For my soul, To bear the dread- ful curse, For my soul?
+w: 2.~When I was sin- king down, sin- king down, sin- king down When I was sin- king down, sin- king down _ When I was sin- king down, Be- neath God's righ- _ teous frown, Christ laid a- side His crown, For my soul! For my soul! Christ laid a- side His crown, For my soul!
+w: 3.~Ye win- ged se- raphs fly! Bear the news, Bear the news, Ye win- ged se- raphs fly! Bear the news, _ Ye win- ged se- raphs fly! Like co- mets through _ the sky, Fill vast e- ter- ni- ty with the news, with the news. Fill vast e- ter- ni- ty with the news.
+w: 4.~To God and to the Lamb, I will sing, I will sing; To God and to the Lamb, I will sing. _ To God and to the Lamb Who is the great _ I Am; While mil- lions join the theme, I will sing, I will sing; While mil- lions join the theme, I will sing.
+w: 5.~Ye friends of Zi- on's king, Join His praise, join His praise; Ye friends of Zi- on's king, Join His praise; _ Ye friends of Zi- on's king, With hearts and voi- _ ces sing, And strike each tune- ful string In His praise, in His praise! And strike each tune- ful string In His praise!
+w: 6.~And when from death I'm free, I'll sing on, I'll sing on; And when from death I'm free, I'll sing on. _ And when from death I'm free, I'll sing and joy- _ ful be; And through e- ter- ni- ty, I'll sing on, I'll sing on; And through e- ter- ni- ty, I'll sing on.
+w: 7.~Yes, when to that bright world We a- rise, we a- rise, Yes, when to that bright world We a- rise; _ When to that world we go, Free from all pain _ and woe, We'll join the hap- py throng, And sing on, and sing on, We'll join the hap- py throng, And sing on.
+[V:A] A,2 | A, A, C B, | A, B, C C | A,2 A, C | C2 C2 | C D E D | E2 D C | A,4- | A,2 C2 | C E F G | F2 F2 | G E D C | A,2 A,2 | A, A, B, B, | A, B, C C | A,2 A, C | C2 C2 | C D E D | E2 D C | A,4 |]
+[V:T] F,2 | F, E, G, E, | D,2 E, G, | F,2 F, F, | G,2 F,2 | G, F,/ G,/ A, B, | C2 G, G, | F,4- | F,2 G,2 | F, C C G, | A,2 A, B, | C C A, G, | F,2 F,2 | F, E, G, E, | D,2 E, G, | F,2 F, F, | G,2 F,2 | G, F,/ G,/ A, B, | C2 G, G, | F,4 |]
+[V:B] D,2 | D, A,, G,, G,, | F,,2 C, C, | D,2 D, D, | C,2 F,2 | E, D, C, B,, | A,,2 B,, C, | D,4- | D,2 E,2 | F, G, F, E, | D,2 D,2 | E, C, B,, C, | D,2 D,2 | D, A,, G,, G,, | F,,2 C, C, | D,2 D, D, | C,2 F,2 | E, D, C, B,, | A,,2 B,, C, | D,4 |]

@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Blessed_Jesus_at_Thy_Word-Liebster_Jesu_wir_Sind_Hier-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:LIEBSTER JESU WIR SIND HIER
+C:Ahle &Layriz
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B G | A d B G | A2 G G | G G A B | A2 G2- | G B G A | d B G A- | A G G G | G A B A- | A G3 | D D E F | G A F D | G G A B | c B A2 | G4 |]
+w: 1.~Bles- sed Je- sus, at Thy Word We are ga- thered all to hear Thee; _ Let our hearts and souls be stirred _ Now to seek and love and fear _ Thee, By Thy teach- ings sweet and ho- ly, Drawn from earth to love Thee sole- ly.
+w: 2.~All our know- ledge, sense, and sight Lie in deep- est dark- ness shroud- ed, _ Til Thy Spir- it breaks our night _ With the beams of truth un- cloud- _ ed; Thou a- lone to God canst win us; Thou must work all good with- in us.
+w: 3.~Glor- ious Lord, Thy- self im- part! Light of light, from God pro- ceed- ing, _ O- pen Thou our ears and heart; _ Help us by Thy Spir- it's plead- _ ing; Hear the cry Thy peo- ple rais- es; Hear and bless our prayers and prais- es.
+w: 4.~Fa- ther, Son, and Ho- ly Ghost, Praise to Thee and a- do- ra- tion! _ Grant that we Thy Word may trust _ And ob- tain true con- so- la- _ tion, While we here be- low must wan- der, Till we sing Thy prais- es yon- der.
+[V:A] D D | D D D E | F2 D D | E D F G | G F D2- | D D D D | D D E F- | F D D E | D F G G | F D3 | D D ^C D | D E D D | D E F G | G G G F | D4 |]
+[V:T] G, G, | F, A, G, B, | D2 B, G, | C G, C D | D2 B,2- | B, G, G, F, | A, G, B, D- | D B, G, C | G, C D D- | D B,3 | B, A, G, A, | B, A, A, F, | G, B, D D | E D D2 | B,4 |]
+[V:B] G,, B,, | D, F, G, E, | D,2 G,, B,, | C, B,, A,, G,, | D,2 G,,2- | G,, G,, B,, D, | F, G, E, D,- | D, G,, B,, C, | B,, A,, G,, D,- | D, G,,3 | G, F, E, D, | B,, ^C, D, D, | B,, E, D, G, | C, G,, D,2 | G,,4 |]

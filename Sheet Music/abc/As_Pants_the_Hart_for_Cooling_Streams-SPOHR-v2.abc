@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (As_Pants_the_Hart_for_Cooling_Streams-SPOHR-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:SPOHR
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] C | A2 A | c2 F | A2 G | F2 F | (d c) A | B2 c | A2 A | G2 _G | G2 A | B2 d | c2 B | A2 B | G2 G | F3 |]
+w: 1.~As pants the hart for cool- ing streams, When hea- _ ted in the chase; So longs my soul, O God, for Thee, And Thy re- fresh- ing grace.
+w: 2.~For Thee, my God, the liv- ing God, My thir- _ sty soul doth pine; O when shall I be- hold Thy face, Thou Ma- jes- ty Di- vine?
+w: 3.~Why rest- less, why cast down, my soul? Trust God, _ Who will em- ploy His aid for thee, and change these sighs To thank- ful hymns of joy.
+w: 4.~Why rest- less, why cast down, my soul? Hope still, _ and thou shalt sing The praise of Him Who is thy God, Thy health's e- ter- nal spring.
+[V:A] C | F2 F | F2 F | F2 E | F2 F | F2 F | F2 E | F2 F | E2 _E | E2 _G | G2 _A | G2 G | F2 F | F2 E | F3 |]
+[V:T] C | C2 C | C2 A, | C2 B, | A,2 C | B, C D | D2 C | C2 C | C2 A, | G,2 C | B,2 =B, | C2 C | C2 D | G,2 B, | A,3 |]
+[V:B] C, | F,2 F, | A,2 F, | C,2 C, | F,2 A, | B, A, D, | G,2 C, | F,2 F, | C,2 C, | C, B,, A,, | G,, G, F, | E,2 E, | F,2 B,, | C,2 C, | F,,3 |]

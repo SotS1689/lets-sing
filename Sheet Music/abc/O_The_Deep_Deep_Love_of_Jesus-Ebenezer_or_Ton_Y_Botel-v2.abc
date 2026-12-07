@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (O_The_Deep_Deep_Love_of_Jesus-Ebenezer_or_Ton_Y_Botel-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:EBENEZER OR TON-Y-BOTEL
+C:Williams, T.
+M:4/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Fm
+[V:S] F2 (F3/4 G1/4- | G/ A3/4) G2 F2 G2 (G3/4 | A3/4 B3/4) (A3/2 G/) F2 c2 (B/- | B1/4 c3/4 d3/4) (c3/2 B/) A2 (B3/2 A/) G1/4- | G3/2- G1/4 F4 F2 (F1/4- | F/ G3/4 A3/4) G2 F2 G2 | (G3/4 A3/4 B3/4) (A3/2 G/) F2 c3/2- c1/4- | c1/4 (B3/4 c3/4 d3/4) (c3/2 B/) A2 (B3/2 | A/) G2 F4 c3/2- | c/ (A3/4 B3/4 c3/4) B2 B2 A- A1/4- | A3/4 (F3/4 G3/4 A3/4) G2 G2 F- | F (F3/4 G3/4 A3/4) B2 B2 A3/4- | A- A1/4 (B3/4 A3/4 B3/4) c4 F/- | F3/2 (F3/4 G3/4 A3/4) G2 F2 G1/4- | G3/2- G1/4 (G3/4 A3/4 B3/4) (A3/2 G/) F2 | c2 (B3/4 c3/4 d3/4) (c3/2 B/) A3/2- A1/4- | A1/4 (B3/2 A/) G2 F3- F3/4 |]
+w: 1.~O the _ _ _ deep, deep love of _ _ Je- _ sus, vast, un- _ _ _ meas- _ ured, bound- _ less, _ _ free! Rol- ling _ _ _ as a might- y _ _ o- _ cean in _ _ its _ _ full- _ ness ov- _ er me! Un- _ der- _ _ neath me, all _ _ ar- _ _ ound me, is _ the _ _ cur- rent of _ _ Thy _ _ love Lead- _ ing _ _ on- ward, lead- _ _ ing _ _ home- _ ward to Thy _ _ glor- _ ious _ _ rest _ a- bove! _
+w: 2.~O the _ _ _ deep, deep love of _ _ Je- _ sus, spread His _ _ _ praise _ from shore _ to _ _ shore! How He _ _ _ lov- eth, ev- er _ _ lov- _ eth, chang- _ _ eth _ _ ne- _ ver, nev- _ er- more! How _ He _ _ watch- es o'er _ _ His _ _ loved ones, died _ to _ _ call them all _ _ His _ _ own; How _ for _ _ them He in- _ _ ter- _ _ ce- _ deth, watch- eth _ _ o'er _ them _ _ from _ the throne! _
+w: 3.~O the _ _ _ deep, deep love of _ _ Je- _ sus, love of _ _ _ ev- _ ery love _ the _ _ best! 'Tis an _ _ _ o- cean full of _ _ bless- _ ing, 'tis _ _ a _ _ ha- _ ven giv- _ ing rest! O _ the _ _ deep, deep love _ _ of _ _ Je- sus, 'tis _ a _ _ heav'n of heav'ns _ _ to _ _ me; And _ it _ _ lifts me up _ _ to _ _ glo- _ ry, for it _ _ lifts _ me _ _ up _ to Thee! _
+[V:A] C2 C- | C- C1/4 =E2 F2 F2 E3/4- | =E3/2 F2 C2 C2 _E/- | E F3/4 G2 F2 F2 =E1/4- | =E3/2- E1/4 F4 C2 C1/4- | C2 =E2 F2 F2 | =E2- E1/4 F2 C2 C3/2- C1/4- | C1/4 E3/2 F3/4 G2 F2 F3/2- | F/ =E2 F4 _E3/2- | E/ E2- E1/4 E2 E2 C- C1/4- | C3/4 F3/4 G3/4 A3/4 F2 =E2 F- | F C2- C1/4 F2 E2 C3/4- | C- C1/4 F2- F1/4 =E4 A,/- | A,3/2 F3/4 G3/4 A3/4 =E2 F2 F1/4- | F3/2- F1/4 =E2- E1/4 F2 F2 | E2 E2- E1/4 E2 F3/2- F1/4- | F1/4 F2 =E2 F3- F3/4 |]
+[V:T] A,2 C- | C- C1/4 C2 A,2 D2 C3/4- | C3/2 C3/2 B,/ A,2 E2 B,/- | B, A,3/4 C2 C2 D3/2 C/ B,1/4- | B,3/2- B,1/4 A,4 A,2 C1/4- | C2 C2 A,2 D2 | C2- C1/4 C3/2 B,/ A,2 E3/2- E1/4- | E1/4 B,3/2 A,3/4 C2 C2 D3/2 | C/ B,2 A,4 A,3/2- | A,/ A,2- A,1/4 A,2 G,2 A,- A,1/4- | A,3/4 C2- C1/4 C2 C2 F,- | F, A,2- A,1/4 A,2 G,2 A,3/4- | A,- A,1/4 F,2- F,1/4 G,4 F,/- | F,3/2 C2- C1/4 C2 A,2 D1/4- | D3/2- D1/4 C2- C1/4 C3/2 B,/ A,2 | A,2 G,3/4 A,3/4 B,3/4 A,3/2 G,/ F,3/2- F,1/4- | F,1/4 D3/2 C/ B,2 A,3- A,3/4 |]
+[V:B] F,,2 A,,- | A,,- A,,1/4 C,2 D,2 B,,2 C,3/4- | C,3/2 F,2 F,2 A,2 G,/- | G, F,3/4 =E,2 F,2 B,,2 C,1/4- | C,3/2- C,1/4 F,4 F,,2 A,,1/4- | A,,2 C,2 D,2 B,,2 | C,2- C,1/4 F,2 F,2 A,3/2- A,1/4- | A,1/4 G,3/2 F,3/4 =E,2 F,2 B,,3/2- | B,,/ C,2 F,4 A,,3/2- | A,,/ C,2- C,1/4 E,2 E,2 F,- F,1/4- | F,3/4 A,,2- A,,1/4 C,2 C,2 F,- | F, E,2- E,1/4 D,2 E,2 F,3/4- | F,1/4 E, D,2- D,1/4 C,4 D,/- | D,3/2 A,,2- A,,1/4 C,2 D,2 B,,1/4- | B,,3/2- B,,1/4 C,2- C,1/4 F,2 F,2 | A,2 E,2- E,1/4 A,,2 D,3/2- D,1/4- | D,1/4 B,,2 C,2 F,3- F,3/4 |]

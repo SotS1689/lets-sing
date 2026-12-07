@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Jesus_Saves-Salvation-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:SALVATION (KIRKPATRICK)
+C:William J. Kirkpatrick
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] C3/4 C1/4 F3/2 C1/4 F1/4- | F/ G1/4 A2 c1/4- | c/ c1/4 c2 A1/4- | A/ F1/4 G2 C1/4- | C/ C1/4 F3/2 C1/4 F/- | F1/4 G1/4 A2 c/- | c1/4 c1/4 c2 G/- | G1/4 A1/4 F2 F/- | F1/4 F1/4 B3/2 B1/4 B3/4 | B1/4 B2 F3/4 | G1/4 A3/2 A1/4 c3/4 A1/4 | G2 c3/4 c1/4 | c3/2 A1/4 B3/4 c1/4 d1/4- | d3/2- d1/4 c3/4 c1/4 c1/4- | c3/2- c1/4 G3/4 A1/4 F1/4 |]
+w: 1.~We have heard the joy- _ ful sound: Je- _ sus saves! Je- _ sus saves! Spread _ the ti- dings all _ a- round: Je- _ sus saves! Je- _ sus saves! Bear _ the news to ev- ery land, Climb the moun- tains, cross the waves; On- ward! ’tis our Lord’s com- mand; _ _ Je- sus saves! _ _ Je- sus saves!
+w: 2.~Waft it on the rol- _ ling tide: Je- _ sus saves! Je- _ sus saves! Tell _ to sin- ners far _ and wide: Je- _ sus saves! Je- _ sus saves! Sing, _ you i- slands of the sea; E- cho back, you o- cean caves; Earth shall keep her ju- bi- lee: _ _ Je- sus saves! _ _ Je- sus saves!
+w: 3.~Sing a- bove the bat- _ tle strife: Je- _ sus saves! Je- _ sus saves! By _ His death and end- _ less life Je- _ sus saves! Je- _ sus saves! Shout _ it bright- ly through the gloom, When the heart for mer- cy craves; Sing in tri- umph o’er the tomb: _ _ Je- sus saves! _ _ Je- sus saves!
+w: 4.~Give the winds a might- _ y voice: Je- _ sus saves! Je- _ sus saves! Let _ the na- tions now _ re- joice: Je- _ sus saves! Je- _ sus saves! Shout _ sal- va- tion full and free; High- est hills and deep- est caves; This our song of vic- to- ry: _ _ Je- sus saves! _ _ Je- sus saves!
+[V:A] A,3/4 A,1/4 A,3/2 A,1/4 A,1/4- | A,/ B,1/4 C2 C1/4- | C/ C1/4 C2 C1/4- | C/ C1/4 E2 B,1/4- | B,/ B,1/4 A,3/2 A,1/4 A,/- | A,1/4 B,1/4 C2 C/- | C1/4 F1/4 E2 E/- | E1/4 E1/4 F2 D/- | D1/4 D1/4 D3/2 D1/4 D3/4 | D1/4 D2 C3/4 | C1/4 F3/2 F1/4 F3/4 F1/4 | E2 E3/4 E1/4 | F3/2 F1/4 F3/4 F1/4 F1/4- | F3/2- F1/4 F3/4 F1/4 E1/4- | E3/2- E1/4 E3/4 E1/4 F1/4 |]
+[V:T] F,3/4 F,1/4 C,3/2 F,1/4 F,1/4- | F,/ F,1/4 F,2 A,1/4- | A,/ A,1/4 A,2 F,1/4- | F,/ A,1/4 C2 E,1/4- | E,/ E,1/4 F,3/2 F,1/4 F,/- | F,1/4 F,1/4 F,2 A,/- | A,1/4 A,1/4 G,2 B,/- | B,1/4 C1/4 A,2 F,/- | F,1/4 F,1/4 F,3/2 F,1/4 F,3/4 | F,1/4 F,2 A,3/4 | B,1/4 C3/2 C1/4 A,3/4 C1/4 | C2 G,3/4 G,1/4 | A,3/2 C1/4 B,3/4 A,1/4 B,1/4- | B,3/2- B,1/4 A,3/4 A,1/4 G,1/4- | G,3/2- G,1/4 B,3/4 C1/4 A,1/4 |]
+[V:B] F,,3/4 F,,1/4 F,,3/2 F,,1/4 F,,1/4- | F,,/ F,,1/4 F,,2 F,1/4- | F,/ F,1/4 F,2 F,1/4- | F,/ F,1/4 C,2 C,1/4- | C,/ C,1/4 F,,3/2 F,,1/4 F,,/- | F,,1/4 F,,1/4 F,,2 F,/- | F,1/4 F,1/4 C,2 C,/- | C,1/4 C,1/4 F,,2 B,,/- | B,,1/4 B,,1/4 B,,3/2 B,,1/4 B,,3/4 | B,,1/4 B,,2 F,3/4 | F,1/4 F,3/2 F,1/4 F,3/4 F,1/4 | C,2 C,3/4 C,1/4 | F,3/2 _E,1/4 D,3/4 C,1/4 B,,1/4- | B,,3/2- B,,1/4 F,3/4 F,1/4 C,1/4- | C,3/2- C,1/4 C,3/4 C,1/4 F,,1/4 |]

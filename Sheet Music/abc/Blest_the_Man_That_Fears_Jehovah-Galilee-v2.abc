@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Blest_the_Man_That_Fears_Jehovah-Galilee-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:GALILEE
+C:William H. Jude, 1887
+M:3/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] c E | B2 B2 B E | A2 A2 A A | A3 F A B | c4 c F | B2 B2 B E | A2 A2 c c | d2 F2 c B | A4- A2 |]
+w: 1.~Blest the man that fears Je- ho- vah, Walk- ing ev- er in His ways, By thy toil thou shalt be pro- spered And be hap- py all thy days. _
+w: 2.~In thy wife thou shalt have glad- ness, She shall fill thy home with good, Hap- py in her lov- ing ser- vice And the joys of mo- ther- hood. _
+w: 3.~Joy- ful child- ren, sons and daugh- ters, Shall a- bout thy ta- ble meet, Ol- ive plants, in strength and beau- ty, Full of hope and pro- mise sweet. _
+w: 4.~Lo, on him that fears Je- ho- vah Shall this bless- ed- ness at- tend, For Je- ho- vah out of Zi- on Shall to thee His bless- ing send. _
+w: 5.~Thou shalt see God's king- dom pros- per All thy days, till life shall cease, Thou shalt see thy child- ren's child- ren; On Thy peo- ple, Lord, be peace. _
+[V:A] C C | D2 D2 D D | C2 C2 E =E | F3 F F F | =E4 _E F | =D2 D2 _D D | C2 C2 E E | D2 D2 D D | C4- C2 |]
+[V:T] A, A, | G,2 G,2 G, B, | A,2 A,2 A, A, | A,3 A, F, F, | G,4 =A, C | B,2 B,2 G, B, | A,2 A,2 A, A, | A,2 A,2 G, G, | A,4- A,2 |]
+[V:B] A,, A,, | E,2 E,2 E, E, | A,,2 A,,2 C, C, | D,3 D, D, D, | C,4 F, F, | B,,2 B,,2 E, E, | A,,2 A,,2 _G, G, | F,2 F,2 E, E, | A,,4- A,,2 |]

@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Silent_Night-Stille_Nacht-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:STILLE NACHT
+C:Gruber, F.
+M:6/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] (F3/2 G/) F D3 | (F3/2 G/) F D3 | c2 c A3 | B2 B F3 | G2 G (B3/2 A/) G | F3/2 G/ F D3 | G2 G B3/2 A/ G | F3/2 G/ F D3 | c2 c e3/2 c/ A | (B3 d3) | (B F) D F3/2 E/ C | B,4- B,2 |]
+w: 1.~Si- _ lent night, ho- _ ly night, All is calm, all is bright Round yon vir- _ gin mo- ther and Child. Ho- ly In- fant, so ten- der and mild, Sleep in hea- ven- ly peace, _ Sleep _ in hea- ven- ly peace. _
+w: 2.~Si- _ lent night, ho- _ ly night, Shep- herds quake at the sight; Glo- ries stream _ from hea- ven a- far, Heaven- ly hosts _ sing Al- le- lu- ia! Christ the Sa- vior is born, _ Christ _ the Sa- vior is born! _
+w: 3.~Si- _ lent night, ho- _ ly night, Son of God, love's pure light; Ra- diant beams _ from Thy ho- ly face With the dawn of re- deem- _ ing grace, Je- sus, Lord, at Thy birth, _ Je- _ sus, Lord, at Thy birth. _
+w: 4.~Si- _ lent night, ho- _ ly night Won- drous star, lend thy light; With the an- _ gels let _ us sing, Al- le- lu- _ ia to _ our King; Christ the Sa- vior is born, _ Christ _ the Sa- vior is born! _
+[V:A] D3/2 E/ D B,3 | D3/2 E/ D B,3 | E2 E E3 | D2 D D3 | E2 E G3/2 F/ E | D3/2 E/ D B,3 | B,2 E G3/2 F/ E | D3/2 E/ D B,3 | E2 E C3/2 E/ E | D3 F3 | D2 B, A,3/2 A,/ A, | B,4- B,2 |]
+[V:T] B,,2 B,, B,,3 | B,,2 B,, B,,3 | F,2 F, F,3 | B,,2 B,, B,,3 | E,2 E, E,3/2 E,/ E, | B,,2 B,, B,,3 | E,2 E, E,3/2 E,/ E, | B,,2 B,, B,,3 | F,2 F, F,3/2 F,/ F, | B,,4- B,,2 | B,,2 B,, z3 | B,,4- B,,2 |]
+[V:B] B,,2 B,, B,,3 | B,,2 B,, B,,3 | F,2 F, F,3 | B,,2 B,, B,,3 | E,2 E, E,3/2 E,/ E, | B,,2 B,, B,,3 | E,2 E, E,3/2 E,/ E, | B,,2 B,, B,,3 | F,2 F, F,3/2 F,/ F, | B,,4- B,,2 | B,,2 B,, F,,3/2 F,,/ F,, | B,,4- B,,2 |]

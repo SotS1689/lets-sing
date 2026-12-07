@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (As_With_Gladness_Men_of_Old-Dix_or_Treuer_Heiland_Wir_Sind_Heir-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:DIX OR TREUER HEILAND, WIR SIND HEIR
+C:Kocher & Monk
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G (F/ G/) | A G c c | B2 E F | G E D D | D2 G (F/ G/) | A G c c | B2 E F | G E D D | D2 B A | G B d3/2 c/ | B2 E F | G c B A | G4 |]
+w: 1.~As with _ glad- ness, men of old Did the guid- ing star be- hold As with _ joy they hailed its light Lead- ing on- ward, beam- ing bright So, most glor- ious Lord, may we Ev- er- more be led to Thee.
+w: 2.~As with _ joy- ful steps they sped To that low- ly man- ger bed There to _ bend the knee be- fore Him whom Heav'n and earth a- dore; So may we with will- ing feet Ev- er seek Thy mer- cy seat.
+w: 3.~As they _ off- ered gifts most rare At that man- ger rude and bare; So may _ we with ho- ly joy, Pure and free from sin's al- loy, All our cost- liest treas- ures bring, Christ, to Thee, our heav'n- ly King.
+w: 4.~Ho- ly _ Je- sus, ev- 'ry day Keep us in the nar- row way; And, when _ earth- ly things are past, Bring our ran- somed souls at last Where they need no star to guide, Where no clouds Thy glo- ry hide.
+w: 5.~In the _ heav'n- ly coun- try bright, Need they no cre- a- ted light; Thou its _ Light, its Joy, its Crown, Thou its Sun which goes not down; There for- ev- er may we sing Al- le- lu- ias to our King!
+[V:A] D D | D D E D | D2 C D | D C B, A, | B,2 D D | D D E D | D2 C D | D C B, A, | B,2 D3/2 C/ | B, E D D | D2 C D | D C D3/2 C/ | B,4 |]
+[V:T] B, C/ B,/ | A, B, G, A, | G,2 G, A, | G, G, G, F, | G,2 B, C/ B,/ | A, B, G, A, | G,2 G, A, | G, G, G, F, | G,2 G, F, | G, G, A, F, | G,2 G, A, | G, G, G, F, | G,4 |]
+[V:B] G, A,/ G,/ | F, G, E, F, | G,2 C, C, | B,, C, D, D, | G,,2 G, A,/ G,/ | F, G, E, F, | G,2 C, C, | B,, C, D, D, | G,,2 G, D, | E, E, F, D, | G,2 C, C, | B,, E, D, D, | G,,4 |]

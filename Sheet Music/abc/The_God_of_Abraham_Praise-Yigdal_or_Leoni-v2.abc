@@ -1,0 +1,29 @@
+% Source: transcribed from the app's own MIDI (The_God_of_Abraham_Praise-Yigdal_or_Leoni-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:YIGDAL OR LEONI
+C:Hebrew &Lyon
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Fm
+[V:S] C | F G A B | c3 A | B c d e | c3 G | A B c d | e G A d | c2 B2 | A3 A | c c c c | B3 (A/ G/) | (F/ G/) (A/ B/) c F | =E3 C | F G A B | c (B/ c/) d (c/ B/) | A2 G2 | F4 |]
+w: 1.~The God of Ab- r'ham praise, Who reigns en- throned a- bove; An- cient of e- ver- last- ing days, and God of Love; Je- ho- vah, great I AM! by _ earth _ and _ Heav'n con- fessed; I bow and bless the sa- cred _ Name for- _ ev- er blessed.
+w: 2.~The God of Ab- r'ham praise, at Whose su- preme com- mand From earth I rise and seek the joys at His right hand; I all on earth for- sake, its _ wis- _ dom, _ fame, and pow'r; And Him my on- ly Por- tion _ make, my _ Shield and Tow'r.
+w: 3.~The God of Ab- r'ham praise, Whose all suf- fic- ient grace Shall guide me all my hap- py days, in all my ways. He calls a worm His friend, He _ calls _ Him- _ self my God! And He shall save me to the _ end, thro' _ Je- sus' blood.
+w: 4.~He by Him- self has sworn; I on His oath de- pend, I shall, on ea- gle wings up- borne, to Heav'n a- scend. I shall be- hold His face; I _ shall _ His _ pow'r a- dore, And sing the won- ders of His _ grace for- _ ev- er- more.
+w: 5.~Tho' na- ture's strength de- cay, and earth and hell with- stand, To Ca- naan's bounds I urge my way, at His com- mand. The wa- t'ry deep I pass, with _ Je- _ sus _ in my view; And thro' the how- ling wil- der- _ ness my _ way pur- sue.
+w: 6.~The good- ly land I see, with peace and plen- ty bless'd; A land of sac- red lib- er- ty, and end- less rest. There milk and hon- ey flow, and _ oil _ and _ wine a- bound, And trees of life for- ev- er _ grow with _ mer- cy crowned.
+w: 7.~There dwells the Lord our King, the Lord our right- eous- ness, Tri- um- phant o'er the world and sin, the Prince of peace; On Si- on's sac- red height His _ king- _ dom _ still main- tains, And glor- ious with His saints in _ light for- _ ev- er reigns.
+w: 8.~He keeps His own se- cure, He guards them by His side, Ar- rays in gar- ments, white and pure, His spot- less bride: With streams of sac- red bliss, with _ groves _ of _ liv- ing joys With all the fruits of Par- a- _ dise, He _ still sup- plies.
+w: 9.~Be- fore the great Three\-- One they all e- xul- ting stand; And tell the won- ders He hath done, through all their land: The list'- ning spheres at- tend, and _ swell _ the _ gro- wing fame; And sing, in songs which ne- ver _ end, the _ won- drous Name.
+w: 10.~The God Who reigns on high the great arch- an- gels sing, And "Ho- ly, ho- ly, ho- ly!" cry, "Al- might- y King! Who was, and is, the same, and _ ev- _ er- _ more shall be: Je- ho- vah Fa- ther great I _ AM, we _ wor- ship Thee!"
+w: 11.~Be- fore the Sa- vior's face the ran- somed na- tions bow; O'er- whelmed at His al- might- y grace, for- ev- er new: He shows His prints of love they _ kin- _ dle _ to a flame! And sound thro' all the worlds a- _ bove the _ slaugh- tered Lamb.
+w: 12.~The whole tri- um- phant host give thanks to God on high; "Hail, Fa- ther, Son, and Ho- ly Ghost," they ev- er cry. Hail, A- bra- ham's God, and mine! _ (I _ join _ the heav'nly lays,) All might and ma- jes- ty are _ Thine, and _ end- less praise.
+[V:A] A, | C C C F | =E3 _E | F F F E | E3 C | C E E F | E D C F | E2 E D | C3 E | E G F E | E3 C | C F E D | C3 C | C C C E | E F F G | F2 =E2 | F4 |]
+[V:T] F, | A, G, F, F, | G,3 A, | F,/ G,/ =A, B, G, | A,3 =E, | F, G, A, A, | A, B, A, A, | A,2 G,2 | A,3 C | A, B, A, A, | G,3 B, | A, F,/ G,/ A, G, | G,3 =E, | F, =E, F, G, | A, F,/ =A,/ B, D | C2 C B, | A,4 |]
+[V:B] F,, | F, =E, F, D, | C,3 C, | D, C, B,, E, | A,,3 C, | F, E, A, F, | C, E, F, D, | E,2 E,2 | A,,3 A,, | A, =E, F, C, | E,3 =E, | F, D, A,, B,, | C,3 C,/ B,,/ | A,, C, F, E, | A,, D,/ C,/ B,, B,, | C,2 C,2 | F,,4 |]

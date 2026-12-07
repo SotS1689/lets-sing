@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (When_The_Roll_Is_Called_Up_Yonder-When_The_Roll_Is_Called_Up_Yonder-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:WHEN THE ROLL IS CALLED UP YONDER
+C:Black &Gabriel
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] A3/4 B1/4 | c3/4 c1/4 c3/4 c1/4 c3/4 B1/4 A3/4 A1/4 | B3/4 A1/4 A3/4 F1/4 E A3/4 B1/4 | c3/4 c1/4 c3/4 c1/4 c3/4 c1/4 B3/4 A1/4 | B3 A3/4 B1/4 | c3/4 c1/4 c3/4 c1/4 c3/4 B1/4 A3/4 A1/4 | B3/4 A1/4 A3/4 F1/4 E A3/4 B1/4 | c3/4 c1/4 c3/4 A1/4 B3/4 B1/4 B3/4 G1/4 | A3 c3/4 d1/4 | e2- e3/4 d1/4 c3/4 d1/4 | e2 c c3/4 c1/4 | d2- d3/4 c1/4 B3/4 c1/4 | d2 B c3/4 d1/4 | e2- e3/4 c1/4 B3/4 A1/4 | A2 d d3/4 B1/4 | c3/4 c1/4 c3/4 A1/4 B3/4 B/ B3/4 | G1/4 A3- A3/4 |]
+w: 1.~When the trum- pet of the Lord shall sound, and time shall be no more, And the morn- ing breaks, e- ter- nal, bright and fair; When the saved of earth shall ga- ther ov- er on the o- ther shore, And the roll is called up yon- der, I'll be there. When the roll _ is called up yon- der, When the roll _ is called up yon- der, When the roll _ is called up yon- der, When the roll is called up yon- der, I'll be there. _
+w: 2.~On that bright and cloud- less morn- ing when the dead in Christ shall rise, And the glo- ry of His res- ur- rec- tion share; When His cho- sen ones shall ga- ther to their home be- yond the skies, And the roll is called up yon- der, I'll be there. When the roll _ is called up yon- der, When the roll _ is called up yon- der, When the roll _ is called up yon- der, When the roll is called up yon- der, I'll be there. _
+w: 3.~Let us la- bor for the Mas- ter from the dawn till set- ting sun, Let us talk of all His won- drous love and care; Then when all of life is o- ver, and our work on earth is done, And the roll is called up yon- der, I'll be there. When the roll _ is called up yon- der, When the roll _ is called up yon- der, When the roll _ is called up yon- der, When the roll is called up yon- der, I'll be there. _
+[V:A] C3/4 D1/4 | E3/4 E1/4 E3/4 E1/4 E3/4 E1/4 E3/4 E1/4 | D3/4 D1/4 D3/4 D1/4 C C3/4 D1/4 | E3/4 E1/4 E3/4 E1/4 E3/4 E1/4 E3/4 =D1/4 | E3 C3/4 D1/4 | E3/4 E1/4 E3/4 E1/4 E3/4 E1/4 E3/4 E1/4 | D3/4 D1/4 D3/4 D1/4 C C3/4 D1/4 | E3/4 E1/4 E3/4 C1/4 D3/4 D1/4 D3/4 D1/4 | C3 A3/4 B1/4 | c2- c3/4 B1/4 A3/4 B1/4 | c2 A A3/4 A1/4 | B2- B3/4 A1/4 G3/4 A1/4 | B2 G A3/4 B1/4 | c2- c3/4 A1/4 E3/4 E1/4 | F2 F F3/4 F1/4 | E3/4 E1/4 E3/4 C1/4 D3/4 D/ D3/4 | D1/4 C3- C3/4 |]
+[V:T] A,3/4 A,1/4 | A,3/4 A,1/4 A,3/4 A,1/4 A,3/4 G,1/4 A,3/4 A,1/4 | F,3/4 F,1/4 F,3/4 A,1/4 A, A,3/4 A,1/4 | A,3/4 A,1/4 A,3/4 A,1/4 A,3/4 A,1/4 B,3/4 B,1/4 | G,3 A,3/4 A,1/4 | A,3/4 A,1/4 A,3/4 A,1/4 A,3/4 G,1/4 A,3/4 A,1/4 | F,3/4 F,1/4 F,3/4 A,1/4 A, A,3/4 A,1/4 | A,3/4 A,1/4 A,3/4 A,1/4 G,3/4 G,1/4 G,3/4 B,1/4 | A,3 z | z E3/4 E1/4 E3/4 E1/4 E3/4 E1/4 | E3/4 E1/4 E3/4 E1/4 E z | z E3/4 E1/4 E3/4 E1/4 E3/4 E1/4 | E3/4 E1/4 E3/4 E1/4 E z | z E3/4 E1/4 E3/4 E1/4 D3/4 C1/4 | D2 A, A,3/4 A,1/4 | A,3/4 A,1/4 A,3/4 A,1/4 G,3/4 G,/ G,3/4 | B,1/4 A,3- A,3/4 |]
+[V:B] A,,3/4 A,,1/4 | A,,3/4 A,,1/4 A,,3/4 A,,1/4 A,,3/4 B,,1/4 C,3/4 C,1/4 | D,3/4 D,1/4 D,3/4 D,1/4 A,, A,,3/4 A,,1/4 | A,,3/4 A,,1/4 A,,3/4 A,,1/4 A,3/4 A,1/4 G,3/4 F,1/4 | E,3 A,,3/4 A,,1/4 | A,,3/4 A,,1/4 A,,3/4 A,,1/4 A,,3/4 B,,1/4 C,3/4 C,1/4 | D,3/4 D,1/4 D,3/4 D,1/4 A,, A,,3/4 A,,1/4 | E,3/4 E,1/4 E,3/4 E,1/4 E,3/4 E,1/4 E,3/4 E,1/4 | A,,3 z | z A,3/4 A,1/4 A,3/4 A,1/4 A,3/4 A,1/4 | A,3/4 A,1/4 A,3/4 A,1/4 A, z | z E,3/4 E,1/4 E,3/4 E,1/4 E,3/4 E,1/4 | E,3/4 E,1/4 E,3/4 E,1/4 E, z | z A,3/4 A,1/4 A,3/4 A,1/4 A,3/4 A,1/4 | D,2 D, D,3/4 D,1/4 | E,3/4 E,1/4 E,3/4 E,1/4 E,3/4 E,/ E,3/4 | E,1/4 A,,3- A,,3/4 |]

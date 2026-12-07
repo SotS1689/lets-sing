@@ -1,0 +1,22 @@
+% Source: transcribed from the app's own MIDI (Come_Thou_Fount_Of_Every_Blessing-Nettleton-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:NETTLETON
+C:Nettleton, A.
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] F/ E/ | D D F/ A/ | E E F/ A/ | B A F/ E/ | D2 F/ E/ | D D F/ A/ | E E F/ A/ | B A F/ E/ | D2 A/ (B1/4 c1/4) | d c B/ A/ | (B/ A/) F A/ (B1/4 c1/4) | d c B/ A/ | d2 F/ E/ | D D F/ A/ | E E F/ A/ | B A F/ E/ | D3 |]
+w: 1.~Come, Thou Fount of ev- ery bless- ing, Tune my heart to sing Thy grace; Streams of mer- cy, ne- ver ceas- ing, Call for songs of loud- est praise. Teach me _ some me- lo- dious son- _ net, Sung by _ fla- ming tongues a- bove. Praise the mount! I'm fixed u- pon it, Mount of Thy re- deem- ing love.
+w: 2.~Sorr'w- ing I shall be in spi- rit, Till re- leased from flesh and sin, Yet from what I do in- her- it, Here Thy prais- es I'll be- gin; Here I _ raise my Eb- en- e- _ zer; Here by _ Thy great help I've come; And I hope, by Thy good plea- sure, Safe- ly to ar- rive at home.
+w: 3.~Je- sus sought me when a stran- ger, Wand'r- ing from the fold of God; He, to res- cue me from dan- ger, In- ter- posed His pre- cious blood; How His _ kind- ness yet pur- sues _ me Mor- tal _ tongue can ne- ver tell, Clothed in flesh, till death shall loose me I can- not pro- claim it well.
+w: 4.~O to grace how great a debt- or Dail- y I'm con- strained to be! Let Thy good- ness, like a fet- ter, Bind my wand'r- ing heart to Thee. Prone to _ wan- der, Lord, I feel _ it, Prone to _ leave the God I love; Here's my heart, O take and seal it, Seal it for Thy courts a- bove.
+w: 5.~O that day when freed from sin- ning, I shall see Thy love- ly face; Cloth- èd then in blood washed lin- en How I'll sing Thy sover- eign grace; Come, my _ Lord, no long- er tar- _ ry, Take my _ ran- somed soul a- way; Send thine an- gels now to car- ry Me to realms of end- less day.
+[V:A] D/ C/ | D D D/ D/ | C C D/ D/ | D D D/ C/ | D2 D/ C/ | D D D/ D/ | C C D/ D/ | D D D/ C/ | D2 D/ G/ | F A G/ F/ | D D D/ G/ | F A G/ F/ | F2 D/ C/ | D D D/ D/ | C C D/ D/ | D D D/ C/ | D3 |]
+[V:T] A,/ G,/ | F, F, A,/ A,/ | A, A, A,/ A,/ | G, F, A,/ G,/ | F,2 A,/ G,/ | F, F, A,/ A,/ | A, A, A,/ A,/ | G, F, A,/ G,/ | F,2 A,/ G,/ | A, A, D/ D/ | G,/ F,/ A, A,/ G,/ | A, A, D/ D/ | A,2 A,/ G,/ | F, F, A,/ A,/ | A, A, A,/ A,/ | G, F, A,/ G,/ | F,3 |]
+[V:B] D,/ A,,/ | D, D, D,/ F,,/ | A,, A,, D,/ F,/ | G, D, A,,/ A,,/ | D,2 D,/ A,,/ | D, D, D,/ F,,/ | A,, A,, D,/ F,/ | G, D, A,,/ A,,/ | D,2 F,/ E,/ | D, F, G,/ D,/ | D, D, F,/ E,/ | D, F, G,/ D,/ | D,2 D,/ A,,/ | D, D, D,/ F,,/ | A,, A,, D,/ F,/ | G, D, A,,/ A,,/ | D,3 |]

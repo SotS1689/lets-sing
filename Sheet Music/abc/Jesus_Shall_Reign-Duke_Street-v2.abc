@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (Jesus_Shall_Reign-Duke_Street-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:DUKE STREET
+C:Hatton, J.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D2 F G | A2 (B c) | d2 (c B) | A4 | A2 A A | B2 A2 | G2 F2 | E4 | F2 F E | (D F) (A d) | (B A) (G F) | E4 | A2 B c | d3 G | F2 E2 | D4 |]
+w: 1.~Je- sus shall reign wher- _ e'er the _ sun Does his suc- ces- sive jour- neys run; His king- dom stretch _ from _ shore _ to _ shore Till moons shall wax and wane no more.
+w: 2.~For Him shall end- less _ prayer be _ made, And prais- es throng to crown His head; His Name, like sweet _ per- _ fume _ shall _ rise With ev- ery morn- ing sac- ri- fice.
+w: 3.~Peo- ple and realms of _ ev- ery _ tongue Dwell on His love with sweet- est song; And in- fant voic- _ es _ shall _ pro- _ claim Their ear- ly bless- ings on His Name.
+w: 4.~Bless- ings a- bound wher- _ e'er He _ reigns; The pri- soner leaps to lose his chains, The wear- y find _ e- _ ter- _ nal _ rest, And all the sons of want are blest.
+w: 5.~Where He dis- plays His _ hea- ling _ power Death and the curse are known no more; In Him the tribes _ of _ A- _ dam _ boast More bless- ings than their fa- ther lost.
+w: 6.~Let ev- ery cre- ature _ rise and _ bring Pe- cu- liar ho- nors to our King, An- gels de- scend _ with _ songs _ a- _ gain, And earth re- peat the loud A- men.
+[V:A] D2 D C | D2 D E | F2 E B | C4 | D2 D D | D2 D A, | B, C D2 | C4 | D2 D A, | A, D D2 | D2 C D | C4 | D2 D E | F3/2 E/ D E | D2 C2 | A,4 |]
+[V:T] F,2 A, A, | A,2 G,2 | F, A, A, ^G, | A,4 | F,2 F, A, | G,2 A, z | G,2 A,2 | A,4 | A,2 A, G, | F, A, A,2 | B, D A,2 | A,4 | A,2 G, G, | F,3/2 G,/ A, B, | A,2 A, G, | F,4 |]
+[V:B] D,2 D, E, | F,2 G, E, | D,2 E,2 | A,,4 | D,2 D, F, | G,2 F,2 | E,2 D,2 | A,,4 | D,2 D, C, | D,2 F,2 | G, F, E, D, | A,,4 | F,2 G, E, | D,3/2 E,/ F, G, | A,2 A,,2 | D,4 |]

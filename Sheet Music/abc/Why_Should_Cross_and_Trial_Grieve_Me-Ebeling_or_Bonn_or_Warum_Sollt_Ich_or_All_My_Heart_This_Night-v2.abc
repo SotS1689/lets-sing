@@ -1,0 +1,28 @@
+% Source: transcribed from the app's own MIDI (Why_Should_Cross_and_Trial_Grieve_Me-Ebeling_or_Bonn_or_Warum_Sollt_Ich_or_All_My_Heart_This_Night-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:EBELING OR BONN OR WARUM SOLLT ICH OR ALL MY HEART THIS NIGHT
+C:Ebeling &Brauer
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] F2 G2 | A3 G | A c d2 | c4 | c d B2 | B c A2 | A c B A | G2 F2 | c2 B2 | A3 G | F E D2 | C2 c d | B2 B c | A2 A G | B A G2 | F4 |]
+w: 1.~Why should cross and tri- al grieve me? Christ is near With His cheer; Ne- ver will He leave me. Who can rob me of the hea- ven That God's Son, For my own, To my faith hath gi- ven?
+w: 2.~Nought not e'en the life I'm li- ving, Is mine own, God a- lone All to me is gi- ving. Must I then His own re- store Him? Though be- reft Of my flesh Still shall I a- dore Him.
+w: 3.~Though a hea- vy cross I'm bear- ing And my heart feels the smart, Shall I be des- pai- ring? God, my help- er, who doth send it, Well doth know all my woe And how best to end it.
+w: 4.~God oft gives me days of glad- ness, Shall I grieve If He give Sea- sons too of sad- ness? God is good, and tem- pers e- ver All my ill, And He will Whol- ly leave me ne- ver.
+w: 5.~Though u- ni- ted world and de- vil, All their pow'r Can no more Do but mock and quib- ble. Let them now em- ploy their jee- ring, Christ will here Then ap- pear Strike their hearts with fea- ring.
+w: 6.~Ho- peful, cheer- ful, and un- daun- ted Ev- ery- where they ap- pear Who in Christ are plant- ed. Death it- self can- not ap- pall them, They re- joice when the voice Of their Lord doth call them.
+w: 7.~Death can- not de- stroy for- ev- er; From our fears, cares and tears It will us de- li- ver. It will close life's mourn- ful stor- y, Make a way that we may En- ter heaven- ly glo- ry.
+w: 8.~There I'll reap en- du- ring plea- sure, Af- ter woe Here be- low Suf- fered in large mea- sure. Last- ing good we find here ne- ver, All that earth Deems as worth Va- ni- shes for ev- er.
+w: 9.~What is all this life pos- ses- ses? But a hand full of sand That the heart dis- tres- ses. No- ble gifts that pall me ne- ver Christ, our Lord, will ac- cord To His saints for- ev- er.
+w: 10.~Lord, my Shep- herd, take me to Thee. Thou art mine; I was Thine Ev- en ere I knew Thee. I am Thine, for Thou hast bought me; Lost I stood, but Thy blood Free sal- va- tion bought me.
+w: 11.~Thou art mine; I love and own Thee. Light of joy, ne'er shall I From my heart deth- rone Thee. Sa- vior, let me soon be- hold Thee Face to face, may Thy grace Ev- er- more en- fold me!
+[V:A] C2 C2 | F3 E | F E G2 | E4 | F F D2 | F G F2 | F F F F | F E F2 | F2 F2 | F3 E | D C C =B, | C2 F F | G2 F G | F2 F E | D F F E | F4 |]
+[V:T] A,2 G,2 | C3 C | C C C =B, | C4 | A, A, G,2 | D C C2 | C C D C | C2 A,2 | A,2 D2 | C3 C | A, G, A, G, | E,2 C B, | D2 D C | C2 C C | B, C C2 | A,4 |]
+[V:B] F,2 E,2 | F,3 C, | F, A, G,2 | C,4 | F, D, G,2 | D, E, F,2 | F, A,, B,, F, | C,2 F,,2 | F,2 B,,2 | F,,3 C, | D, E, F, G, | C,2 A,, B,, | G,,2 D, E, | F,2 F, C, | G,, A,, C,2 | F,,4 |]

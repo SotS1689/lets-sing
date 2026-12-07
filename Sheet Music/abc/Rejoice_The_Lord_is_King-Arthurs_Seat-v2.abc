@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Rejoice_The_Lord_is_King-Arthurs_Seat-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ARTHUR'S SEAT
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] F | B3/2 B/ A G | F3 (G/ A/) | B c d (c/ B/) | c3 F | d3/2 c/ B A | (G A B) d | c3/2 c/ d c | F3 F | G3/2 G/ G G | A3/2 A/ A A | B2 =B2 | (c d e) c | B2 A2 | B4 |]
+w: 1.~Re- joice, the Lord is king! Your _ Lord and king a- _ dore; Mor- tals give thanks and sing, _ _ And tri- umph ev- er- more; Lift up your heart, lift up your voice; Re- joice, a- gain _ _ I say, re- joice!
+w: 2.~Je- sus, the Sa- vior, reigns, The _ God of truth and _ love; When He had purged our stains _ _ He took His seat a- bove; Lift up your heart, lift up your voice; Re- joice, a- gain _ _ I say, re- joice!
+w: 3.~His king- dom can- not fail, He _ rules o'er earth and _ Heav'n, The keys of death and hell _ _ Are to our Je- sus giv'n; Lift up your heart, lift up your voice; Re- joice, a- gain _ _ I say, re- joice!
+w: 4.~He sits at God's right hand Till _ all His foes sub- _ mit, And bow to His com- mand, _ _ And fall be- neath His feet: Lift up your heart, lift up your voice; Re- joice, a- gain _ _ I say, re- joice!
+w: 5.~Re- joice in glor- ious hope! Je- _ sus the Judge shall _ come, And take His ser- vants up _ _ To their e- ter- nal home. We soon shall hear th'ar- chang- el's voice; The trump of God _ _ shall sound, re- joice!
+[V:A] F | B3/2 B/ A G | F3 E | F F F F | F3 F | F3/2 F/ F F | E2 F F | F3/2 F/ =E E | F3 C | D3/2 D/ D D | E3/2 E/ E E | D2 G2 | G3 E | D2 C2 | D4 |]
+[V:T] F, | B,3/2 B,/ A, G, | F,3 B, | B, A, B, B, | A,3 A, | B,3/2 A,/ B, B, | B, C B, B, | A,3/2 A,/ B, B, | A,3 A, | B,3/2 B,/ B, B, | C3/2 C/ C C | B,2 D2 | C =B, C G, | F,2 F,2 | F,4 |]
+[V:B] F, | B,3/2 B,/ A, G, | F,3 E, | D, F, B, D, | F,3 F, | B,,3/2 C,/ D, D, | E,2 D, B,, | C,3/2 C,/ C, C, | F,3 F, | F,3/2 F,/ F, F, | F,3/2 F,/ F, _G, | G,2 F,2 | E, D, C, E, | F,2 F,,2 | B,,4 |]

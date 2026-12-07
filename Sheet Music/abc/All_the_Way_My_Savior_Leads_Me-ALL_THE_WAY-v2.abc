@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (All_the_Way_My_Savior_Leads_Me-ALL_THE_WAY-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ALL THE WAY
+C:Robert Lowry
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B3/4 B1/4 | B3/2 B/ A/ G/ | D G G/ B/ | A3/2 F/ G/ A/ | B2 B3/4 B1/4 | c3/2 B/ A/ G/ | B A A/ A/ | A3/2 E/ F/ G/ | F2 E/ D/ | G3/2 A/ G/ E/ | D G G/ A/ | B3/2 G/ c/ B/ | A2 B/ c/ | d3/2 B/ A/ G/ | A G F/ E/ | D/ G/ B A | B2 B/ c/ | d3/2 B/ A/ G/ | A G F/ E/ | D/ G/ B A | G3 |]
+w: 1.~All the way my Sa- vior leads me; What have I to ask be- side? Can I doubt His ten- der mer- cy, Who through life has been my guide? Heav'n- ly peace, di- vi- nest com- fort, Here by faith in Him to dwell! For I know, what- e'er be- fall me, Je- sus do- eth all things well; For I know, what- e'er be- fall me, Je- sus do- eth all things well.
+w: 2.~All the way my Sa- vior leads me, Cheers each win- ding path I tread; Gives me grace for ev- ery tri- al, Feeds me with the liv- ing bread. Though my wear- y steps may fal- ter, And my soul a- thirst may be, Gu- shing from the rock be- fore me, Lo! A spring of joy I see; Gu- shing from the rock be- fore me, Lo! A spring of joy I see.
+w: 3.~All the way my Sa- vior leads me O the full- ness of His love! Per- fect rest to me is pro- mised In my Fa- ther's house a- bove. When my spi- rit, clothed im- mor- tal, Wings its flight to realms of day This my song through end- less a- ges— Je- sus led me all the way; This my song through end- less a- ges— Je- sus led me all the way.
+[V:A] G3/4 G1/4 | G3/2 G/ F/ E/ | D D D/ G/ | F3/2 D/ D/ D/ | D2 D3/4 D1/4 | E3/2 D/ C/ B,/ | D D D/ D/ | ^C3/2 C/ D/ C/ | D2 C/ C/ | B,3/2 C/ D/ C/ | B, B, D/ D/ | D3/2 E/ E/ G/ | F2 G/ F/ | G3/2 G/ F/ E/ | E E D/ C/ | B,/ D/ G F | B2 G/ F/ | G3/2 G/ F/ E/ | E E D/ C/ | B,/ D/ G F | G3 |]
+[V:T] D3/4 D1/4 | D3/2 D/ C/ B,/ | A, B, B,/ D/ | D3/2 A,/ G,/ F,/ | G,2 G,3/4 G,1/4 | G,3/2 G,/ F,/ G,/ | G, F, F,/ F,/ | A,3/2 A,/ A,/ A,/ | A,2 G,/ F,/ | G,3/2 G,/ G,/ G,/ | G, G, G,/ F,/ | G,3/2 B,/ C/ D/ | D2 D/ D/ | D3/2 D/ C/ B,/ | C C G,/ G,/ | G,/ B,/ D C | D2 D/ D/ | D3/2 D/ C/ B,/ | C C G,/ G,/ | G,/ B,/ D C | B,3 |]
+[V:B] G,3/4 G,1/4 | G,3/2 G,/ D,/ E,/ | F, G, G,/ G,/ | D,3/2 C,/ B,,/ A,,/ | G,,2 G,3/4 =F,1/4 | E,3/2 G,/ D,/ E,/ | D, D, D,/ D,/ | A,,3/2 G,/ F,/ E,/ | D,2 D,/ D,/ | G,,3/2 G,,/ B,,/ C,/ | G,, G,, B,,/ D,/ | G,3/2 E,/ C,/ G,,/ | D,2 G,/ A,/ | B,3/2 G,/ D,/ E,/ | C, C, C,/ C,/ | D,/ D,/ D, D, | G,,2 G,/ A,/ | B,3/2 G,/ D,/ E,/ | C, C, C,/ C,/ | D,/ D,/ D, D, | G,,3 |]

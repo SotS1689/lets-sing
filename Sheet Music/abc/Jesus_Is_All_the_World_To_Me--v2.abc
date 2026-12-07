@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Jesus_Is_All_the_World_To_Me--v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:
+C:Thompson, W.
+M:6/8
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B3/4 A1/4 G/ c B/ | B A/ G D/ | G G/ A A/ | B2- B/ d/ | d A/ A d/ | d B/ B B/ | A G/ (E/ F/) G/ | A3 | D/ E/ G/ E B,/ | D E/ D3/2 | D/ E/ G/ E B,/ | D E/ D3/2 | G/ G/ G/ G3/2 | G/ G/ G/ d3/2- | d/ G3/2 A- | A/ G2- G/ |]
+w: 1.~Je- sus is all the world to me, My life, my joy, my all; _ He is my strength from day to day, With- out Him I _ would fall. When I am sad, to Him I go, No o- ther one can cheer me so; When I am sad, He makes me glad, _ He's my _ friend. _
+w: 2.~Je- sus is all the world to me, my friend in tri- als sore; _ I go to Him for bless- ings and He gives them ov'r _ and o'er. He sends the sun- shine and the rain, He sends the har- vest's gol- den grain; Sun- shine and rain, har- vest of grain, _ He's my _ friend. _
+w: 3.~Je- sus is all the world to me, and true to Him I'll be; _ O how could I this friend de- ny, when He's so true _ to me? Fol- low- ing Him I know I'm right, He watch- es o'er me day and night; Fol- low- ing Him, by day and night, _ He's my _ friend. _
+w: 4.~Je- sus is all the world to me, I want no bet- ter friend; _ I trust Him now, I'll trust Him when Life's fleet- ing days _ shall end. Beau- ti- ful life with such a friend; beau- ti- ful life that has no end; E- ter- nal life, e- ter- nal joy, _ He's my _ friend. _
+[V:A] D3/4 C1/4 B,/ E D/ | D C/ B, B,/ | D D/ D D/ | D2- D/ D/ | F F/ F F/ | G G/ G G/ | F E/ ^C C/ | C3 | B,/ B,/ B,/ B, G,/ | B, B,/ B,3/2 | B,/ B,/ B,/ B, G,/ | B, B,/ B,3/2 | B,/ B,/ B,/ ^A,3/2 | B,/ B,/ D/ D3/2- | D/ B,3/2 C- | C/ B,2- B,/ |]
+[V:T] G,3/4 G,1/4 G,/ G, G,/ | G, D,/ D, G,/ | G, G,/ F, F,/ | G,2- G,/ B,/ | A, D/ D A,/ | B, D/ D D/ | D A,/ G, E,/ | F,3 | G,/ G,/ D,/ G, G,/ | G, G,/ G,3/2 | G,/ G,/ D,/ G, G,/ | G, G,/ G,3/2 | G,/ G,/ G,/ G,3/2 | G,/ G,/ B,/ G,3/2- | G,/ G,3/2 F,- | F,/ D,2- D,/ |]
+[V:B] G,,3/4 G,,1/4 G,,/ G,, G,,/ | D, D,/ G,, G,,/ | B,, B,,/ D, D,/ | G,,2- G,,/ G,/ | D, D,/ D, D,/ | G, G,/ G, G,/ | A, A,,/ A,, A,,/ | D,3 | G,,/ G,,/ G,,/ G,, D,/ | G,, G,,/ G,,3/2 | G,,/ G,,/ G,,/ G,, D,/ | G,, G,,/ G,,3/2 | E,/ E,/ E,/ ^D,3/2 | D,/ D,/ D,/ B,,3/2- | B,,/ D,3/2 D,- | D,/ G,,2- G,,/ |]

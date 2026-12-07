@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Rock_of_Ages-Toplady-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:TOPLADY
+C:Hastings, T.
+M:3/2
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:A
+[V:S] E3/2 F/ | E2 C2 A3/2 F/ | E4 A3/2 B/ | c3 B A G | A4 G3/2 A/ | B3 B G E | A4 G3/2 A/ | B3 B G E | A4 E3/2 F/ | E2 C2 A3/2 F/ | E4 A3/2 B/ | c3 B A G | A4- A2 |]
+w: 1.~Rock of A- ges, cleft for me, Let me hide my- self in Thee; Let the wa- ter and the blood, From Thy wound- ed side which flowed, Be of sin the doub- le cure; Save from wrath and make me pure. _
+w: 2.~Not the la- bor of my hands Can ful- fill Thy law's de- mands; Could my zeal no res- pite know, Could my tears for- ev- er flow, All for sin could not a- tone; Thou must save, and Thou a- lone. _
+w: 3.~No- thing in my hand I bring, Simp- ly to the cross I cling; Na- ked, come to Thee for dress; Help- less look to Thee for grace; Foul, I to the foun- tain fly; Wash me, Sa- vior, or I die. _
+w: 4.~While I draw this fleet- ing breath, When mine eyes shall close in death, When I soar to worlds un- known, See Thee on Thy judg- ment throne, Rock of A- ges, cleft for me, Let me hide my- self in Thee. _
+[V:A] C3/2 D/ | C2 A,2 C3/2 D/ | C4 E3/2 F/ | E3 D C B, | C4 B,3/2 C/ | D3 D D D | C4 B,3/2 C/ | D3 D D D | C4 C3/2 D/ | C2 A,2 C3/2 D/ | C4 E3/2 F/ | E3 D C B, | C4- C2 |]
+[V:T] A,3/2 A,/ | A,2 E,2 E,3/2 A,/ | A,4 A,3/2 A,/ | A,3 E, E, E, | E,4 E,3/2 E,/ | E,3 G, B, G, | A,4 E,3/2 E,/ | E,3 G, B, G, | A,4 A,3/2 A,/ | A,2 E,2 E,3/2 A,/ | A,4 A,3/2 A,/ | A,3 E, E, E, | E,4- E,2 |]
+[V:B] A,,3/2 A,,/ | A,,2 A,,2 A,,3/2 A,,/ | A,,4 C,3/2 D,/ | E,3 E, E, E, | A,,4 E,3/2 E,/ | E,3 E, E, E, | A,,4 E,3/2 E,/ | E,3 E, E, E, | A,,4 A,,3/2 A,,/ | A,,2 A,,2 A,,3/2 A,,/ | A,,4 C,3/2 D,/ | E,3 E, E, E, | A,,4- A,,2 |]

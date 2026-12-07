@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (My_Jesus_As_Thou_Wilt-Jewett_or_Weber-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:JEWETT OR WEBER
+C:von Weber, C.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] A2 F (D/ F/) | E3/2 (G1/4 F1/4) E2 | F2 D (F/ A/) | A3/2 G/ F2 | d2 B (G/ B/) | A3/2 A/ F (D/ F/) | (A/ G/) E (G/ F/) D | (E2 A2-) | A/ A2 F (D/ | F/) E3/2 (G1/4 F1/4) E3/2- | E/ F2 D (F/ | A/) A3/2 ^A/ B3/2- | B/ d2 B (G/ | B/) A3/2 A/ F (D/ | F/) A D1/4 F2 E1/4- | E3/4 D3- D1/4 |]
+w: 1.~My Je- sus, _ as Thou _ wilt! Oh, may Thy _ will be mine! In- to Thy _ hand of love I _ would _ my all _ re- sign; _ _ Through sor- row, _ or through _ joy, _ con- duct me _ as Thine own, _ And help me _ still to say, my _ Lord, Thy will be _ done! _
+w: 2.~My Je- sus, _ as Thou _ wilt! If need- y _ here and poor, Give me Thy _ peo- ple's bread, their _ por- _ tion rich _ and sure. _ _ The man- na _ of Thy _ Word _ Let my soul _ feed up- on; _ And if all _ else should fail, my _ Lord, thy will be _ done! _
+w: 3.~My Je- sus, _ as Thou _ wilt! Though seen through _ man- y'a tear, Let not my _ star of hope grow _ dim _ or dis- _ ap- pear; _ _ Since Thou on _ earth hast _ wept, _ and sor- rowed _ oft a- lone, _ If I must _ weep with Thee, my _ Lord, Thy will be _ done! _
+w: 4.~My Je- sus, _ as Thou _ wilt! All shall be _ well for me; Each chang- ing _ fu- ture scene I _ glad- _ ly trust _ with Thee: _ _ Straight to my _ home a- _ bove _ I trav- el _ calm- ly on, _ And sing, in _ life or death, my _ Lord, Thy will be _ done! _
+[V:A] F2 D D/ D/ | C3/2 C/ C2 | D2 D D/ F/ | F3/2 E/ D2 | G2 G/ D/ D/ G/ | F3/2 F/ D D/ D/ | F/ E/ C E/ D/ D | C4- | C/ F2 D D/ | D/ C3/2 C/ C3/2- | C/ D2 A, D/ | F/ F3/2 F/ G3/2- | G/ D2 G/ D/ D/ | G/ F3/2 F/ D D/ | D/ F D1/4 D2 C1/4- | C3/4 D3- D1/4 |]
+[V:T] A,2 D/ A,/ F,/ A,/ | A,3/2 A,/ A,2 | A,2 F, A, | A,3/2 A,/ A,2 | B,2 G, B,/ D/ | D3/2 A,/ A, A, | A, A, A, F, | A,4- | A,/ A,2 D/ A,/ F,/ | A,/ A,3/2 A,/ A,3/2- | A,/ A,2 F, A,/ | =C/ C3/2 C/ B,3/2- | B,/ B,2 G, B,/ | D/ D3/2 A,/ A, F,/ | A,/ D F,1/4 A,2 G,1/4- | G,3/4 F,3- F,1/4 |]
+[V:B] D,2 D, D, | A,,3/2 A,,/ A,,2 | D,2 D, D, | A,,3/2 A,,/ D,2 | D,2 D, D, | D,3/2 D,/ D, D, | A,, A,, A,, D,/ B,,/ | A,,4- | A,,/ D,2 D, D,/- | D,/ A,,3/2 A,,/ A,,3/2- | A,,/ D,2 D, D,/- | D,/ D,3/2 D,/ G,3/2- | G,/ G,2 G,, G,,/- | G,,/ D,3/2 D,/ D, D,/- | D,/ A,, A,,1/4 A,,2 A,,1/4- | A,,3/4 D,3- D,1/4 |]

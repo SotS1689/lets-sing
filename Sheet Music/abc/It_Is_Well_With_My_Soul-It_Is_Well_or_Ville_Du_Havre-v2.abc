@@ -1,0 +1,23 @@
+% Source: transcribed from the app's own MIDI (It_Is_Well_With_My_Soul-It_Is_Well_or_Ville_Du_Havre-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:IT IS WELL OR VILLE DU HAVRE
+C:Bliss, P.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G | G2 F E | E2 D E | (F A) G F | E3 G | c2 B A | A2 G ^F | G3 G | c2 c B | A2 A A | d2 d c | B2 A G | c2 c c | c2 B3/2 c/ | c3 G | G G3- | G2 G G | G4- | G2 E G | A2 A c | c2 B3/2 c/ | c4 |]
+w: 1.~When peace, like a ri- ver, at- ten- _ deth my way, When sor- rows like sea bil- lows roll; What- ev- er my lot, Thou has taught me to say, It is well, it is well, with my soul. It is well, _ with my soul, _ It is well, it is well with my soul.
+w: 2.~Though Sa- tan should buf- fet, though tri- _ als should come, Let this blest a- ssu- rance con- trol, That Christ has re- gar- ded my help- less e- state, And hath shed His own blood for my soul. It is well, _ with my soul, _ It is well, it is well with my soul.
+w: 3.~My sin, oh, the bliss o- f this _ glor- ious thought! My sin, not in part but the whole, Is nailed to the cross, and I bear it no more, Praise the Lord, praise the Lord, O my soul! It is well, _ with my soul, _ It is well, it is well with my soul.
+w: 4.~For me, be it Christ, be it Christ _ hence to live: If Jor- dan a- bove me shall roll, No pang shall be mine, for in death as in life Thou wilt whis- per Thy peace to my soul. It is well, _ with my soul, _ It is well, it is well with my soul.
+w: 5.~But, Lord, 'tis for Thee, for Thy com- _ ing we wait, The sky, not the grave, is our goal; Oh trump of the an- gel! Oh voice of the Lord! Bless- èd hope, bless- èd rest of my soul! It is well, _ with my soul, _ It is well, it is well with my soul.
+w: 6.~And Lord, haste the day when my faith _ shall be sight, The clouds be rolled back as a scroll; The trump shall re- sound, and the Lord shall de- scend, Ev- en so, it is well with my soul. It is well, _ with my soul, _ It is well, it is well with my soul.
+[V:A] E | E2 D C | C2 B, C | B,2 B, D | C3 E | E2 D C | E2 D D | D3 F | E2 E G | F2 A G | F2 F ^F | G2 G G | G2 C D | E2 D3/2 E/ | E3 G | G G2 E | E D G G | G2 D F | E2 C E | F2 F F | E2 D3/2 E/ | E4 |]
+[V:T] G, | G,2 G, G, | G,2 G, G, | G,2 G, G, | G,3 G, | A,2 ^G, A, | C2 B, A, | B,3 B, | C2 C C | C2 C ^C | D2 D D | D2 C B, | C2 G, A, | G,2 G,3/2 G,/ | G,3 z | z3 G, | C B, z2 | z2 B, D | C2 G, C | C2 C A, | G,2 G,3/2 G,/ | G,4 |]
+[V:B] C, | C,2 C, C,/ E,/ | G,2 F, E, | D,2 G,, G,, | C,3 C, | A,,2 B,, C, | C,2 D, D, | G,,3 G, | C,2 C, E, | F,2 F, E, | D,2 D, D, | G,2 G, G,/ F,/ | E,2 E, F, | G,2 G,,3/2 G,,/ | C,3 z | z3 C, | E, G, z2 | z2 G,, G,, | C,2 C, C, | F,2 F, F, | G,2 G,,3/2 G,,/ | C,4 |]

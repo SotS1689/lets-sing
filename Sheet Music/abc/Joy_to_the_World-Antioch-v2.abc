@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Joy_to_the_World-Antioch-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:ANTIOCH
+C:Handel &Mason
+M:2/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] d c3/4 B1/4 | A3/2 G/ | F E | D3/2 A/ | B3/2 B/ | c3/2 c/ | d3/2 d/ | (d/ c/) (B/ A/) | (A3/4 G1/4 F/) d/ | (d/ c/) (B/ A/) | (A3/4 G1/4 F/) F/ | F/ F/ F/ (F1/4 G1/4) | A3/2 (G1/4 F1/4) | E/ E/ E/ (E1/4 F1/4) | G3/2 (F1/4 E1/4) | (D/ d) B/ | (A3/4 G1/4 F/) G/ | F E | D2 |]
+w: 1.~Joy to the world, the Lord is come! Let earth re- ceive her King; Let ev- _ 'ry _ heart _ _ pre- pare _ Him _ room, _ _ And Heav'n and na- ture _ sing, And _ Heav'n and na- ture _ sing, And _ Heav'n, _ and Heav'n, _ _ and na- ture sing.
+w: 2.~Joy to the earth, the Sa- vior reigns! Let men their songs em- ploy; While fields _ and _ floods, _ _ rocks, hills _ and _ plains _ _ Re- peat the sound- ing _ joy, Re- _ peat the sound- ing _ joy, Re- _ peat, _ re- peat, _ _ the sound- ing joy.
+w: 3.~No more let sins and sor- rows grow, Nor thorns in- fest the ground; He comes _ to _ make _ _ His bless- _ ings _ flow _ _ Far as the curse is _ found, Far _ as the curse is _ found, Far _ as, _ far as, _ _ the curse is found.
+w: 4.~He rules the world with truth and grace, And makes the na- tions prove The glo- _ ries _ of _ _ His right- _ eous- _ ness, _ _ And won- ders of His _ love, And _ won- ders of His _ love, And _ won- _ ders, won- _ _ ders, of His love.
+[V:A] D D3/4 D1/4 | D3/2 E/ | D C | D3/2 A/ | G3/2 G/ | G3/2 G/ | F3/2 F/ | F/ A/ G/ F/ | F3/4 E1/4 D/ F/ | F/ A/ G/ F/ | F3/4 E1/4 D/ D/ | D/ D/ D/ D1/4 E1/4 | F3/2 E1/4 D1/4 | C/ C/ C/ C1/4 D1/4 | E3/2 D1/4 C1/4 | D/ F G/ | F3/4 E1/4 D/ E/ | D C | D2 |]
+[V:T] F, A,3/4 G,1/4 | F,3/2 B,/ | A,3/2 G,/ | F,3/2 D/ | D3/2 D/ | A,3/2 A,/ | A,3/2 z/ | z2 | z2 | z2 | z2 | z3/2 A,/ | A,/ A,/ A,/ A,/ | A,2 | A,3/2 A,/ | F,/ A, D/ | D3/2 B,/ | A, A,/ G,/ | F,2 |]
+[V:B] D, D,3/4 D,1/4 | D,3/2 G,,/ | A,, A,, | D,3/2 F,/ | G,3/2 G,/ | A,3/2 A,/ | D,3/2 z/ | z2 | z2 | z2 | z2 | z3/2 D,/ | D,/ D,/ D,/ D,/ | A,,3/2 A,,/ | A,,/ A,,/ A,,/ A,,/ | D,3/2 D,/ | D,3/2 G,,/ | A,, A,, | D,2 |]

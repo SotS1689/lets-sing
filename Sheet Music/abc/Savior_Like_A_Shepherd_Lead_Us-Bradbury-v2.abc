@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Savior_Like_A_Shepherd_Lead_Us-Bradbury-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:BRADBURY
+C:Bradbury, W.
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] F F F/ E/ F/ G/ | (A d) (A F) | E F G/ B/ A/ G/ | F4 | F F F/ E/ F/ G/ | (A d) (A F) | E F G/ B/ A/ G/ | F3 A/ A/ | B d2 c/ B/ | A F2 F/ F/ | E B A G | F3 A/ A/ | B d2 c/ B/ | A d2 D/ E/ | F A G3/2 E/ | D4 |]
+w: 1.~Sa- vior, like a shep- herd lead _ us, _ much we need Thy ten- der care; In Thy plea- sant pas- tures feed _ us, _ for our use Thy folds pre- pare. Bless- èd Je- sus, bless- èd Je- sus! Thou hast bought us, Thine we are. Bless- èd Je- sus, bless- èd Je- sus! Thou hast bought us, Thine we are.
+w: 2.~We are Thine, Thou dost be- friend _ us, _ be the guard- ian of our way; Keep Thy flock, from sin de- fend _ us, _ seek us when we go a- stray. Bless- èd Je- sus, bless- èd Je- sus! Hear, O hear us when we pray. Bless- èd Je- sus, bless- èd Je- sus! Hear, O hear us when we pray.
+w: 3.~Thou hast pro- mised to re- ceive _ us, _ poor and sin- ful though we be; Thou hast mer- cy to re- lieve _ us, _ grace to cleanse and pow'r to free. Bless- èd Je- sus, bless- èd Je- sus! We will ear- ly turn to Thee. Bless- èd Je- sus, bless- èd Je- sus! We will ear- ly turn to Thee.
+w: 4.~Ear- ly let us seek Thy fa- _ vor, _ ear- ly let us do Thy will; Bless- èd Lord and on- ly Sa- _ vior, _ with Thy love our bo- soms fill. Bless- èd Je- sus, bless- èd Je- sus! Thou hast loved us, love us still. Bless- èd Je- sus, bless- èd Je- sus! Thou hast loved us, love us still.
+[V:A] D D D/ C/ D/ E/ | F2 F D | C D E/ G/ F/ E/ | D4 | D D D/ C/ D/ E/ | F2 F D | C D E/ G/ F/ E/ | D3 F/ F/ | G B2 A/ G/ | F D2 D/ D/ | C G F E | D3 F/ F/ | G B2 A/ G/ | F F2 D/ D/ | D F E3/2 C/ | D4 |]
+[V:T] A, A, A,/ A,/ A,/ A,/ | A,2 D A, | A, A, A,/ A,/ A,/ A,/ | A,4 | A, A, A,/ A,/ A,/ A,/ | A,2 D A, | A, A, A,/ A,/ A,/ A,/ | A,3 D/ D/ | D D2 D/ D/ | D A,2 A,/ A,/ | A, A, A, A, | A,3 D/ D/ | D D2 D/ D/ | D A,2 F,/ G,/ | A, A, A,3/2 G,/ | F,4 |]
+[V:B] D, D, D,/ G,/ F,/ E,/ | D,2 D,2 | A,, A,, A,,/ A,,/ A,,/ A,,/ | D,4 | D, D, D,/ G,/ F,/ E,/ | D,2 D,2 | A,, A,, A,,/ A,,/ A,,/ A,,/ | D,3 D,/ D,/ | G, G,2 G,/ G,/ | D, D,2 D,/ D,/ | A,, A,, A,, A,, | D,3 D,/ D,/ | G, G,2 G,/ G,/ | D, D,2 D,/ D,/ | D, D, A,,3/2 A,,/ | D,4 |]

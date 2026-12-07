@@ -1,0 +1,28 @@
+% Source: transcribed from the app's own MIDI (Christ_the_Lord_Is_Risen_Today-Easter_Hymn-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:EASTER HYMN
+C:from Lyra Davidica, 1708
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] C E | G C F A | (A G) (E/ F/ G/ C/ | F) (E/ F/) (E D) | C2 F G | A G F E | (E D) (E/ F/ G/ C/ | F) (E/ F/) (E D) | C2 B c | d G c d | e2 (B/ c/ d/ G/ | c) (B/ c/) (B A) | G2 (G/ A/) (B/ G/) | c E F A | (A G) (c/ B/ c/ G/ | A/ B/) (c/ d/) (c B) | c4 |]
+w: 1.~Christ the Lord is risen to- day, _ Al- _ _ _ _ le- _ lu- _ ia! Sons of men and an- gels say, _ Al- _ _ _ _ le- _ lu- _ ia! Raise your joys and tri- umphs high, Al- _ _ _ _ le- _ lu- _ ia! Sing _ ye _ heav’ns, and earth re- ply, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 2.~Love’s re- deem- ing work is done, _ Al- _ _ _ _ le- _ lu- _ ia! Fought the fight, the bat- tle won, _ Al- _ _ _ _ le- _ lu- _ ia! Lo! Our sun’s ec- lipse is o’er, Al- _ _ _ _ le- _ lu- _ ia! Lo! _ He _ sets in blood no more, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 3.~Vain the stone, the watch, the seal, _ Al- _ _ _ _ le- _ lu- _ ia! Christ has burst the gates of hell, _ Al- _ _ _ _ le- _ lu- _ ia! Death in vain for- bids His rise, Al- _ _ _ _ le- _ lu- _ ia! Christ _ has _ o- pened par- a- dise, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 4.~Lives a- gain our glor- ious king, _ Al- _ _ _ _ le- _ lu- _ ia! Where, O death, is now thy sting? _ Al- _ _ _ _ le- _ lu- _ ia! Dy- ing once He all doth save, Al- _ _ _ _ le- _ lu- _ ia! Where _ thy _ vic- to- ry, O grave? _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 5.~Soar we now, where Christ has led, _ Al- _ _ _ _ le- _ lu- _ ia! Follow- ing our ex- alt- ed head, _ Al- _ _ _ _ le- _ lu- _ ia! Made like Him, like Him we rise, Al- _ _ _ _ le- _ lu- _ ia! Ours _ the _ cross— the grave— the skies, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 6.~What tho’ once we pe- rished all, _ Al- _ _ _ _ le- _ lu- _ ia! Part- ners in our par- ents’ fall, _ Al- _ _ _ _ le- _ lu- _ ia! Se- cond life we all re- ceive, Al- _ _ _ _ le- _ lu- _ ia! In _ our _ heav’n- ly A- dam live, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 7.~Ris’n with Him, we up- ward move, _ Al- _ _ _ _ le- _ lu- _ ia! Still we seek the things a- bove, _ Al- _ _ _ _ le- _ lu- _ ia! Still pur- sue, and kiss the Son, Al- _ _ _ _ le- _ lu- _ ia! Sea- _ ted _ on His Fa- ther’s throne, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 8.~Scarce on earth a thought be- stow, _ Al- _ _ _ _ le- _ lu- _ ia! Dead to all we leave be- low, _ Al- _ _ _ _ le- _ lu- _ ia! Heav’n our aim, and loved a- bode, Al- _ _ _ _ le- _ lu- _ ia! Hid _ our _ life with Christ in God, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 9.~Hid till Christ our life ap- pear, _ Al- _ _ _ _ le- _ lu- _ ia! Glor- ious in His mem- bers here, _ Al- _ _ _ _ le- _ lu- _ ia! Joined to Him, we then shall shine, Al- _ _ _ _ le- _ lu- _ ia! All _ im- _ mor- tal, all di- vine, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 10.~Hail the Lord of earth and Heaven, _ Al- _ _ _ _ le- _ lu- _ ia! Praise to Thee by both be given, _ Al- _ _ _ _ le- _ lu- _ ia! Thee we greet tri- um- phant now, Al- _ _ _ _ le- _ lu- _ ia! Hail _ the _ res- ur- rec- tion Thou, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+w: 11.~King of Glo- ry, Soul of Bliss, _ Al- _ _ _ _ le- _ lu- _ ia! Ev- er- last- ing life is this, _ Al- _ _ _ _ le- _ lu- _ ia! Thee to know, Thy power to prove, Al- _ _ _ _ le- _ lu- _ ia! Thus _ to _ sing, and thus to love, _ Al- _ _ _ _ _ le- _ lu- _ ia!
+[V:A] C C | D C C F | F E C3/2 C/ | C/ B,/ C C B, | C2 C C | C C C/ B,/ C | C B, C3/2 C/ | C/ B,/ C C B, | C2 G3/2 ^F/ | G G G F | E2 G3/2 G/ | G/ ^F/ G G F | G2 B,/ C/ D/ B,/ | C C C F | F E E/ F/ G/ E/ | F E/ F/ E G/ F/ | E4 |]
+[V:T] E, G, | G, E, C C | C2 G,2 | G, G,/ F,/ G,3/2 F,/ | E,2 F, E, | F, G, A,/ F,/ G, | G,2 G,2 | G, G,/ F,/ G,3/2 F,/ | E,2 D C | B, B, C3/2 B,/ | C2 D2 | D D/ C/ D3/2 C/ | B,2 G, G, | G, C/ C/ C C | C2 C/ G,/ C- | C C C D | C4 |]
+[V:B] C, C, | B,, C, A, F, | C,2 C,/ D,/ E, | D, C,/ A,,/ G,,2 | C,2 A,, C, | F, E, D, E,/ F,/ | G,2 C,/ D,/ E, | D, C,/ A,,/ G,,2 | C,2 G, A, | B, G,/ F,/ E, D, | C,2 G,/ A,/ B, | A, G,/ E,/ D,2 | G,,2 G, F, | E, C/ B,/ A, F, | C,2 C,/ D,/ E,/ C,/ | F,/ G,/ A,/ F,/ G,2 | C,4 |]

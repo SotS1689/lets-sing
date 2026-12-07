@@ -1,0 +1,20 @@
+% Source: transcribed from the app's own MIDI (We_Praise_You_O_God_Our_Redeemer_Creator-KREMSER-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:KREMSER
+C:Dutch Folk Song / arr. Eduard Kremser
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G | G3/2 A/ G | E F G | F3/2 E/ D | E C G | G3/2 A/ B | c3/2 d/ B | A3/2 G/ A | G2 G | G3/2 A/ B | c G G | (G3/2 A/) F/ G/ | E C C | F3/2 G/ A/ F/ | (G3/2 F/) E | F D3/2 C/ | C3 |]
+w: 1.~We praise thee, O God, our Re- deem- er, Cre- a- tor, In grate- ful de- vo- tion our tri- bute we bring. We lay it be- fore thee, we kneel _ and a- dore thee, We bless thy ho- ly name, _ glad prais- es we sing.
+w: 2.~We wor- ship thee, God of our fa- thers, we bless thee; Through life's storm and tem- pest our guide hast thou been. When pe- rils o'er- take us, es- cape _ thou wilt make us, And with thy help, O Lord, _ our bat- tles we win.
+w: 3.~With voi- ces u- ni- ted our prais- es we of- fer, To thee, great Je- ho- vah, glad an- thems we raise. Thy strong arm will guide us, our God _ is be- side us, To thee, our great Re- deem- _ er, for ever be praise.
+[V:A] C | C3/2 C/ C | C C C | C3/2 C/ B, | C C E | D3/2 D/ D | E D D | E3/2 E/ ^F | D2 D | D3/2 D/ D | C C C | C2 B,/ B,/ | C C C | C3/2 C/ C/ C/ | D2 C | C B,3/2 C/ | C3 |]
+[V:T] E, | E,3/2 F,/ E, | G, G, G, | A,3/2 A,/ B, | G, E, G, | G,3/2 G,/ G, | G, ^F, G, | G,3/2 G,/ C | B,2 B, | B,3/2 A,/ G, | G, G, G, | A,2 G,/ G,/ | G, E, E, | F,3/2 E,/ F,/ F,/ | D, G, G, | F, F,3/2 E,/ | E,3 |]
+[V:B] C, | C,3/2 C,/ C, | C, D, E, | D,3/2 D,/ G, | C, C, C, | B,,3/2 B,,/ B,, | A,, D, G, | C,3/2 C,/ D, | G,2 G, | F,3/2 F,/ F, | E, E, E, | D,2 G,/ G,/ | C, C, C, | A,,3/2 G,,/ F,,/ A,,/ | B,,2 C, | D, G,,3/2 C,/ | C,3 |]

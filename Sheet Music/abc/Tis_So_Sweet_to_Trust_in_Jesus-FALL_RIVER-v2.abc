@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (Tis_So_Sweet_to_Trust_in_Jesus-FALL_RIVER-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:FALL RIVER
+C:William J. Kirkpatrick
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B A | G3/2 F/ E G | E D G B | d3/2 B/ A G | A2 B A | G3/2 F/ E G | E D G B | E3/2 A/ G F | G2 B d | d B A G | B A B d | d3/2 B/ A G | A2 B A | G D c3/2 E/ | E D G B | E3/2 A/ G F | G4 |]
+w: 1.~'Tis so sweet to trust in Je- sus, Just to take him at his word; Just to rest up- on his pro- mise; Just to know, thus saith the Lord. Je- sus, Je- sus, how I trust him! How I've proved him o'er and o'er! Je- sus, Je- sus, pre- cious Je- sus! O for grace to trust him more.
+w: 2.~O how sweet to trust in Je- sus, Just to trust his clean- sing blood; Just in sim- ple faith to plunge me 'Neath the heal- ing, clean- sing flood! Je- sus, Je- sus, how I trust him! How I've proved him o'er and o'er! Je- sus, Je- sus, pre- cious Je- sus! O for grace to trust him more.
+w: 3.~Yes, 'tis sweet to trust in Je- sus, Just from sin and self to cease; Just from Je- sus simp- ly ta- king Life and rest, and joy and peace. Je- sus, Je- sus, how I trust him! How I've proved him o'er and o'er! Je- sus, Je- sus, pre- cious Je- sus! O for grace to trust him more.
+w: 4.~I'm so glad I learned to trust thee, Pre- cious Je- sus, Sa- viour, Friend; And I know that thou art with me, Wilt be with me to the end. Je- sus, Je- sus, how I trust him! How I've proved him o'er and o'er! Je- sus, Je- sus, pre- cious Je- sus! O for grace to trust him more.
+[V:A] D C | B,3/2 D/ C C | C B, D G | G3/2 G/ D ^C | D2 D C | B,3/2 D/ C C | C B, B, D | C3/2 E/ D D | D2 G G | G G F E | G F G G | G3/2 G/ D ^C | D2 D C | B, B, E3/2 C/ | C B, B, D | C3/2 E/ D D | D4 |]
+[V:T] G, D, | D,3/2 G,/ G, G, | G, G, B, D | B,3/2 D/ D A, | F,2 G, D, | D,3/2 G,/ G, G, | G, G, D, G, | G,3/2 C/ B, A, | B,2 D B, | B, D C B, | D D D B, | B,3/2 D/ D A, | F,2 G, D, | D, G, G,3/2 G,/ | G, G, D, G, | G,3/2 C/ B, A, | B,4 |]
+[V:B] G,, G,, | G,,3/2 B,,/ C, E, | G, G, G, G, | G,3/2 G,/ F, E, | D,2 G,, G,, | G,,3/2 B,,/ C, E, | G, G, G,, G,, | C,3/2 C,/ D, D, | G,,2 G, G, | G, G, D, E, | D, D, G, G, | G,3/2 G,/ F, E, | D,2 G,, G,, | G,, G,, C,3/2 C,/ | G,, G,, G,, G,, | C,3/2 C,/ D, D, | G,,4 |]

@@ -1,0 +1,21 @@
+% Source: transcribed from the app's own MIDI (O_Word_of_God_Incarnate-Munich-v2.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:MUNICH
+C:Neuvermehrtes Gesangbuch, 1693 / harm. Felix Mendelssohn
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] (D/ E/) | F B A G | F2 F F | A (G/ F/) E E | D3 (D/ E/) | F B A G | F2 F F | A (G/ F/) E E | D3 E | E F G G | F2 F B | d B F ^G | A3 A | A F G A | B2 B A | G F E E | D4 |]
+w: 1.~O _ Word of God in- car- nate, O wis- dom _ from on high, O _ truth un- changed, un- chang- ing, O light of _ our dark sky: We praise You for the ra- diance That from the hal- lowed page, A lan- tern to our foot- steps, Shines on from age to age.
+w: 2.~The _ Church from You, our Sa- vior, Re- ceived the _ gift di- vine, And _ still that light is lift- ed O’er all the _ earth to shine. It is the sac- red ves- sel Where gems of truth are stored; It is the Heav’n drawn pic- ture Of Christ, the liv- ing Word.
+w: 3.~The _ Scrip- ture is a ban- ner Be- fore God’s _ host un- furled; It _ is a shin- ing bea- con A- bove the _ dark- ling world. It is the chart and com- pass That o- ver life’s surging tide, Mid mists and rocks and quick- sands, To You, O Christ, will guide.
+w: 4.~O _ make your Church, dear Sa- vior, A lamp of _ pur- est gold, To _ bear be- fore the na- tions Your true light _ as of old. O teach your wan- dering pil- grims By this their path to trace, Till, clouds and dark- ness end- ed, They see You face to face.
+[V:A] A,/ C/ | D D C E | D2 D D | D D D C | D3 A,/ C/ | D F E E/ D/ | C2 C D | D D D C | D3 C | C ^D E E | D2 D E | D F F E/ D/ | C3 E | D D D E/ F/ | G2 G D | D D D C | D4 |]
+[V:T] F,/ G,/ | A, G,/ F,/ E, A, | A,2 A, A, | A, B, E,/ F,/ G, | F,3 F,/ G,/ | A, D C B, | ^A,2 A, B, | A, B, E,/ F,/ G, | F,3 A, | A, A, B, B, | B,2 B, G, | F, D/ C/ B, B, | A,3 G, | F, A, D =C | B,2 D D | G, B, E,/ F,/ G, | F,4 |]
+[V:B] F,/ E,/ | D, G,, A,, C, | D,2 D, D, | F,, G,, A,, A,, | D,3 F,/ E,/ | D, B,, C,/ D,/ E, | F,2 F, B,, | F,, G,, A,, A,, | D,3 A, | G, F, E, E, | B,,2 B,, B,, | B,, B,,/ C,/ D, E, | A,,3 C, | D, =C, B,, A,, | G,,2 G,, F,, | B,, G,, A,, A,, | D,4 |]
