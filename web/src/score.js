@@ -6,11 +6,13 @@
 // colour, and only for the parts that are switched on.
 //
 // Two views:
-// - "page": the score as a hymnal prints it, reflowed to the screen.
+// - "page": the score as a hymnal prints it, a line of music for each line of
+//   the words (two short ones sharing a line), sized to the screen.
 // - "scroll": the whole tune on one long line at a readable size, sliding past
 //   so the note being sung stays near the left edge with what comes next in
 //   view, and the words of just the verse being sung under it.
 import abcjs from "abcjs";
+import { centerDashes } from "./dashes.js";
 import { applyShapes } from "./shapes.js";
 
 /** Where the note being sung sits in the scrolling view: this share of the way
@@ -45,12 +47,14 @@ export const learnGrade = (cents) =>
  * line of those words is lit as the verse being sung. `shapes` "4" or "7" draws
  * shape notes (src/shapes.js); "off" the usual round ones.
  */
-export async function loadScore(host, url, { words = true, verses = true, view = "page", shapes = "off" } = {}) {
+export async function loadScore(host, url, { words = true, verses = true, view = "page", shapes = "off", verse1 = "" } = {}) {
     // `url` may instead be { abc, map } already in hand (a Learn exercise the app wrote)
     let [abc, map] = typeof url === "object" ? [url.abc, url.map] : await Promise.all([
         fetch(url).then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status)))),
         fetch(url.replace(/\.abc(\?|$)/, ".json$1")).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
     ]);
+    // Where the lines of words end, read before another hymn's words are taken out
+    const phrases = phraseEnds(abc, words ? verse1 : "");
     if (!words) abc = abc.split("\n").filter((line) => !/^w\s*:/.test(line)).join("\n");
 
     const followVerses = words && verses;
@@ -77,7 +81,7 @@ export async function loadScore(host, url, { words = true, verses = true, view =
             // line drawn before it had the same notes
             state.passWidth = passWidth(state) || previousWidth;
         } else {
-            Object.assign(state, { heads: drawPage(host, abc, state.shapes), passes: 1, timeline: null, strip: null, pinWidth: 0 });
+            Object.assign(state, { heads: drawPage(host, abc, state.shapes, phrases), passes: 1, timeline: null, strip: null, pinWidth: 0 });
         }
     };
     const painter = makePainter(state, map, followVerses, host);
@@ -164,11 +168,196 @@ function noteheads(tune) {
     return heads;
 }
 
-/** The score as a hymnal prints it, reflowed to fit `host`. */
-function drawPage(host, abc, shapes) {
+/** Letters only, lower case, accents dropped: for matching the score's syllables
+ *  against the hymn's words whatever the spelling marks. */
+const letters = (text) => text.normalize("NFD").toLowerCase().replace(/[^a-z]/g, "");
+
+/** The tune as one line (abcjs parsed, before any layout): its music voices, and
+ *  null when the score has more than one section (a line break can't be placed). */
+function oneLine(abc) {
+    const [tune] = abcjs.parseOnly(abc);
+    const lines = tune?.deline({ lineBreaks: false }).filter((line) => line.staff) ?? [];
+    return lines.length === 1 ? lines[0].staff.flatMap((staff) => staff.voices) : null;
+}
+
+/**
+ * The measures (counted from 0, as abcjs's lineBreaks counts them) in which a
+ * line of the words ends, the last measure left out: where a hymnal ends its
+ * lines of music. Found by following `verse1` (the hymn's first verse, a line of
+ * text per line) through the syllables under the notes; past where that runs
+ * out or stops matching (a refrain it hasn't, other words), where most verses
+ * have a stop or comma. [] when the score has no words to go by.
+ */
+function phraseEnds(abc, verse1) {
+    const voices = oneLine(abc);
+    const voice = voices?.find((v) => v.some((el) => el.lyric));
+    if (!voice) return [];
+    // Each note and rest: its measure, and its syllables (one per verse)
+    const all = [];
+    let measure = 0;
+    for (const el of voice) {
+        if (el.el_type === "bar") measure++;
+        else if (el.el_type === "note") all.push({ measure, lyric: el.lyric?.some((l) => letters(l.syllable ?? "")) ? el.lyric : null });
+    }
+    const notes = all.filter((note) => note.lyric);
+    const ends = new Set();
+    // A line of words runs on through the notes held after its last word (and any
+    // rest), up to the next word: a hymnal ends the line at the bar after them
+    const end = (note) => {
+        let i = all.indexOf(note);
+        while (all[i + 1] && !all[i + 1].lyric) i++;
+        ends.add(all[i].measure);
+    };
+    // Verse 1's own lines, matched letter by letter
+    const lineLengths = verse1
+        .replace(/^\s*\d+\.\s*/, "")
+        .split("\n")
+        .map(letters)
+        .filter(Boolean);
+    const target = lineLengths.join("");
+    let sung = "", line = 0, upTo = lineLengths[0]?.length ?? 0, matched = 0;
+    for (const [i, note] of notes.entries()) {
+        if (line >= lineLengths.length) break;
+        sung += letters(note.lyric[0]?.syllable ?? "");
+        if (!target.startsWith(sung)) break;
+        matched = i + 1;
+        if (sung.length >= upTo && note.lyric[0]?.divider !== "-") {
+            end(note);
+            upTo += lineLengths[++line]?.length ?? 0;
+        }
+    }
+    // The rest: a stop, comma, colon or the like after the word in most verses
+    for (const note of notes.slice(matched)) {
+        const sungHere = note.lyric.filter((l) => letters(l.syllable ?? ""));
+        const stops = sungHere.filter((l) => l.divider !== "-" && /[,;:.!?]\W*$/.test(l.syllable));
+        if (sungHere.length && stops.length / sungHere.length > 0.6) end(note);
+    }
+    ends.delete(measure);
+    ends.delete(measure - 1); // a closing bar line ends the last measure too
+    return [...ends].sort((a, b) => a - b);
+}
+
+/** A line of music too wide for the screen is drawn smaller to fit, down to this
+ *  size; one that would need to be smaller still is split in two at a bar line
+ *  instead. */
+const LEAST_SCALE = 0.65;
+/** Narrower than this (a phone), a hymnal's lines can't be kept at a size that
+ *  can be read: the music is reflowed to the width instead. */
+const HYMNAL_WIDTH = 600;
+/** Two short lines of words share a line of music when it fits drawn this much
+ *  smaller (a hymnal sets its music a little tighter than a line to itself). */
+const JOIN_SCALE = 0.85;
+/** Room given each line beyond its tightest, so its notes aren't crowded. */
+const ROOM = 1.05;
+
+/**
+ * The measures each line of music ends on, a hymnal's way: lines end where a line
+ * of the words does, two (or more) short lines of words share a line of music
+ * when they fit the screen together, and a line of words too long for the screen is
+ * split in two at a bar line. Returns the last measure of every
+ * line but the last, and how wide the widest line is drawn. null when there's
+ * nothing to go by.
+ */
+function hymnalLines(host, abc, phrases, width) {
+    const voices = oneLine(abc);
+    if (!voices || !phrases.length) return null;
+    const count = voices[0].filter((el) => el.el_type === "bar").length;
+    // How wide each measure is at its tightest: drawn one to a line, less the
+    // clef and key at the start of the line
+    const [tune] = abcjs.renderAbc(host, abc, {
+        add_classes: false,
+        staffwidth: 50,
+        lineBreaks: [Array.from({ length: count }, (_, m) => m)],
+        paddingleft: 0,
+        paddingright: 0,
+    });
+    const rows = tune.lines.filter((line) => line.staffGroup);
+    const startOf = (row) => row.staffGroup.voices[0].children.find((c) => c.abcelem?.el_type === "note")?.x ?? 0;
+    const measures = rows.map((row) => row.staffGroup.w - startOf(row));
+    if (measures.length < count) return null;
+    const lead = rows.slice(1).map(startOf).sort((a, b) => a - b)[rows.length >> 1] ?? startOf(rows[0]);
+    const first = startOf(rows[0]);
+    const span = (from, to, isFirst) => (isFirst ? first : lead) + measures.slice(from, to + 1).reduce((a, b) => a + b, 0);
+    const typical = [...measures].sort((a, b) => a - b)[measures.length >> 1];
+    // Lines of words as measure ranges [from, to]
+    let lines = [];
+    let from = 0;
+    for (const end of [...phrases, count - 1]) {
+        if (end < from) continue;
+        lines.push([from, end]);
+        from = end + 1;
+    }
+    // Short lines of words share a line of music, the same number (two, three or
+    // four) to every line, as a hymnal sets them, where that fits throughout
+    const fits = ([a, b]) => span(a, b, a === 0) * JOIN_SCALE * ROOM <= width;
+    const grouped = (k) => {
+        const groups = [];
+        for (let i = 0; i < lines.length; i += k) groups.push([lines[i][0], lines[Math.min(i + k, lines.length) - 1][1]]);
+        return groups;
+    };
+    const joined = [4, 3, 2].map(grouped).find((groups) => groups.length < lines.length && groups.every(fits)) ?? lines;
+    // A line of words too short to fill much more than half a line of music (a
+    // short line in a hymn of long ones) joins the line before or after it, the
+    // shorter one, if they fit together even drawn smaller: spread across the
+    // whole width on its own, its notes would stand far apart
+    const fitsSmaller = ([a, b]) => span(a, b, a === 0) * ROOM * LEAST_SCALE <= width;
+    for (let i = 0; i < joined.length; i++) {
+        const [a, b] = joined[i];
+        if (span(a, b, a === 0) >= width * 0.6) continue;
+        const before = joined[i - 1], after = joined[i + 1];
+        const options = [before && [i - 1, [before[0], b]], after && [i, [a, after[1]]]]
+            .filter((o) => o && fitsSmaller(o[1]))
+            .sort((x, y) => span(x[1][0], x[1][1], x[1][0] === 0) - span(y[1][0], y[1][1], y[1][0] === 0));
+        if (!options.length) continue;
+        const [at, merged] = options[0];
+        joined.splice(at, 2, merged);
+        i = Math.max(-1, at - 1);
+    }
+    // Too long to be read on this screen even drawn smaller: split in half
+    const fitted = [];
+    const split = ([a, b]) => {
+        const wide = span(a, b, a === 0);
+        if (b === a || wide * ROOM * LEAST_SCALE <= width) return fitted.push([a, b]);
+        // Half the measures to each (the first half's the extra one when it's odd),
+        // a short measure leading into the line (a pickup) not counted
+        const pickup = measures[a] < 0.6 * typical ? 1 : 0;
+        const cut = a + pickup + Math.ceil((b - a + 1 - pickup) / 2) - 1;
+        split([a, cut]);
+        split([cut + 1, b]);
+    };
+    joined.forEach(split);
+    return {
+        breaks: fitted.slice(0, -1).map(([, b]) => b),
+        widest: Math.max(...fitted.map(([a, b]) => span(a, b, a === 0))),
+    };
+}
+
+/** The score as a hymnal prints it: its lines of music ending where lines of the
+ *  words do (see hymnalLines), sized to fit `host`. */
+function drawPage(host, abc, shapes, phrases = []) {
     host.classList.remove("is-scrolling");
     host.innerHTML = "";
     const width = host.clientWidth;
+    const layout = width >= HYMNAL_WIDTH ? hymnalLines(host, abc, phrases, width - 16) : null;
+    // The measuring left its own size on `host`
+    host.innerHTML = "";
+    host.removeAttribute("style");
+    if (layout) {
+        const [tune] = abcjs.renderAbc(host, abc, {
+            add_classes: true,
+            responsive: "resize",
+            // Each line spread to the width; one that needs more is drawn smaller
+            staffwidth: Math.max(280, width - 16, Math.ceil(layout.widest * ROOM)),
+            lineBreaks: [layout.breaks],
+            paddingleft: 0,
+            paddingright: 0,
+            paddingtop: 0,
+        });
+        applyShapes(tune, shapes);
+        centerDashes(host);
+        return noteheads(tune);
+    }
+    // A phone, or no words to go by: reflowed to the width
     const [tune] = abcjs.renderAbc(host, abc, {
         add_classes: true,
         responsive: "resize",
@@ -180,6 +369,7 @@ function drawPage(host, abc, shapes) {
         paddingtop: 0,
     });
     applyShapes(tune, shapes);
+    centerDashes(host);
     return noteheads(tune);
 }
 
@@ -246,6 +436,7 @@ function drawStrip(host, abc, shapes) {
         if (tune.lines.filter((line) => line.staff).length <= 1 || staffwidth > 60000) break;
     }
     applyShapes(tune, shapes);
+    centerDashes(strip);
     const heads = noteheads(tune);
     return { heads, timeline: null, strip, pinWidth: pinClefs(host, strip) };
 }
@@ -266,7 +457,7 @@ function pinClefs(host, strip) {
     pin.style.width = `${width}px`;
     const copy = svg.cloneNode(true);
     // Nothing in the copy should light up or be read twice by a screen reader
-    copy.querySelectorAll(".abcjs-lyric, .abcjs-tempo").forEach((el) => el.remove());
+    copy.querySelectorAll(".abcjs-lyric, .abcjs-lyric-dashes, .abcjs-tempo").forEach((el) => el.remove());
     copy.setAttribute("aria-hidden", "true");
     pin.append(copy);
     host.append(pin);

@@ -1924,7 +1924,7 @@ async function showHymn(id) {
         // Loaded only here, so the hymn list doesn't wait for the notation library
         import("./score.js")
             .then(({ loadScore }) =>
-                loadScore($("#score"), scoreUrl(hymn), { words: hymn.scoreWords, verses: hymn.scoreVerses, view: scoreView, shapes: shapeNotes })
+                loadScore($("#score"), scoreUrl(hymn), { words: hymn.scoreWords, verses: hymn.scoreVerses, view: scoreView, shapes: shapeNotes, verse1: hymn.verses?.[0] ?? "" })
             )
             .then((s) => {
                 if (location.hash !== `#/hymn/${id}`) return;
