@@ -1,12 +1,13 @@
 // Copies the hymn content into the web app:
 //   ../Sheet Music/abc/<file>.abc             -> public/scores/ (see build-scores.mjs)
 //   ../hymns_data.json (root working master)  -> public/hymns.json (slimmed)
-//   ../midi/<file>.mid                        -> public/midi/<file>.mid
+//   ../midi/<file>.mid                        -> public/midi/<file>.mid (loudness evened, see level-midi.mjs)
 // Runs automatically before `npm run dev` and `npm run build`, so the root
 // hymns_data.json stays the one master copy.
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, readdirSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { buildScores, plainWords } from "./build-scores.mjs";
+import { levelMidi } from "./level-midi.mjs";
 
 const MASTER = "../hymns_data.json";
 const MIDI_SRC = "../midi";
@@ -75,11 +76,12 @@ for (const h of hymns) {
     }
     let midiVersion = null;
     if (hasMidi) {
-        copyFileSync(`${MIDI_SRC}/${file}`, `${OUT}/midi/${file}`);
-        // Changes only when this file's content changes; the app requests
+        const leveled = levelMidi(readFileSync(`${MIDI_SRC}/${file}`));
+        writeFileSync(`${OUT}/midi/${file}`, leveled);
+        // Changes only when the served file's content changes; the app requests
         // midi/<file>?v=<version>, so offline copies of unchanged hymns
         // survive app updates and changed ones are fetched fresh.
-        midiVersion = createHash("sha1").update(readFileSync(`${MIDI_SRC}/${file}`)).digest("hex").slice(0, 10);
+        midiVersion = createHash("sha1").update(leveled).digest("hex").slice(0, 10);
     } else missing.push(`${h.id} ${h.title} (${file || "no midi_url"})`);
     slim.push({
         id: h.id,
