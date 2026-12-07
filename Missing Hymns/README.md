@@ -31,6 +31,22 @@ site. The reviewer's checks are in `.claude/skills/add-cyber-hymnal/REVIEW.md`;
 `node "Sheet Music/check_words.mjs" <hymn id>` shows why a verse's words don't
 fit under the notes, and `--page-text` prints the page's words to compare.
 
+## Another version of a tune the app already has
+
+When a church's hymnal prints the same tune a little differently (other notes,
+rhythm or harmony), add it as a version, so singers can pick "v. 2" and learn the
+one their church sings:
+
+    python "Missing Hymns/add_version.py" <four-part MIDI> <app hymn id> --source "the Trinity Hymnal (1990), no. 98"
+
+The MIDI must be four parts on channels 0-3 (S/A/T/B), all verses, no introduction
+(the Trinity Hymnal SATB files are). The script takes one verse, snaps it to the
+beat, adds the app's short introduction, copies the words and credits from the
+hymn (the music credit says where this version is printed), writes
+midi/<Title>-<Tune>-v2.mid and its score, and checks every verse fits the notes.
+Add `--dry-run` to see what it would do. Use public-domain words only: if the
+hymnal's words differ and are its own (e.g. "alt. 1990"), keep the app's words.
+
 ## Words that don't fit a hymn the app already has
 
 When a hymn's words don't line up under its notes, its Cyber Hymnal page can
