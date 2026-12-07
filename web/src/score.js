@@ -88,10 +88,12 @@ export async function loadScore(host, url, { words = true, verses = true, view =
             // line drawn before it had the same notes
             state.passWidth = passWidth(state) || previousWidth;
         } else {
-            Object.assign(state, { heads: drawPage(host, abc, state.shapes, phrases), passes: 1, timeline: null, strip: null, pinWidth: 0 });
+            Object.assign(state, { heads: drawPage(host, pageAbc, state.shapes, phrases), passes: 1, timeline: null, strip: null, pinWidth: 0 });
         }
     };
-    const painter = makePainter(state, map, followVerses, host, passOf);
+    // The page shows only the verses sung: their rows of words, in order
+    const pageAbc = passes && followVerses ? someVerses(abc, passes) : abc;
+    const painter = makePainter(state, map, followVerses, host);
     draw();
     // Reflowed whenever the space changes enough to matter (a phone turned on its side);
     // the scrolling line only needs its anchor, which is read from the width each frame
@@ -391,6 +393,17 @@ function oneVerse(lines, k) {
     });
 }
 
+/** Only the rows of words for verses (times through the tune) in `keep`, in
+ *  their order: the k-th row left is the k-th time through that's sung. */
+function someVerses(abc, keep) {
+    let row = 0;
+    return abc.split("\n").filter((line) => {
+        if (/^\[V:/.test(line)) row = 0;
+        if (!/^w\s*:/.test(line)) return true;
+        return keep.includes(++row);
+    }).join("\n");
+}
+
 /** The tune written out once per entry of `verses`, end to end, each time with
  *  that verse's words (see oneVerse). */
 function stripAbc(abc, verses) {
@@ -510,7 +523,7 @@ export function cutMap(map, passes) {
     return { ...map, verses: passes.map((p) => at.get(p)), parts };
 }
 
-function makePainter(state, map, lightWords, host, passOf = (k) => k) {
+function makePainter(state, map, lightWords, host) {
     let lit = new Map(); // svg element -> part (MIDI channel: 0 S, 1 A, 2 T, 3 B)
     let lastLine = null, lastFollow = 0;
 
@@ -671,7 +684,7 @@ function makePainter(state, map, lightWords, host, passOf = (k) => k) {
             const verse = verseAt(now);
             const scrolling = state.view === "scroll";
             // The verse's line of words: in the scrolling view the only one there is
-            const wordsRow = scrolling ? 0 : passOf(verse) - 1;
+            const wordsRow = scrolling ? 0 : verse - 1;
             // Each part's note sounding at `now`, muted or not: the words follow the
             // melody's notes even when the melody itself is muted
             // The SVG elements of a part's j-th note; null when it isn't drawn
