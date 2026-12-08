@@ -11392,6 +11392,40 @@
     "credits": "Words: Anthony Robertson, 2005. Music: 'Addison`s' or 'London (Addisons)' John Sheeles, 1720. Setting: composite from \"A Hymnal\" (Episcopal), 1916 and \"Hymns Ancient and Modern\", 1922. copyright: music and setting public domain.  Words: Copyright 2005, Anthony Robertson. These lyrics may befreely reproduced or published for Christian worship, provided they are not altered, and this notice is on each copy. All other rights reserved.  This score is a part of the Open Hymnal Project, 2012 Revision."
   },
   {
+    "id": 833,
+    "title": "The Apostles' Creed",
+    "tune": "Ripley (Gregorian)",
+    "composer_arranger": "from Gregorian Chant &Mason",
+    "midi_url": "The_Apostles_Creed-Ripley_Gregorian.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I believe in God the Father,\nMaker of the heav'n and earth,\nand in Jesus Christ, our Savior,\nGod's own Son, of matchless worth;\nby the Holy Ghost conceived,\nvirgin Mary bore God's Son,\nhe in whom I have believed:\nGod Almighty, Three in One.",
+      "2. Suffered under Pontius Pilate,\ncrucified, enduring hell,\nlaid within the grave so silent,\nas the prophets did foretell.\nBut the stone-sealed tomb was emptied\non the third day; he arose:\ninto heaven made his entry,\nMighty Conqueror of his foes.",
+      "3. At God's right hand he is seated,\n'til his coming, as he said;\nfinal judgment will be meted\nto the living and the dead.\nI confess the Holy Spirit\nhas been sent thro' Christ the Son\nto apply salvation's merit;\nGod the Spirit, Three in One.",
+      "4. I believe the church of Jesus\nholy, catholic remains;\nwe are one thro' all the ages,\nthe communion of the saints.\nI believe sins are forgiven,\nthat our bodies will be raised,\nlife with God is never ended.\nAmen, let his name be praised!"
+    ],
+    "credits": "Words: The Apostles' Creed (2nd-6th cent.), versified by an unknown author, as in the Trinity Hymnal (1990), no. 742. copyright: public domain. Music: 'Ripley (Gregorian)' from a Gregorian Chant. Setting: Lowell Mason, 1839. copyright: public domain. This score is a part of the Open Hymnal Project, 2026 Revision.",
+    "meter": "8.7.8.7.8.7.8.7",
+    "music_source": "the Open Hymnal Project (setting: Lowell Mason, 1839); sung to these words in the Trinity Psalter Hymnal (2018), no. 560"
+  },
+  {
+    "id": 834,
+    "title": "The Apostles' Creed",
+    "tune": "Mead House",
+    "composer_arranger": "Taylor, C. V.",
+    "midi_url": "The_Apostles_Creed-Mead_House.mid",
+    "mp3_url": "",
+    "verses": [
+      "1. I believe in God the Father,\nMaker of the heav'n and earth,\nand in Jesus Christ, our Savior,\nGod's own Son, of matchless worth;\nby the Holy Ghost conceived,\nvirgin Mary bore God's Son,\nhe in whom I have believed:\nGod Almighty, Three in One.",
+      "2. Suffered under Pontius Pilate,\ncrucified, enduring hell,\nlaid within the grave so silent,\nas the prophets did foretell.\nBut the stone-sealed tomb was emptied\non the third day; he arose:\ninto heaven made his entry,\nMighty Conqueror of his foes.",
+      "3. At God's right hand he is seated,\n'til his coming, as he said;\nfinal judgment will be meted\nto the living and the dead.\nI confess the Holy Spirit\nhas been sent thro' Christ the Son\nto apply salvation's merit;\nGod the Spirit, Three in One.",
+      "4. I believe the church of Jesus\nholy, catholic remains;\nwe are one thro' all the ages,\nthe communion of the saints.\nI believe sins are forgiven,\nthat our bodies will be raised,\nlife with God is never ended.\nAmen, let his name be praised!"
+    ],
+    "credits": "Words: The Apostles' Creed (2nd-6th cent.), versified by an unknown author, as in the Trinity Hymnal (1990), no. 742. copyright: public domain. Music: 'Mead House' Cyril V. Taylor, 1951, as printed in the Trinity Hymnal (1990), no. 742. Music © Hope Publishing Co.",
+    "meter": "8.7.8.7.8.7.8.7",
+    "music_source": "the Trinity Hymnal (1990), no. 742"
+  },
+  {
     "id": 277,
     "title": "The Bridegroom Soon Will Call Us",
     "tune": "Act Gott Vom Himmelreiche or Ich will ein Neues Singen or Praetorius 7",
