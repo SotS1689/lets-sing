@@ -205,7 +205,8 @@ export function align(midi, sung, heads, intro = false) {
         // the longest agreeing run wins; ties go to the nearest place ahead. A melody
         // that opens alone is the introduction, the tune's last line: there a tie
         // goes to the latest place (a refrain can repeat a verse's notes exactly).
-        let at = -1, best = RESYNC_RUN - 1;
+        // (a piece shorter than that, such as a two-note Amen, needs only all its notes)
+        let at = -1, best = Math.min(RESYNC_RUN, n) - 1;
         for (let c = 0; c < n; c++) {
             // At the very start, follow on further: an introduction (the tune's last
             // line) and an earlier phrase it repeats only part ways where verse 1 begins

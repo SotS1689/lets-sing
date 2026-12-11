@@ -772,6 +772,20 @@
     "credits": "Words: John Newton, 1779.  last verse author unknown, before 1829. Music: 'New Britain' James P. Carrell and David L. Clayton, 1831. Setting: Edwin Othello Excell, 1900. copyright: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision."
   },
   {
+    "id": 835,
+    "title": "Amen",
+    "tune": "Plagal Amen",
+    "composer_arranger": "Traditional",
+    "midi_url": "Amen-Plagal_Amen.mid",
+    "mp3_url": "",
+    "verses": [
+      "Amen."
+    ],
+    "credits": "Words: traditional. Music: the traditional plagal (\"church\") Amen sung at the end of a hymn, as printed in the Trinity Hymnal (1990), \"How to Add Amens\" (key of G). copyright: public domain.",
+    "meter": "2",
+    "music_source": "the Trinity Hymnal (1990), \"How to Add Amens\""
+  },
+  {
     "id": 23,
     "title": "And Can It Be",
     "tune": "Fillmore",
@@ -12188,6 +12202,20 @@
     "credits": "Words: v.1 Medieval sequence, vs 2,3 Martin Luther, 1524.  Translated by Richard Massie, 1854, alt. Music: 'Mitten wir im Leben Sind' Medieval sequence altered by Martin Luther. Found in Walter's Geistliche Gesangbüchlein, 1524. Setting: Erythraeus, 1608. copyright: public domain.  This score is a part of the Open Hymnal Project, 2009 Revision."
   },
   {
+    "id": 838,
+    "title": "Threefold Amen",
+    "tune": "Danish",
+    "composer_arranger": "Anon.",
+    "midi_url": "Threefold_Amen-Danish.mid",
+    "mp3_url": "",
+    "verses": [
+      "Amen, amen, amen."
+    ],
+    "credits": "Words: traditional. Music: 'Danish' (the Danish Amen), anonymous, as printed in the Trinity Hymnal (1990), no. 740. copyright: public domain.",
+    "meter": "6",
+    "music_source": "the Trinity Hymnal (1990), no. 740"
+  },
+  {
     "id": 448,
     "psalm_number": 129,
     "title": "Through All the Years May Israel Say (Psalm 129)",
@@ -12497,6 +12525,34 @@
       "4. Oh children of the forest free,\nOh sons of Manitou,\nThe holy Child of earth and Heav'n\nIs born today for you.\nCome kneel before the radiant Boy,\nWho brings you beauty, peace and joy.\nJesus your King is born,\nJesus is born,\nIn excelsis gloria."
     ],
     "credits": "Words: Jean de Brébeuf, 1642.  Translated by Jesse Edgar Middleton, 1926. Music: 'Huron Carol' or 'Jesous Ahatonia' or 'Une Jeunne Pucelle' traditional French, 1557. Setting:  John Murphy, 2008. copyright: Music & Lyrics public domain. Setting: CPDL (see http://www2.cpdl.org/wiki/index.php/ChoralWiki:CPDL).This score is a part of the Open Hymnal Project, 2013 Revision."
+  },
+  {
+    "id": 836,
+    "title": "Twofold Amen",
+    "tune": "Dresden",
+    "composer_arranger": "Anon.",
+    "midi_url": "Twofold_Amen-Dresden.mid",
+    "mp3_url": "",
+    "verses": [
+      "Amen, amen."
+    ],
+    "credits": "Words: traditional. Music: 'Dresden', anonymous, as printed in the Trinity Hymnal (1990), no. 738. copyright: public domain.",
+    "meter": "4",
+    "music_source": "the Trinity Hymnal (1990), no. 738"
+  },
+  {
+    "id": 837,
+    "title": "Twofold Amen",
+    "tune": "Greek Liturgy",
+    "composer_arranger": "Greek liturgy",
+    "midi_url": "Twofold_Amen-Greek_Liturgy.mid",
+    "mp3_url": "",
+    "verses": [
+      "Amen, amen."
+    ],
+    "credits": "Words: traditional. Music: from the Greek liturgy, as printed in the Trinity Hymnal (1990), no. 739. copyright: public domain.",
+    "meter": "4",
+    "music_source": "the Trinity Hymnal (1990), no. 739"
   },
   {
     "id": 315,

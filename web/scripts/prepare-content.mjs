@@ -51,7 +51,8 @@ function scoreFields(h, score) {
 const WORDS_COMPARED = 40; // letters
 function sameWords(scoreWords, hymnWords) {
     const a = scoreWords.join("").slice(0, WORDS_COMPARED), b = hymnWords.join("").slice(0, WORDS_COMPARED);
-    if (a.length < WORDS_COMPARED / 2 || b.length < WORDS_COMPARED / 2) return false;
+    // Too short to compare loosely ("Amen, amen."): the same letters exactly, or not the same words
+    if (a.length < WORDS_COMPARED / 2 || b.length < WORDS_COMPARED / 2) return a.length > 0 && a === b;
     // Edit distance between the two openings
     let row = Array.from({ length: b.length + 1 }, (_, j) => j);
     for (let i = 1; i <= a.length; i++) {

@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (Twofold_Amen-Greek_Liturgy.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:GREEK LITURGY
+C:Greek liturgy
+M:4/4
+L:1/4
+Q:1/4=80
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] (G2 F E | D2) G2 | (A2 B A) | G4 |]
+[V:A] B,2 D C | B,2 B,2 | E2 D C | B,4 |]
+[V:T] G,4- | G,2 G,2 | G,2 F,2 | D,4 |]
+[V:B] G,4- | G,2 E,2 | C,2 D,2 | G,,4 |]

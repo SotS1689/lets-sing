@@ -1,0 +1,17 @@
+% Source: transcribed from the app's own MIDI (Amen-Plagal_Amen.mid) by Sheet Music/transcribe_midi.py
+X:1
+T:PLAGAL AMEN
+C:Traditional
+M:4/4
+L:1/4
+Q:1/4=72
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] G4 | G4 |]
+[V:A] C4 | B,4 |]
+[V:T] E,4 | D,4 |]
+[V:B] G,,4 | G,,4 |]
